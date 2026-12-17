@@ -5,9 +5,25 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-# Run from the project root:  python scripts/dashboard/entry_study.py
-PANEL = Path("results/panel_monthly")
-OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("results/entry_study")
+
+def _guard(path, overwrite):
+    """Results are never overwritten silently: a new run goes in a new dated folder (scripts/new_run.py)."""
+    p = Path(path)
+    if p.exists() and any(p.iterdir()) and not overwrite:
+        sys.exit(f"{p} already has files. Start a new run folder with scripts/new_run.py, or pass --overwrite.")
+
+# Run from the project root:
+#   python scripts/dashboard/entry_study.py results/<run folder> [--overwrite]
+# Reads <run>/panel_monthly; writes <run>/entry_study and <run>/dashboard_data/entry_study.csv.
+import argparse
+ap = argparse.ArgumentParser()
+ap.add_argument("run")
+ap.add_argument("--overwrite", action="store_true")
+args = ap.parse_args()
+RUN = Path(args.run)
+PANEL = RUN / "panel_monthly"
+OUT = RUN / "entry_study"
+_guard(OUT, args.overwrite)
 OUT.mkdir(parents=True, exist_ok=True)
 SUPER = {"Supermarkets", "Hypermarkets"}
 
@@ -78,5 +94,5 @@ print("\nnew openings only"); print(summ_new.round(2).to_string(index=False))
 # Combined file the dashboard reads
 both = pd.concat([summ.round(2).assign(sample="All first entries"), summ_new.round(2).assign(sample="New openings only")])
 both.insert(0, "key", both["sample"] + " | " + both.k.astype(str))
-Path("results/dashboard_data").mkdir(parents=True, exist_ok=True)
-both.to_csv("results/dashboard_data/entry_study.csv", index=False)
+(RUN / "dashboard_data").mkdir(parents=True, exist_ok=True)
+both.to_csv(RUN / "dashboard_data" / "entry_study.csv", index=False)

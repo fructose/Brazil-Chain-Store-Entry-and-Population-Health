@@ -1,9 +1,14 @@
-# Three-state (SP, MG, RJ) audit of CNPJ_Analysis.xlsx, Dec 16 2026. Run from the project root:
-#   python scripts/three_state_audit/build_dash.py
+# Three-state (SP, MG, RJ) audit of CNPJ_Analysis.xlsx. Run from the project root, in this order:
+#   load.py -> analysis.py -> cnae.py -> build_dash.py, each as:  python scripts/three_state_audit/build_dash.py results/<run folder>
+# Reads raw_data/ (read-only); writes only inside the run folder.
+import os, sys
+if len(sys.argv) < 2:
+    sys.exit("usage: python scripts/three_state_audit/build_dash.py results/<run folder> [--overwrite]")
+RUN = sys.argv[1].rstrip("/")
 import json, math, pandas as pd, numpy as np
 from shapely.geometry import shape, mapping
 from shapely.ops import unary_union
-P=pd.read_csv('results/three_state_audit/tables/municipality_year_panel.csv',dtype={'ibge_code':str})
+P=pd.read_csv(f'{RUN}/tables/municipality_year_panel.csv',dtype={'ibge_code':str})
 w=P.pivot_table(index='ibge_code',columns='yr',values=['total','minimarkets','produce','chain_stores'])
 m=P[P.yr==2023].set_index('ibge_code')[['municipality','uf','treat_group']]
 m['total_2023']=w['total'][2023]; m['total_2026']=w['total'][2026]
@@ -45,28 +50,28 @@ states=[]
 for u,uf in [('31','MG'),('33','RJ'),('35','SP')]:
     gs=[geoms[f['properties']['id']] for f in json.load(open(f'raw_data/reference/geo/mun{u}.json'))['features']]
     states.append({'uf':uf,'d':path(unary_union([x.buffer(0.002) for x in gs]).buffer(-0.002).simplify(0.02))})
-json.dump({'rows':rows,'meta':[{'label':'Projection','value':f'equirectangular, cos({lat0}) scaling, viewBox 0 0 {W} {H}'},{'label':'Boundaries','value':'tbrugz/geodata-br (IBGE municipal meshes), simplified 0.012 deg'}]},open('results/three_state_audit/dashboard_data/map_municipalities.json','w'))
-json.dump(states,open('results/three_state_audit/dashboard_data/map_states.json','w'))
-print('map size MB',round(len(open('results/three_state_audit/dashboard_data/map_municipalities.json').read())/1e6,2))
+json.dump({'rows':rows,'meta':[{'label':'Projection','value':f'equirectangular, cos({lat0}) scaling, viewBox 0 0 {W} {H}'},{'label':'Boundaries','value':'tbrugz/geodata-br (IBGE municipal meshes), simplified 0.012 deg'}]},open(f'{RUN}/dashboard_data/map_municipalities.json','w'))
+json.dump(states,open(f'{RUN}/dashboard_data/map_states.json','w'))
+print('map size MB',round(len(open(f'{RUN}/dashboard_data/map_municipalities.json').read())/1e6,2))
 # stocks long
-st=pd.read_csv('results/three_state_audit/tables/stocks_state_format_year.csv')
+st=pd.read_csv(f'{RUN}/tables/stocks_state_format_year.csv')
 st=st.rename(columns={'State (UF)':'uf','Retail format':'format'})
-st.to_csv('results/three_state_audit/dashboard_data/stocks.csv',index=False)
+st.to_csv(f'{RUN}/dashboard_data/stocks.csv',index=False)
 # flows long
-fl=pd.read_csv('results/three_state_audit/tables/flows_format_period.csv')
+fl=pd.read_csv(f'{RUN}/tables/flows_format_period.csv')
 comp={'exit_inapta':'Exit: declared inapta (unfit)','exit_baixada':'Exit: deregistered (baixada)','exit_reclassified_out':'Exit: switched to non-food activity','exit_suspensa_nula':'Exit: suspended or void','exit_other':'Exit: other',
       'entry_new_start':'Entry: opened within the year','entry_older_reappear':'Entry: older CNPJ reappearing'}
 L=fl.melt(id_vars=['period','format','stock_start'],value_vars=list(comp),var_name='k',value_name='n')
 L['component']=L.k.map(comp); L['kind']=np.where(L.k.str.startswith('exit'),'exit','entry')
-L[['period','format','kind','component','n','stock_start']].to_csv('results/three_state_audit/dashboard_data/flows.csv',index=False)
-pd.read_csv('results/three_state_audit/tables/chain_share_year.csv').to_csv('results/three_state_audit/dashboard_data/chain_share.csv',index=False)
+L[['period','format','kind','component','n','stock_start']].to_csv(f'{RUN}/dashboard_data/flows.csv',index=False)
+pd.read_csv(f'{RUN}/tables/chain_share_year.csv').to_csv(f'{RUN}/dashboard_data/chain_share.csv',index=False)
 # treatment groups
 tg=m.groupby('treat_group').agg(municipalities=('uf','size'),median_stores_2023=('total_2023','median'),stores_2023=('total_2023','sum')).reset_index()
 order={'never (2023-26)':0,'already in 2023':1,'first entry 2024':2,'first entry 2025':3,'first entry 2026':4}
 tg['o']=tg.treat_group.map(order); tg=tg.sort_values('o').drop(columns='o')
-tg.to_csv('results/three_state_audit/dashboard_data/treat_groups.csv',index=False); print(tg)
+tg.to_csv(f'{RUN}/dashboard_data/treat_groups.csv',index=False); print(tg)
 # outliers
 o=m[m.total_2023>=30].copy()
 o=pd.concat([o.nsmallest(8,'chg_total_pct'),o.nlargest(8,'chg_total_pct')]).reset_index()
-o[['ibge_code','municipality','uf','total_2023','total_2026','chg_total_pct','treat_group']].to_csv('results/three_state_audit/dashboard_data/outliers.csv',index=False)
-P.to_csv('results/three_state_audit/dashboard_data/municipality_year_panel.csv',index=False)
+o[['ibge_code','municipality','uf','total_2023','total_2026','chg_total_pct','treat_group']].to_csv(f'{RUN}/dashboard_data/outliers.csv',index=False)
+P.to_csv(f'{RUN}/dashboard_data/municipality_year_panel.csv',index=False)

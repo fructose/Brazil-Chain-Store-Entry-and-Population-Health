@@ -1,6 +1,22 @@
 # raw_data
 
-These are the inputs to everything in `results/`. Nothing here is edited by hand.
+These are the inputs to everything in `results/`. **This folder is read-only.** Its files are
+write-protected, no script writes here, and no person or AI agent should change them. Scripts read from here
+and write only to a run folder in `results/`.
+
+**Adding raw data** (for example, a new monthly release):
+
+1. Download or extract it in a scratch folder (`_work/`, which git ignores).
+2. Unlock the folder with `chmod -R u+w raw_data`.
+3. Copy the new files in, without changing existing ones.
+4. Lock it again with `chmod -R a-w raw_data`.
+5. Add a line to `logs/CHANGELOG.md` and the new files' checksums to the run record.
+
+**Copies:** the extracts here exist only on this computer (Claude's cloud copy expires in about 30 days).
+Keep a second copy elsewhere, and give collaborators and agents a copy rather than this folder. To check a copy
+is identical, run `sha256sum -c logs/runs/2026-12-17_national-monthly_v1/checksums_raw_data.sha256` from the
+project root. Receita's original zips stay available on its public share, and the original workbook is
+yours.
 
 | Path | What it is | Rows / size | In git? |
 | --- | --- | --- | --- |
@@ -11,7 +27,7 @@ These are the inputs to everything in `results/`. Nothing here is edited by hand
 | `reference/municipios_ibge_rfb.csv` | Crosswalk from Receita (SIAFI) municipality codes to IBGE codes and names | 5,571 rows | Yes |
 | `reference/municipios_kelvins.csv` | The open municipality list the crosswalk was built from (kelvins/municipios-brasileiros) | 5,571 rows | Yes |
 | `reference/defective_releases.csv` | Releases left out of the panel and why (2024-10) | 1 row | Yes |
-| `reference/receita_dictionaries/2026-12/` | Receita's `Cnaes.zip` (activity names) and `Municipios.zip` (municipality names), from the December 2026 release | small | Yes |
+| `reference/receita_dictionaries/YYYY-MM/` | Receita's `Cnaes.zip` (activity names) and `Municipios.zip` (municipality names) from each of the 44 releases. The panel build uses each month's municipality list to name stores registered abroad (`UF = EX`); the dashboard uses the 2026-12 activity names. | 3 MB | Yes |
 | `reference/geo/` | Map boundaries: `br_municipalities.json` and `br_states.json` (all of Brazil, simplified and projected for the dashboard); `mun31/33/35.json` (MG, RJ, SP GeoJSON used by the three-state map). From IBGE meshes via tbrugz/geodata-br. | 23 MB | Yes |
 
 ## Not stored here

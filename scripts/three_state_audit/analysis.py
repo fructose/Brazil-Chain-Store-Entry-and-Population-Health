@@ -1,14 +1,19 @@
-# Three-state (SP, MG, RJ) audit of CNPJ_Analysis.xlsx, Dec 16 2026. Run from the project root:
-#   python scripts/three_state_audit/analysis.py
+# Three-state (SP, MG, RJ) audit of CNPJ_Analysis.xlsx. Run from the project root, in this order:
+#   load.py -> analysis.py -> cnae.py -> build_dash.py, each as:  python scripts/three_state_audit/analysis.py results/<run folder>
+# Reads raw_data/ (read-only); writes only inside the run folder.
+import os, sys
+if len(sys.argv) < 2:
+    sys.exit("usage: python scripts/three_state_audit/analysis.py results/<run folder> [--overwrite]")
+RUN = sys.argv[1].rstrip("/")
 import pandas as pd, numpy as np, json
-df=pd.read_pickle('results/three_state_audit/work/est.pkl'); df['yr']=df['Snapshot month'].dt.year
+df=pd.read_pickle(f'{RUN}/work/est.pkl'); df['yr']=df['Snapshot month'].dt.year
 df['root']=df['Full CNPJ'].str[:8]
 F=['Minimarkets','Produce retailers','Supermarkets','Hypermarkets','Convenience']
 YRS=[2023,2024,2025,2026]
 out={}
 # 1 stocks
 st=df.groupby(['yr','State (UF)','Retail format']).size().rename('n').reset_index()
-st.to_csv('results/three_state_audit/tables/stocks_state_format_year.csv',index=False)
+st.to_csv(f'{RUN}/tables/stocks_state_format_year.csv',index=False)
 tot=df.groupby(['yr','Retail format']).size().unstack()
 tot['All five formats']=tot.sum(1)
 chg=(tot.loc[2026]/tot.loc[2023]-1)*100
@@ -44,7 +49,7 @@ fl=pd.DataFrame(rows).fillna(0)
 for c in fl.columns[2:]: fl[c]=fl[c].astype(int)
 fl['exits']=fl.filter(like='exit_').sum(1); fl['entries']=fl.filter(like='entry_').sum(1)
 fl['exit_rate_%']=(fl.exits/fl.stock_start*100).round(1); fl['entry_rate_%']=(fl.entries/fl.stock_start*100).round(1)
-fl.to_csv('results/three_state_audit/tables/flows_format_period.csv',index=False)
+fl.to_csv(f'{RUN}/tables/flows_format_period.csv',index=False)
 print(fl.to_string())
 # 3 chains: root with >=10 super/hyper establishments in the three states in any snapshot
 sh=df[df['Retail format'].isin(['Supermarkets','Hypermarkets'])]
@@ -58,9 +63,9 @@ for y in YRS:
     single=s.root.map(sz).eq(1)
     cs.append({'yr':y,'super_hyper':len(s),'single_store_share_%':round(single.mean()*100,2),
                'chain_share_%':round(s.root.isin(chain_roots).mean()*100,2),'n_chain_stores':int(s.root.isin(chain_roots).sum())})
-cs=pd.DataFrame(cs); print(cs); cs.to_csv('results/three_state_audit/tables/chain_share_year.csv',index=False)
+cs=pd.DataFrame(cs); print(cs); cs.to_csv(f'{RUN}/tables/chain_share_year.csv',index=False)
 top=sh.groupby(['root','yr']).size().unstack(fill_value=0).sort_values(2026,ascending=False).head(15)
-top.to_csv('results/three_state_audit/tables/top_roots.csv'); print(top)
+top.to_csv(f'{RUN}/tables/top_roots.csv'); print(top)
 # 4 municipality panel
 g=df.groupby(['IBGE municipality code','yr','Retail format']).size().unstack(fill_value=0).reindex(columns=F,fill_value=0)
 g['total']=g.sum(1)
@@ -89,7 +94,7 @@ g=g.merge(cent[['codigo_ibge','latitude','longitude','capital']],left_on='IBGE m
 print('missing centroid',g.latitude.isna().sum())
 g=g.rename(columns={'IBGE municipality code':'ibge_code','State (UF)':'uf','Municipality':'municipality','Minimarkets':'minimarkets','Produce retailers':'produce','Supermarkets':'supermarkets','Hypermarkets':'hypermarkets','Convenience':'convenience'})
 g=g[['ibge_code','municipality','uf','yr','minimarkets','produce','supermarkets','hypermarkets','convenience','total','chain_stores','first_chain_year','treat_group','entries_since_prev','exits_since_prev','latitude','longitude','capital']]
-g.to_csv('results/three_state_audit/tables/municipality_year_panel.csv',index=False)
+g.to_csv(f'{RUN}/tables/municipality_year_panel.csv',index=False)
 tg=g[g.yr==2023].treat_group.value_counts(); print(tg); out['treat_groups']=tg.to_dict()
 # entries of chains: muni sizes
 w=g.pivot_table(index='ibge_code',columns='yr',values='total')
@@ -100,4 +105,4 @@ print('muni total 2023 quantiles',c.total.quantile([.1,.25,.5,.75,.9,.99]).to_di
 big=c[c.total>=30].sort_values('chg_pct')
 print(big[['municipality','uf','total','total26','chg_pct']].head(8)); print(big[['municipality','uf','total','total26','chg_pct']].tail(8))
 print('zero-store munis', (w==0).sum().to_dict())
-json.dump(out,open('results/three_state_audit/tables/summary.json','w'),default=str,indent=1)
+json.dump(out,open(f'{RUN}/tables/summary.json','w'),default=str,indent=1)

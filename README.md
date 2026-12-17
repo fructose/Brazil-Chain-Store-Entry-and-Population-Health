@@ -7,14 +7,28 @@ and the earlier three-state audit dashboard ([CNPJ food-retail panel — SP, MG,
 The research question is how chain supermarket and cash-and-carry entry changes a municipality's food-retail
 network, and whether that reaches population health. The target journal is *MSOM*.
 
-## Folders
+## Folders and the rules for each
 
-| Folder | What is in it | Size |
+| Folder | Rule | What is in it |
 | --- | --- | --- |
-| [`raw_data/`](raw_data/README.md) | Inputs: the monthly records kept from Receita Federal's CNPJ releases, the original three-state workbook, and reference tables (activity codes, municipality crosswalk, map boundaries) | about 2.1 GB |
-| [`scripts/`](scripts/README.md) | The scraper that builds the panel, the dashboard and entry-study scripts, and the three-state audit scripts | under 1 MB |
-| [`results/`](results/README.md) | The national monthly panel (43 snapshots), summary tables, dashboard data, the first-entry study, and the three-state audit tables | about 2.8 GB |
-| [`logs/`](logs/README.md) | Pipeline logs, the per-month extraction manifest, the source-file check, and the validation record | under 1 MB |
+| [`raw_data/`](raw_data/README.md) | **Read-only.** Nothing edits it, including scripts and AI agents. Files are write-protected. | Monthly records kept from Receita's CNPJ releases, the original three-state workbook, and reference tables (about 2.1 GB) |
+| [`scripts/`](scripts/README.md) | Editable, version-controlled in git. | The scraper, dashboard and first-entry scripts, the three-state audit scripts, and `new_run.py` |
+| [`results/`](results/README.md) | One dated, versioned folder per run (`YYYY-MM-DD_<label>_vN`). Never overwritten: a new run gets a new folder. | `2026-12-17_national-monthly_v1/` (the national panel and dashboard data); `2026-12-16_three-state-audit_v1/` |
+| [`logs/`](logs/README.md) | Append only. | One run record per results folder (commands, parameters, code version, checks, changes and reasons, which file makes which figure), checksums, and `CHANGELOG.md` |
+
+## How to answer "how did you make this figure?"
+
+1. Find the figure's run folder: [results/README.md](results/README.md) lists each run and the dashboard built from it.
+2. Open the matching run record in `logs/runs/`. Its last table maps each figure to its data file and the
+   script that made it. Its command list rebuilds the whole run.
+3. Check the inputs are unchanged: `sha256sum -c logs/runs/<run>/checksums_raw_data.sha256`.
+
+## Starting a new run
+
+```bash
+python scripts/new_run.py <label>       # creates results/<today>_<label>_vN/ and logs/runs/<same>.md
+# run the scripts with that folder as the argument, and fill in the run record as you go
+```
 
 ## What the data is
 
@@ -30,20 +44,20 @@ network, and whether that reaches population health. The target journal is *MSOM
   | 4711301 | Hypermarkets |
   | 4729602 | Convenience stores |
 
-- **Validated:** the September 2023, 2024, 2025 and 2026 snapshots rebuilt from Receita's raw files match `CNPJ_Analysis.xlsx` CNPJ for CNPJ in SP, MG and RJ (see `logs/validation.md`).
-- **October 2024 is left out.** Receita's release is damaged at the source, so the panel has 43 snapshots (see `logs/README.md`).
+- **Validated:** the September 2023, 2024, 2025 and 2026 snapshots rebuilt from Receita's raw files match `CNPJ_Analysis.xlsx` CNPJ for CNPJ in SP, MG and RJ (see `logs/runs/2026-12-17_national-monthly_v1/validation.md`).
+- **October 2024 is left out.** Receita's release is damaged at the source, so the panel has 43 snapshots (see `logs/CHANGELOG.md`).
 
 ## Reproduce
 
 Run everything from this folder (the project root), with Python 3.10 or newer, after
 `pip install -r scripts/cnpj-food-retail-panel/requirements.txt`.
 
-- **Rebuild the results from `raw_data/` without downloading:** a few minutes. The steps are in
-  [scripts/README.md](scripts/README.md).
+- **Rebuild a run from `raw_data/` without downloading:** a few minutes. Follow the run record's command list;
+  [scripts/README.md](scripts/README.md) has the general steps.
 - **Download everything again from Receita:** about 210 GB through Receita's slow server, 6–8 hours:
   `cd scripts/cnpj-food-retail-panel && python run.py all --delete-raw --csv`.
-- **Add a new month** when Receita publishes one: the same command, pointed at the existing data folder. It
-  downloads only the new months.
+- **Add a new month** when Receita publishes one: see "Adding a new Receita month" in
+  [scripts/README.md](scripts/README.md). It downloads only the new months and writes a new run folder.
 
 ## Related documents (Claude Docs)
 
@@ -54,8 +68,10 @@ Run everything from this folder (the project root), with Python 3.10 or newer, a
 ## Version control
 
 This folder is a git repository. Large data files are listed in `.gitignore` and stay out of git: the extracts,
-the panel snapshots, the workbook and the follow-up set. Code, READMEs, small result tables and logs are
-tracked. To put it on GitHub, create an empty private repo, then:
+the panel snapshots, the workbook and the follow-up set. Code, READMEs, small result tables, run records and
+checksums are tracked. Because the large files are not in git, keep a second copy of `raw_data/` and the
+`panel_monthly/` folders somewhere else, such as a backup drive or shared cloud folder. The checksum files
+let anyone confirm a copy is identical. To put it on GitHub, create an empty private repo, then:
 
 ```bash
 git remote add origin git@github.com:<you>/<repo>.git

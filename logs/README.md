@@ -1,22 +1,24 @@
 # logs
 
-A record of how the national panel was built (16–17 Dec 2026), and of every check on the source files.
+How every result was made, and why anything changed. Logs are only added to, never edited after the fact.
+
+| Path | What it records |
+| --- | --- |
+| [`CHANGELOG.md`](CHANGELOG.md) | Every decision that changed data, code or results: date, what, why, where it is documented |
+| `runs/<run>.md` | **The run record** for `results/<run>/`: who, when, purpose, inputs, code version and library versions, every command in order, parameters, checks, changes and reasons, and a table of which file and script make each dashboard figure. Start one with `python scripts/new_run.py <label>`. |
+| `runs/<run>/` | Machine logs and checksums for that run, where it has them |
+
+## The national run's files (`runs/2026-12-17_national-monthly_v1/`)
 
 | File | What it records |
 | --- | --- |
-| `pipeline_run.log` | The scraper's own log: every download, every extracted file with its row count, every month built, and every warning |
-| `pipeline_stdout.log` | The console output of the full run, including two restarts (a corrupt source file in 2023-08, and a worker restart) |
+| `pipeline_run.log` | The scraper's log: every download, every extracted file with its row count, every month built, every warning |
+| `pipeline_stdout.log` | Console output of the full run, including the restarts |
 | `aggregate.log` | The summary-table step |
-| `extract_manifest.json` | Per month: rows read per source file, panel rows, follow-up rows, malformed lines, and which earlier months were followed. 2.86 billion rows read; 0 malformed. |
-| `source_file_check.json` | A check of every `Estabelecimentos` file on Receita's share (442 files) for a valid zip start and end |
-| `validation.md` | The checks of the rebuilt panel against `CNPJ_Analysis.xlsx` and the source defects found |
+| `extract_manifest.json` | Per month: rows read per source file, panel rows, follow-up rows, malformed lines. 2.86 billion rows read; 0 malformed. |
+| `source_file_check.json` | A check of all 442 `Estabelecimentos` files on Receita's share for a valid zip start and end |
+| `validation.md` | Checks of the panel against `CNPJ_Analysis.xlsx`, and the source defects found |
+| `checksums_raw_data.sha256` | SHA-256 of every file in `raw_data/` at the time of the run |
+| `checksums_results.sha256` | SHA-256 of every file in `results/2026-12-17_national-monthly_v1/` |
 
-## Events during the run
-
-| When (PT) | What happened | What was done |
-| --- | --- | --- |
-| 16 Dec, 18:02 | Receita's server limits each connection to about 0.85 MB/s | Switched to 128 MB segments over 12 parallel connections (about 10 MB/s) |
-| 16 Dec, 19:15 | 2023-08 `Estabelecimentos6.zip` failed to open: truncated at the source (57 MB of 359 MB) | Found corrected copies on the share; the scraper now prefers a corrected copy |
-| 16 Dec, 19:20 | Every file on the share checked | Only 2023-08 files 6 and 7 were damaged |
-| 17 Dec, 01:07 | 2024-10 had 51,574 duplicated stores; file 3 repeats another chunk, and about 37,000 stores are missing | Release left out of the panel (`raw_data/reference/defective_releases.csv`) |
-| 17 Dec, 01:28 | Panel and summary tables complete | Dashboard published |
+Check a copy with `sha256sum -c <file>` from the project root (on a Mac: `shasum -a 256 -c <file>`).

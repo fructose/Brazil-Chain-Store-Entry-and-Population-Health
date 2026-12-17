@@ -1,9 +1,9 @@
-# large data: kept on disk, not in git
+# large data: kept on disk (and in a backup), not in git; checksums are in logs/runs/
 raw_data/receita_extracts/
 raw_data/receita_state/*.parquet
 raw_data/cnpj_three_state_extract/*.xlsx
-results/panel_monthly/snapshot=*/
-results/three_state_audit/work/
+results/*/panel_monthly/snapshot=*/
+results/*/work/
 _work/
 # python and OS clutter
 __pycache__/

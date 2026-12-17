@@ -4,12 +4,28 @@ from pathlib import Path
 import pandas as pd
 import numpy as np
 
-# Run from the project root:  python scripts/dashboard/prep.py
-# Optional arguments: summary folder, folder holding <month>/Cnaes.zip, output folder.
-S = Path(sys.argv[1] if len(sys.argv) > 1 else "results/summary_tables")
-RAW = Path(sys.argv[2] if len(sys.argv) > 2 else "raw_data/reference/receita_dictionaries")
+
+def _guard(path, overwrite):
+    """Results are never overwritten silently: a new run goes in a new dated folder (scripts/new_run.py)."""
+    p = Path(path)
+    if p.exists() and any(p.iterdir()) and not overwrite:
+        sys.exit(f"{p} already has files. Start a new run folder with scripts/new_run.py, or pass --overwrite.")
+
+# Run from the project root:
+#   python scripts/dashboard/prep.py results/<run folder> [--overwrite]
+# Reads <run>/summary_tables and raw_data/reference (read-only); writes <run>/dashboard_data.
+import argparse
+ap = argparse.ArgumentParser()
+ap.add_argument("run", help="run folder, e.g. results/2026-12-17_national-monthly_v1")
+ap.add_argument("--overwrite", action="store_true")
+args = ap.parse_args()
+RUN = Path(args.run)
+S = RUN / "summary_tables"
+RAW = Path("raw_data/reference/receita_dictionaries")
 GEO = Path("raw_data/reference/geo")
-OUT = Path(sys.argv[3] if len(sys.argv) > 3 else "results/dashboard_data"); OUT.mkdir(parents=True, exist_ok=True)
+OUT = RUN / "dashboard_data"
+_guard(OUT, args.overwrite)
+OUT.mkdir(parents=True, exist_ok=True)
 F = ["Minimarkets", "Produce retailers", "Supermarkets", "Hypermarkets", "Convenience"]
 
 st = pd.read_csv(S / "stocks_uf.csv")
