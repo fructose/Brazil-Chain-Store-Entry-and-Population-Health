@@ -1,0 +1,51 @@
+key,format,cnae,activity,group,share_pct
+Minimarkets | 4723700,Minimarkets,4723700,Beverage retailers,UPF-leaning,26.8
+Minimarkets | 5611203,Minimarkets,5611203,"Snack bars, tea shops, juice bars and similar establishments",UPF-leaning,15.4
+Minimarkets | 4721102,Minimarkets,4721102,Bakeries and pastry shops primarily reselling goods,"Staple (bakery, dairy)",14.9
+Minimarkets | 4721103,Minimarkets,4721103,Dairy products and cold cuts,"Staple (bakery, dairy)",11.8
+Minimarkets | 4722901,Minimarkets,4722901,Butcher shops,Fresh,11.1
+Minimarkets | 4772500,Minimarkets,4772500,"Cosmetics, perfume and personal hygiene products",Non-food or other,11.0
+Minimarkets | 4729699,Minimarkets,4729699,General food retail or specialized food retail not elsewhere classified,Non-food or other,10.0
+Minimarkets | 4724500,Minimarkets,4724500,Fresh produce retailers,Fresh,9.6
+Minimarkets | 4789005,Minimarkets,4789005,Household cleaning and sanitizing products,Non-food or other,8.2
+Minimarkets | 4755502,Minimarkets,4755502,Sewing notions and haberdashery,Non-food or other,6.4
+Produce retailers | 4712100,Produce retailers,4712100,"Minimarkets, grocery stores and general food stores",Non-food or other,15.3
+Produce retailers | 4723700,Produce retailers,4723700,Beverage retailers,UPF-leaning,8.4
+Produce retailers | 4729699,Produce retailers,4729699,General food retail or specialized food retail not elsewhere classified,Non-food or other,8.2
+Produce retailers | 4721103,Produce retailers,4721103,Dairy products and cold cuts,"Staple (bakery, dairy)",6.8
+Produce retailers | 5611203,Produce retailers,5611203,"Snack bars, tea shops, juice bars and similar establishments",UPF-leaning,6.3
+Produce retailers | 5612100,Produce retailers,5612100,Mobile food services,Non-food or other,6.1
+Produce retailers | 4721102,Produce retailers,4721102,Bakeries and pastry shops primarily reselling goods,"Staple (bakery, dairy)",4.1
+Produce retailers | 4722901,Produce retailers,4722901,Butcher shops,Fresh,3.9
+Produce retailers | 5620104,Produce retailers,5620104,Prepared food supplied primarily for home consumption,Non-food or other,3.0
+Produce retailers | 4633801,Produce retailers,4633801,"Comércio atacadista de frutas, verduras, raízes, tubérculos, hortaliças e legumes frescos",Non-food or other,2.8
+Supermarkets | 4722901,Supermarkets,4722901,Butcher shops,Fresh,47.1
+Supermarkets | 4721102,Supermarkets,4721102,Bakeries and pastry shops primarily reselling goods,"Staple (bakery, dairy)",42.3
+Supermarkets | 5611203,Supermarkets,5611203,"Snack bars, tea shops, juice bars and similar establishments",UPF-leaning,35.2
+Supermarkets | 5611201,Supermarkets,5611201,Restaurants and similar establishments,Non-food or other,23.2
+Supermarkets | 4724500,Supermarkets,4724500,Fresh produce retailers,Fresh,23.1
+Supermarkets | 4723700,Supermarkets,4723700,Beverage retailers,UPF-leaning,18.7
+Supermarkets | 1091102,Supermarkets,1091102,"Bakery and pastry manufacturing, primarily own production","Staple (bakery, dairy)",15.5
+Supermarkets | 4721103,Supermarkets,4721103,Dairy products and cold cuts,"Staple (bakery, dairy)",14.1
+Supermarkets | 4772500,Supermarkets,4772500,"Cosmetics, perfume and personal hygiene products",Non-food or other,13.1
+Supermarkets | 4761003,Supermarkets,4761003,Stationery,Non-food or other,12.8
+Hypermarkets | 6619302,Hypermarkets,6619302,Correspondentes de instituições financeiras,Non-food or other,31.3
+Hypermarkets | 7490104,Hypermarkets,7490104,"Atividades de intermediação e agenciamento de serviços e negócios em geral, exceto imobiliários",Non-food or other,30.8
+Hypermarkets | 4691500,Hypermarkets,4691500,"Comércio atacadista de mercadorias em geral, com predominância de produtos alimentícios",Non-food or other,26.3
+Hypermarkets | 5212500,Hypermarkets,5212500,Carga e descarga,Non-food or other,22.7
+Hypermarkets | 5611203,Hypermarkets,5611203,"Snack bars, tea shops, juice bars and similar establishments",UPF-leaning,22.6
+Hypermarkets | 4722901,Hypermarkets,4722901,Butcher shops,Fresh,19.5
+Hypermarkets | 4721102,Hypermarkets,4721102,Bakeries and pastry shops primarily reselling goods,"Staple (bakery, dairy)",16.1
+Hypermarkets | 4721103,Hypermarkets,4721103,Dairy products and cold cuts,"Staple (bakery, dairy)",15.9
+Hypermarkets | 5620103,Hypermarkets,5620103,Cantinas - serviços de alimentação privativos,Non-food or other,14.2
+Hypermarkets | 4723700,Hypermarkets,4723700,Beverage retailers,UPF-leaning,10.4
+Convenience | 5611203,Convenience,5611203,"Snack bars, tea shops, juice bars and similar establishments",UPF-leaning,39.8
+Convenience | 4723700,Convenience,4723700,Beverage retailers,UPF-leaning,28.7
+Convenience | 4729699,Convenience,4729699,General food retail or specialized food retail not elsewhere classified,Non-food or other,23.5
+Convenience | 4712100,Convenience,4712100,"Minimarkets, grocery stores and general food stores",Non-food or other,22.5
+Convenience | 5611201,Convenience,5611201,Restaurants and similar establishments,Non-food or other,15.5
+Convenience | 4721102,Convenience,4721102,Bakeries and pastry shops primarily reselling goods,"Staple (bakery, dairy)",13.0
+Convenience | 4721104,Convenience,4721104,"Sweets, candies, chocolates and similar products",UPF-leaning,9.5
+Convenience | 4729601,Convenience,4729601,Tobacco shops,UPF-leaning,9.0
+Convenience | 5611204,Convenience,5611204,Bars and other beverage-serving establishments without entertainment,UPF-leaning,7.0
+Convenience | 4520005,Convenience,4520005,"Serviços de lavagem, lubrificação e polimento de veículos automotores",Non-food or other,6.3

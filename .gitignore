@@ -1,0 +1,12 @@
+# large data: kept on disk, not in git
+raw_data/receita_extracts/
+raw_data/receita_state/*.parquet
+raw_data/cnpj_three_state_extract/*.xlsx
+results/panel_monthly/snapshot=*/
+results/three_state_audit/work/
+_work/
+# python and OS clutter
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store

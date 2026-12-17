@@ -1,0 +1,51 @@
+Retail format,code,stores,share_pct,group,snapshot
+Convenience,4723700,6341,42.74,UPF-leaning,2026-12
+Convenience,5611203,5658,38.14,UPF-leaning,2026-12
+Convenience,4712100,3920,26.42,Other,2026-12
+Convenience,4729699,3511,23.67,Other,2026-12
+Convenience,5611201,2542,17.13,Other,2026-12
+Convenience,4729601,2181,14.7,UPF-leaning,2026-12
+Convenience,4721104,1777,11.98,UPF-leaning,2026-12
+Convenience,5611204,1555,10.48,UPF-leaning,2026-12
+Convenience,4721102,1451,9.78,Other,2026-12
+Convenience,4721103,1064,7.17,Other,2026-12
+Hypermarkets,6619302,1624,26.34,Other,2026-12
+Hypermarkets,7490104,1558,25.27,Other,2026-12
+Hypermarkets,4722901,1285,20.84,Fresh,2026-12
+Hypermarkets,4691500,1271,20.62,Other,2026-12
+Hypermarkets,5611203,1192,19.33,UPF-leaning,2026-12
+Hypermarkets,5212500,1178,19.11,Other,2026-12
+Hypermarkets,4721102,1057,17.15,Other,2026-12
+Hypermarkets,4721103,989,16.04,Other,2026-12
+Hypermarkets,4723700,882,14.31,UPF-leaning,2026-12
+Hypermarkets,4772500,722,11.71,Other,2026-12
+Minimarkets,4723700,149427,33.18,UPF-leaning,2026-12
+Minimarkets,4772500,80138,17.79,Other,2026-12
+Minimarkets,4721103,75495,16.76,Other,2026-12
+Minimarkets,4722901,59395,13.19,Fresh,2026-12
+Minimarkets,4721102,57862,12.85,Other,2026-12
+Minimarkets,4789005,53910,11.97,Other,2026-12
+Minimarkets,4724500,51098,11.34,Fresh,2026-12
+Minimarkets,5611203,46956,10.43,UPF-leaning,2026-12
+Minimarkets,4755502,45514,10.1,Other,2026-12
+Minimarkets,4729699,39552,8.78,Other,2026-12
+Produce retailers,4712100,17082,15.35,Other,2026-12
+Produce retailers,4723700,11861,10.66,UPF-leaning,2026-12
+Produce retailers,4729699,10555,9.48,Other,2026-12
+Produce retailers,4721103,10004,8.99,Other,2026-12
+Produce retailers,5612100,7148,6.42,Other,2026-12
+Produce retailers,4722901,5570,5.0,Fresh,2026-12
+Produce retailers,5611203,5140,4.62,UPF-leaning,2026-12
+Produce retailers,4772500,5096,4.58,Other,2026-12
+Produce retailers,4789099,4454,4.0,Other,2026-12
+Produce retailers,4721102,4412,3.96,Other,2026-12
+Supermarkets,4722901,26332,50.15,Fresh,2026-12
+Supermarkets,4721102,20655,39.34,Other,2026-12
+Supermarkets,5611203,15373,29.28,UPF-leaning,2026-12
+Supermarkets,4723700,15141,28.84,UPF-leaning,2026-12
+Supermarkets,4724500,14377,27.38,Fresh,2026-12
+Supermarkets,4721103,11025,21.0,Other,2026-12
+Supermarkets,4772500,9938,18.93,Other,2026-12
+Supermarkets,5611201,9864,18.79,Other,2026-12
+Supermarkets,4761003,9449,18.0,Other,2026-12
+Supermarkets,1091102,9093,17.32,Other,2026-12

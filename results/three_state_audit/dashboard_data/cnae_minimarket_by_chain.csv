@@ -1,0 +1,16 @@
+key,chain_status,profile,n2023,n2026,chg_pct,share2023_pct,share2026_pct
+"No chain store | Fresh, no UPF-leaning",No chain store,"Fresh, no UPF-leaning",2413,2280,-5.5,9.4,9.5
+No chain store | Both fresh and UPF-leaning,No chain store,Both fresh and UPF-leaning,2806,3301,17.6,11.0,13.8
+"No chain store | UPF-leaning, no fresh",No chain store,"UPF-leaning, no fresh",7425,7589,2.2,29.1,31.6
+No chain store | Other secondary codes only,No chain store,Other secondary codes only,4127,3895,-5.6,16.1,16.2
+No chain store | No secondary codes,No chain store,No secondary codes,8788,6923,-21.2,34.4,28.9
+"First chain entry 2024–26 | Fresh, no UPF-leaning",First chain entry 2024–26,"Fresh, no UPF-leaning",177,144,-18.6,8.4,7.7
+First chain entry 2024–26 | Both fresh and UPF-leaning,First chain entry 2024–26,Both fresh and UPF-leaning,195,193,-1.0,9.3,10.3
+"First chain entry 2024–26 | UPF-leaning, no fresh",First chain entry 2024–26,"UPF-leaning, no fresh",681,671,-1.5,32.5,35.9
+First chain entry 2024–26 | Other secondary codes only,First chain entry 2024–26,Other secondary codes only,298,289,-3.0,14.2,15.4
+First chain entry 2024–26 | No secondary codes,First chain entry 2024–26,No secondary codes,745,574,-23.0,35.5,30.7
+"Chain store already in 2023 | Fresh, no UPF-leaning",Chain store already in 2023,"Fresh, no UPF-leaning",8643,7856,-9.1,6.9,6.4
+Chain store already in 2023 | Both fresh and UPF-leaning,Chain store already in 2023,Both fresh and UPF-leaning,10085,10949,8.6,8.1,9.0
+"Chain store already in 2023 | UPF-leaning, no fresh",Chain store already in 2023,"UPF-leaning, no fresh",34812,38091,9.4,27.9,31.2
+Chain store already in 2023 | Other secondary codes only,Chain store already in 2023,Other secondary codes only,20452,21694,6.1,16.4,17.8
+Chain store already in 2023 | No secondary codes,Chain store already in 2023,No secondary codes,51003,43403,-14.9,40.8,35.6

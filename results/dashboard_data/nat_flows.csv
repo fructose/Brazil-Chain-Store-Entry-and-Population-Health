@@ -1,0 +1,1112 @@
+transition,format,component,stores,stock_start,month
+2023-05 to 2023-06,Convenience,Entry: older CNPJ reappearing,51,12327,2023-06
+2023-05 to 2023-06,Convenience,Entry: opened since last release,143,12327,2023-06
+2023-05 to 2023-06,Convenience,Exit: deregistered (baixada),69,12327,2023-06
+2023-05 to 2023-06,Convenience,Exit: suspended or void,2,12327,2023-06
+2023-05 to 2023-06,Convenience,Exit: switched to non-food activity,26,12327,2023-06
+2023-05 to 2023-06,Hypermarkets,Entry: older CNPJ reappearing,13,7242,2023-06
+2023-05 to 2023-06,Hypermarkets,Entry: opened since last release,19,7242,2023-06
+2023-05 to 2023-06,Hypermarkets,Exit: deregistered (baixada),15,7242,2023-06
+2023-05 to 2023-06,Hypermarkets,Exit: switched to non-food activity,6,7242,2023-06
+2023-05 to 2023-06,Minimarkets,Entry: older CNPJ reappearing,1786,475251,2023-06
+2023-05 to 2023-06,Minimarkets,Entry: opened since last release,3937,475251,2023-06
+2023-05 to 2023-06,Minimarkets,Exit: deregistered (baixada),3045,475251,2023-06
+2023-05 to 2023-06,Minimarkets,Exit: suspended or void,25,475251,2023-06
+2023-05 to 2023-06,Minimarkets,Exit: switched to non-food activity,984,475251,2023-06
+2023-05 to 2023-06,Produce retailers,Entry: older CNPJ reappearing,499,116489,2023-06
+2023-05 to 2023-06,Produce retailers,Entry: opened since last release,1319,116489,2023-06
+2023-05 to 2023-06,Produce retailers,Exit: deregistered (baixada),890,116489,2023-06
+2023-05 to 2023-06,Produce retailers,Exit: suspended or void,1,116489,2023-06
+2023-05 to 2023-06,Produce retailers,Exit: switched to non-food activity,393,116489,2023-06
+2023-05 to 2023-06,Supermarkets,Entry: older CNPJ reappearing,153,50876,2023-06
+2023-05 to 2023-06,Supermarkets,Entry: opened since last release,262,50876,2023-06
+2023-05 to 2023-06,Supermarkets,Exit: deregistered (baixada),138,50876,2023-06
+2023-05 to 2023-06,Supermarkets,Exit: suspended or void,14,50876,2023-06
+2023-05 to 2023-06,Supermarkets,Exit: switched to non-food activity,62,50876,2023-06
+2023-06 to 2023-07,Convenience,Entry: older CNPJ reappearing,69,12591,2023-07
+2023-06 to 2023-07,Convenience,Entry: opened since last release,158,12591,2023-07
+2023-06 to 2023-07,Convenience,Exit: deregistered (baixada),91,12591,2023-07
+2023-06 to 2023-07,Convenience,Exit: suspended or void,1,12591,2023-07
+2023-06 to 2023-07,Convenience,Exit: switched to non-food activity,42,12591,2023-07
+2023-06 to 2023-07,Hypermarkets,Entry: older CNPJ reappearing,26,7746,2023-07
+2023-06 to 2023-07,Hypermarkets,Entry: opened since last release,8,7746,2023-07
+2023-06 to 2023-07,Hypermarkets,Exit: deregistered (baixada),14,7746,2023-07
+2023-06 to 2023-07,Hypermarkets,Exit: switched to non-food activity,9,7746,2023-07
+2023-06 to 2023-07,Minimarkets,Entry: older CNPJ reappearing,1713,476924,2023-07
+2023-06 to 2023-07,Minimarkets,Entry: opened since last release,4153,476924,2023-07
+2023-06 to 2023-07,Minimarkets,Exit: declared inapta (unfit),3,476924,2023-07
+2023-06 to 2023-07,Minimarkets,Exit: deregistered (baixada),2835,476924,2023-07
+2023-06 to 2023-07,Minimarkets,Exit: suspended or void,30,476924,2023-07
+2023-06 to 2023-07,Minimarkets,Exit: switched to non-food activity,947,476924,2023-07
+2023-06 to 2023-07,Produce retailers,Entry: older CNPJ reappearing,362,117000,2023-07
+2023-06 to 2023-07,Produce retailers,Entry: opened since last release,1360,117000,2023-07
+2023-06 to 2023-07,Produce retailers,Exit: deregistered (baixada),794,117000,2023-07
+2023-06 to 2023-07,Produce retailers,Exit: suspended or void,2,117000,2023-07
+2023-06 to 2023-07,Produce retailers,Exit: switched to non-food activity,378,117000,2023-07
+2023-06 to 2023-07,Supermarkets,Entry: older CNPJ reappearing,120,51352,2023-07
+2023-06 to 2023-07,Supermarkets,Entry: opened since last release,260,51352,2023-07
+2023-06 to 2023-07,Supermarkets,Exit: deregistered (baixada),157,51352,2023-07
+2023-06 to 2023-07,Supermarkets,Exit: suspended or void,8,51352,2023-07
+2023-06 to 2023-07,Supermarkets,Exit: switched to non-food activity,86,51352,2023-07
+2023-07 to 2023-08,Convenience,Entry: older CNPJ reappearing,82,12630,2023-08
+2023-07 to 2023-08,Convenience,Entry: opened since last release,220,12630,2023-08
+2023-07 to 2023-08,Convenience,Exit: deregistered (baixada),138,12630,2023-08
+2023-07 to 2023-08,Convenience,Exit: suspended or void,1,12630,2023-08
+2023-07 to 2023-08,Convenience,Exit: switched to non-food activity,45,12630,2023-08
+2023-07 to 2023-08,Hypermarkets,Entry: older CNPJ reappearing,23,7805,2023-08
+2023-07 to 2023-08,Hypermarkets,Entry: opened since last release,55,7805,2023-08
+2023-07 to 2023-08,Hypermarkets,Exit: deregistered (baixada),30,7805,2023-08
+2023-07 to 2023-08,Hypermarkets,Exit: switched to non-food activity,6,7805,2023-08
+2023-07 to 2023-08,Minimarkets,Entry: older CNPJ reappearing,2175,478965,2023-08
+2023-07 to 2023-08,Minimarkets,Entry: opened since last release,5235,478965,2023-08
+2023-07 to 2023-08,Minimarkets,Exit: deregistered (baixada),3446,478965,2023-08
+2023-07 to 2023-08,Minimarkets,Exit: suspended or void,35,478965,2023-08
+2023-07 to 2023-08,Minimarkets,Exit: switched to non-food activity,1298,478965,2023-08
+2023-07 to 2023-08,Produce retailers,Entry: older CNPJ reappearing,519,117518,2023-08
+2023-07 to 2023-08,Produce retailers,Entry: opened since last release,1870,117518,2023-08
+2023-07 to 2023-08,Produce retailers,Exit: deregistered (baixada),947,117518,2023-08
+2023-07 to 2023-08,Produce retailers,Exit: suspended or void,12,117518,2023-08
+2023-07 to 2023-08,Produce retailers,Exit: switched to non-food activity,495,117518,2023-08
+2023-07 to 2023-08,Supermarkets,Entry: older CNPJ reappearing,146,51511,2023-08
+2023-07 to 2023-08,Supermarkets,Entry: opened since last release,328,51511,2023-08
+2023-07 to 2023-08,Supermarkets,Exit: deregistered (baixada),204,51511,2023-08
+2023-07 to 2023-08,Supermarkets,Exit: suspended or void,10,51511,2023-08
+2023-07 to 2023-08,Supermarkets,Exit: switched to non-food activity,90,51511,2023-08
+2023-08 to 2023-09,Convenience,Entry: older CNPJ reappearing,51,12760,2023-09
+2023-08 to 2023-09,Convenience,Entry: opened since last release,160,12760,2023-09
+2023-08 to 2023-09,Convenience,Exit: deregistered (baixada),54,12760,2023-09
+2023-08 to 2023-09,Convenience,Exit: suspended or void,3,12760,2023-09
+2023-08 to 2023-09,Convenience,Exit: switched to non-food activity,19,12760,2023-09
+2023-08 to 2023-09,Hypermarkets,Entry: older CNPJ reappearing,13,7361,2023-09
+2023-08 to 2023-09,Hypermarkets,Entry: opened since last release,15,7361,2023-09
+2023-08 to 2023-09,Hypermarkets,Exit: deregistered (baixada),21,7361,2023-09
+2023-08 to 2023-09,Hypermarkets,Exit: suspended or void,1,7361,2023-09
+2023-08 to 2023-09,Hypermarkets,Exit: switched to non-food activity,6,7361,2023-09
+2023-08 to 2023-09,Minimarkets,Entry: older CNPJ reappearing,1596,481596,2023-09
+2023-08 to 2023-09,Minimarkets,Entry: opened since last release,3783,481596,2023-09
+2023-08 to 2023-09,Minimarkets,Exit: deregistered (baixada),2628,481596,2023-09
+2023-08 to 2023-09,Minimarkets,Exit: suspended or void,30,481596,2023-09
+2023-08 to 2023-09,Minimarkets,Exit: switched to non-food activity,947,481596,2023-09
+2023-08 to 2023-09,Produce retailers,Entry: older CNPJ reappearing,372,118425,2023-09
+2023-08 to 2023-09,Produce retailers,Entry: opened since last release,1303,118425,2023-09
+2023-08 to 2023-09,Produce retailers,Exit: deregistered (baixada),723,118425,2023-09
+2023-08 to 2023-09,Produce retailers,Exit: suspended or void,9,118425,2023-09
+2023-08 to 2023-09,Produce retailers,Exit: switched to non-food activity,380,118425,2023-09
+2023-08 to 2023-09,Supermarkets,Entry: older CNPJ reappearing,135,51727,2023-09
+2023-08 to 2023-09,Supermarkets,Entry: opened since last release,245,51727,2023-09
+2023-08 to 2023-09,Supermarkets,Exit: deregistered (baixada),123,51727,2023-09
+2023-08 to 2023-09,Supermarkets,Exit: suspended or void,14,51727,2023-09
+2023-08 to 2023-09,Supermarkets,Exit: switched to non-food activity,66,51727,2023-09
+2023-09 to 2023-10,Convenience,Entry: older CNPJ reappearing,79,12738,2023-10
+2023-09 to 2023-10,Convenience,Entry: opened since last release,183,12738,2023-10
+2023-09 to 2023-10,Convenience,Exit: deregistered (baixada),85,12738,2023-10
+2023-09 to 2023-10,Convenience,Exit: suspended or void,2,12738,2023-10
+2023-09 to 2023-10,Convenience,Exit: switched to non-food activity,37,12738,2023-10
+2023-09 to 2023-10,Hypermarkets,Entry: older CNPJ reappearing,19,7591,2023-10
+2023-09 to 2023-10,Hypermarkets,Entry: opened since last release,23,7591,2023-10
+2023-09 to 2023-10,Hypermarkets,Exit: deregistered (baixada),15,7591,2023-10
+2023-09 to 2023-10,Hypermarkets,Exit: switched to non-food activity,7,7591,2023-10
+2023-09 to 2023-10,Minimarkets,Entry: older CNPJ reappearing,2045,483375,2023-10
+2023-09 to 2023-10,Minimarkets,Entry: opened since last release,4731,483375,2023-10
+2023-09 to 2023-10,Minimarkets,Exit: deregistered (baixada),3154,483375,2023-10
+2023-09 to 2023-10,Minimarkets,Exit: suspended or void,25,483375,2023-10
+2023-09 to 2023-10,Minimarkets,Exit: switched to non-food activity,1225,483375,2023-10
+2023-09 to 2023-10,Produce retailers,Entry: older CNPJ reappearing,421,118967,2023-10
+2023-09 to 2023-10,Produce retailers,Entry: opened since last release,1740,118967,2023-10
+2023-09 to 2023-10,Produce retailers,Exit: deregistered (baixada),935,118967,2023-10
+2023-09 to 2023-10,Produce retailers,Exit: suspended or void,7,118967,2023-10
+2023-09 to 2023-10,Produce retailers,Exit: switched to non-food activity,410,118967,2023-10
+2023-09 to 2023-10,Supermarkets,Entry: older CNPJ reappearing,130,51836,2023-10
+2023-09 to 2023-10,Supermarkets,Entry: opened since last release,327,51836,2023-10
+2023-09 to 2023-10,Supermarkets,Exit: deregistered (baixada),174,51836,2023-10
+2023-09 to 2023-10,Supermarkets,Exit: suspended or void,10,51836,2023-10
+2023-09 to 2023-10,Supermarkets,Exit: switched to non-food activity,107,51836,2023-10
+2023-10 to 2023-11,Convenience,Entry: older CNPJ reappearing,60,13069,2023-11
+2023-10 to 2023-11,Convenience,Entry: opened since last release,138,13069,2023-11
+2023-10 to 2023-11,Convenience,Exit: declared inapta (unfit),382,13069,2023-11
+2023-10 to 2023-11,Convenience,Exit: deregistered (baixada),106,13069,2023-11
+2023-10 to 2023-11,Convenience,Exit: suspended or void,4,13069,2023-11
+2023-10 to 2023-11,Convenience,Exit: switched to non-food activity,30,13069,2023-11
+2023-10 to 2023-11,Hypermarkets,Entry: older CNPJ reappearing,9,8297,2023-11
+2023-10 to 2023-11,Hypermarkets,Entry: opened since last release,18,8297,2023-11
+2023-10 to 2023-11,Hypermarkets,Exit: declared inapta (unfit),290,8297,2023-11
+2023-10 to 2023-11,Hypermarkets,Exit: deregistered (baixada),13,8297,2023-11
+2023-10 to 2023-11,Hypermarkets,Exit: suspended or void,1,8297,2023-11
+2023-10 to 2023-11,Hypermarkets,Exit: switched to non-food activity,6,8297,2023-11
+2023-10 to 2023-11,Minimarkets,Entry: older CNPJ reappearing,1557,485745,2023-11
+2023-10 to 2023-11,Minimarkets,Entry: opened since last release,3959,485745,2023-11
+2023-10 to 2023-11,Minimarkets,Exit: declared inapta (unfit),25846,485745,2023-11
+2023-10 to 2023-11,Minimarkets,Exit: deregistered (baixada),2686,485745,2023-11
+2023-10 to 2023-11,Minimarkets,Exit: suspended or void,23,485745,2023-11
+2023-10 to 2023-11,Minimarkets,Exit: switched to non-food activity,906,485745,2023-11
+2023-10 to 2023-11,Produce retailers,Entry: older CNPJ reappearing,364,119728,2023-11
+2023-10 to 2023-11,Produce retailers,Entry: opened since last release,1361,119728,2023-11
+2023-10 to 2023-11,Produce retailers,Exit: declared inapta (unfit),10206,119728,2023-11
+2023-10 to 2023-11,Produce retailers,Exit: deregistered (baixada),713,119728,2023-11
+2023-10 to 2023-11,Produce retailers,Exit: suspended or void,3,119728,2023-11
+2023-10 to 2023-11,Produce retailers,Exit: switched to non-food activity,355,119728,2023-11
+2023-10 to 2023-11,Supermarkets,Entry: older CNPJ reappearing,84,52135,2023-11
+2023-10 to 2023-11,Supermarkets,Entry: opened since last release,285,52135,2023-11
+2023-10 to 2023-11,Supermarkets,Exit: declared inapta (unfit),1049,52135,2023-11
+2023-10 to 2023-11,Supermarkets,Exit: deregistered (baixada),161,52135,2023-11
+2023-10 to 2023-11,Supermarkets,Exit: suspended or void,3,52135,2023-11
+2023-10 to 2023-11,Supermarkets,Exit: switched to non-food activity,70,52135,2023-11
+2023-11 to 2023-12,Convenience,Entry: older CNPJ reappearing,87,12750,2023-12
+2023-11 to 2023-12,Convenience,Entry: opened since last release,170,12750,2023-12
+2023-11 to 2023-12,Convenience,Exit: declared inapta (unfit),172,12750,2023-12
+2023-11 to 2023-12,Convenience,Exit: deregistered (baixada),78,12750,2023-12
+2023-11 to 2023-12,Convenience,Exit: suspended or void,3,12750,2023-12
+2023-11 to 2023-12,Convenience,Exit: switched to non-food activity,29,12750,2023-12
+2023-11 to 2023-12,Hypermarkets,Entry: older CNPJ reappearing,17,7618,2023-12
+2023-11 to 2023-12,Hypermarkets,Entry: opened since last release,32,7618,2023-12
+2023-11 to 2023-12,Hypermarkets,Exit: declared inapta (unfit),265,7618,2023-12
+2023-11 to 2023-12,Hypermarkets,Exit: deregistered (baixada),14,7618,2023-12
+2023-11 to 2023-12,Hypermarkets,Exit: suspended or void,1,7618,2023-12
+2023-11 to 2023-12,Hypermarkets,Exit: switched to non-food activity,10,7618,2023-12
+2023-11 to 2023-12,Minimarkets,Entry: older CNPJ reappearing,2338,461784,2023-12
+2023-11 to 2023-12,Minimarkets,Entry: opened since last release,3446,461784,2023-12
+2023-11 to 2023-12,Minimarkets,Exit: declared inapta (unfit),13930,461784,2023-12
+2023-11 to 2023-12,Minimarkets,Exit: deregistered (baixada),2584,461784,2023-12
+2023-11 to 2023-12,Minimarkets,Exit: suspended or void,26,461784,2023-12
+2023-11 to 2023-12,Minimarkets,Exit: switched to non-food activity,919,461784,2023-12
+2023-11 to 2023-12,Produce retailers,Entry: older CNPJ reappearing,510,110152,2023-12
+2023-11 to 2023-12,Produce retailers,Entry: opened since last release,1205,110152,2023-12
+2023-11 to 2023-12,Produce retailers,Exit: declared inapta (unfit),6366,110152,2023-12
+2023-11 to 2023-12,Produce retailers,Exit: deregistered (baixada),739,110152,2023-12
+2023-11 to 2023-12,Produce retailers,Exit: suspended or void,2,110152,2023-12
+2023-11 to 2023-12,Produce retailers,Exit: switched to non-food activity,323,110152,2023-12
+2023-11 to 2023-12,Supermarkets,Entry: older CNPJ reappearing,157,51252,2023-12
+2023-11 to 2023-12,Supermarkets,Entry: opened since last release,264,51252,2023-12
+2023-11 to 2023-12,Supermarkets,Exit: declared inapta (unfit),487,51252,2023-12
+2023-11 to 2023-12,Supermarkets,Exit: deregistered (baixada),155,51252,2023-12
+2023-11 to 2023-12,Supermarkets,Exit: suspended or void,5,51252,2023-12
+2023-11 to 2023-12,Supermarkets,Exit: switched to non-food activity,56,51252,2023-12
+2023-12 to 2024-01,Convenience,Entry: older CNPJ reappearing,60,12725,2024-01
+2023-12 to 2024-01,Convenience,Entry: opened since last release,145,12725,2024-01
+2023-12 to 2024-01,Convenience,Exit: deregistered (baixada),89,12725,2024-01
+2023-12 to 2024-01,Convenience,Exit: suspended or void,2,12725,2024-01
+2023-12 to 2024-01,Convenience,Exit: switched to non-food activity,24,12725,2024-01
+2023-12 to 2024-01,Hypermarkets,Entry: older CNPJ reappearing,61,6849,2024-01
+2023-12 to 2024-01,Hypermarkets,Entry: opened since last release,9,6849,2024-01
+2023-12 to 2024-01,Hypermarkets,Exit: deregistered (baixada),11,6849,2024-01
+2023-12 to 2024-01,Hypermarkets,Exit: suspended or void,4,6849,2024-01
+2023-12 to 2024-01,Hypermarkets,Exit: switched to non-food activity,8,6849,2024-01
+2023-12 to 2024-01,Minimarkets,Entry: older CNPJ reappearing,2863,450107,2024-01
+2023-12 to 2024-01,Minimarkets,Entry: opened since last release,3709,450107,2024-01
+2023-12 to 2024-01,Minimarkets,Exit: deregistered (baixada),3187,450107,2024-01
+2023-12 to 2024-01,Minimarkets,Exit: suspended or void,20,450107,2024-01
+2023-12 to 2024-01,Minimarkets,Exit: switched to non-food activity,1116,450107,2024-01
+2023-12 to 2024-01,Produce retailers,Entry: older CNPJ reappearing,577,104415,2024-01
+2023-12 to 2024-01,Produce retailers,Entry: opened since last release,1124,104415,2024-01
+2023-12 to 2024-01,Produce retailers,Exit: deregistered (baixada),765,104415,2024-01
+2023-12 to 2024-01,Produce retailers,Exit: suspended or void,3,104415,2024-01
+2023-12 to 2024-01,Produce retailers,Exit: switched to non-food activity,304,104415,2024-01
+2023-12 to 2024-01,Supermarkets,Entry: older CNPJ reappearing,220,50996,2024-01
+2023-12 to 2024-01,Supermarkets,Entry: opened since last release,249,50996,2024-01
+2023-12 to 2024-01,Supermarkets,Exit: deregistered (baixada),202,50996,2024-01
+2023-12 to 2024-01,Supermarkets,Exit: suspended or void,14,50996,2024-01
+2023-12 to 2024-01,Supermarkets,Exit: switched to non-food activity,83,50996,2024-01
+2024-01 to 2024-02,Convenience,Entry: older CNPJ reappearing,70,12772,2024-02
+2024-01 to 2024-02,Convenience,Entry: opened since last release,182,12772,2024-02
+2024-01 to 2024-02,Convenience,Exit: deregistered (baixada),87,12772,2024-02
+2024-01 to 2024-02,Convenience,Exit: suspended or void,2,12772,2024-02
+2024-01 to 2024-02,Convenience,Exit: switched to non-food activity,47,12772,2024-02
+2024-01 to 2024-02,Hypermarkets,Entry: older CNPJ reappearing,11,7270,2024-02
+2024-01 to 2024-02,Hypermarkets,Entry: opened since last release,18,7270,2024-02
+2024-01 to 2024-02,Hypermarkets,Exit: deregistered (baixada),18,7270,2024-02
+2024-01 to 2024-02,Hypermarkets,Exit: suspended or void,1,7270,2024-02
+2024-01 to 2024-02,Hypermarkets,Exit: switched to non-food activity,7,7270,2024-02
+2024-01 to 2024-02,Minimarkets,Entry: older CNPJ reappearing,2681,452342,2024-02
+2024-01 to 2024-02,Minimarkets,Entry: opened since last release,4452,452342,2024-02
+2024-01 to 2024-02,Minimarkets,Exit: deregistered (baixada),3555,452342,2024-02
+2024-01 to 2024-02,Minimarkets,Exit: suspended or void,41,452342,2024-02
+2024-01 to 2024-02,Minimarkets,Exit: switched to non-food activity,1393,452342,2024-02
+2024-01 to 2024-02,Produce retailers,Entry: older CNPJ reappearing,628,105018,2024-02
+2024-01 to 2024-02,Produce retailers,Entry: opened since last release,1484,105018,2024-02
+2024-01 to 2024-02,Produce retailers,Exit: deregistered (baixada),872,105018,2024-02
+2024-01 to 2024-02,Produce retailers,Exit: suspended or void,3,105018,2024-02
+2024-01 to 2024-02,Produce retailers,Exit: switched to non-food activity,378,105018,2024-02
+2024-01 to 2024-02,Supermarkets,Entry: older CNPJ reappearing,148,51202,2024-02
+2024-01 to 2024-02,Supermarkets,Entry: opened since last release,258,51202,2024-02
+2024-01 to 2024-02,Supermarkets,Exit: declared inapta (unfit),1,51202,2024-02
+2024-01 to 2024-02,Supermarkets,Exit: deregistered (baixada),157,51202,2024-02
+2024-01 to 2024-02,Supermarkets,Exit: suspended or void,14,51202,2024-02
+2024-01 to 2024-02,Supermarkets,Exit: switched to non-food activity,83,51202,2024-02
+2024-02 to 2024-03,Convenience,Entry: older CNPJ reappearing,70,12933,2024-03
+2024-02 to 2024-03,Convenience,Entry: opened since last release,164,12933,2024-03
+2024-02 to 2024-03,Convenience,Exit: deregistered (baixada),87,12933,2024-03
+2024-02 to 2024-03,Convenience,Exit: suspended or void,4,12933,2024-03
+2024-02 to 2024-03,Convenience,Exit: switched to non-food activity,38,12933,2024-03
+2024-02 to 2024-03,Hypermarkets,Entry: older CNPJ reappearing,15,7266,2024-03
+2024-02 to 2024-03,Hypermarkets,Entry: opened since last release,81,7266,2024-03
+2024-02 to 2024-03,Hypermarkets,Exit: deregistered (baixada),20,7266,2024-03
+2024-02 to 2024-03,Hypermarkets,Exit: suspended or void,3,7266,2024-03
+2024-02 to 2024-03,Hypermarkets,Exit: switched to non-food activity,16,7266,2024-03
+2024-02 to 2024-03,Minimarkets,Entry: older CNPJ reappearing,2006,454494,2024-03
+2024-02 to 2024-03,Minimarkets,Entry: opened since last release,4240,454494,2024-03
+2024-02 to 2024-03,Minimarkets,Exit: deregistered (baixada),2958,454494,2024-03
+2024-02 to 2024-03,Minimarkets,Exit: suspended or void,38,454494,2024-03
+2024-02 to 2024-03,Minimarkets,Exit: switched to non-food activity,989,454494,2024-03
+2024-02 to 2024-03,Produce retailers,Entry: older CNPJ reappearing,477,105856,2024-03
+2024-02 to 2024-03,Produce retailers,Entry: opened since last release,1442,105856,2024-03
+2024-02 to 2024-03,Produce retailers,Exit: deregistered (baixada),795,105856,2024-03
+2024-02 to 2024-03,Produce retailers,Exit: suspended or void,3,105856,2024-03
+2024-02 to 2024-03,Produce retailers,Exit: switched to non-food activity,329,105856,2024-03
+2024-02 to 2024-03,Supermarkets,Entry: older CNPJ reappearing,143,51121,2024-03
+2024-02 to 2024-03,Supermarkets,Entry: opened since last release,286,51121,2024-03
+2024-02 to 2024-03,Supermarkets,Exit: deregistered (baixada),168,51121,2024-03
+2024-02 to 2024-03,Supermarkets,Exit: suspended or void,6,51121,2024-03
+2024-02 to 2024-03,Supermarkets,Exit: switched to non-food activity,71,51121,2024-03
+2024-03 to 2024-04,Convenience,Entry: older CNPJ reappearing,75,13004,2024-04
+2024-03 to 2024-04,Convenience,Entry: opened since last release,210,13004,2024-04
+2024-03 to 2024-04,Convenience,Exit: deregistered (baixada),108,13004,2024-04
+2024-03 to 2024-04,Convenience,Exit: suspended or void,3,13004,2024-04
+2024-03 to 2024-04,Convenience,Exit: switched to non-food activity,36,13004,2024-04
+2024-03 to 2024-04,Hypermarkets,Entry: older CNPJ reappearing,33,7221,2024-04
+2024-03 to 2024-04,Hypermarkets,Entry: opened since last release,19,7221,2024-04
+2024-03 to 2024-04,Hypermarkets,Exit: deregistered (baixada),19,7221,2024-04
+2024-03 to 2024-04,Hypermarkets,Exit: switched to non-food activity,6,7221,2024-04
+2024-03 to 2024-04,Minimarkets,Entry: older CNPJ reappearing,2236,456742,2024-04
+2024-03 to 2024-04,Minimarkets,Entry: opened since last release,4956,456742,2024-04
+2024-03 to 2024-04,Minimarkets,Exit: deregistered (baixada),3632,456742,2024-04
+2024-03 to 2024-04,Minimarkets,Exit: suspended or void,51,456742,2024-04
+2024-03 to 2024-04,Minimarkets,Exit: switched to non-food activity,1128,456742,2024-04
+2024-03 to 2024-04,Produce retailers,Entry: older CNPJ reappearing,523,106625,2024-04
+2024-03 to 2024-04,Produce retailers,Entry: opened since last release,1687,106625,2024-04
+2024-03 to 2024-04,Produce retailers,Exit: deregistered (baixada),965,106625,2024-04
+2024-03 to 2024-04,Produce retailers,Exit: suspended or void,15,106625,2024-04
+2024-03 to 2024-04,Produce retailers,Exit: switched to non-food activity,381,106625,2024-04
+2024-03 to 2024-04,Supermarkets,Entry: older CNPJ reappearing,169,51578,2024-04
+2024-03 to 2024-04,Supermarkets,Entry: opened since last release,391,51578,2024-04
+2024-03 to 2024-04,Supermarkets,Exit: deregistered (baixada),203,51578,2024-04
+2024-03 to 2024-04,Supermarkets,Exit: suspended or void,10,51578,2024-04
+2024-03 to 2024-04,Supermarkets,Exit: switched to non-food activity,102,51578,2024-04
+2024-04 to 2024-05,Convenience,Entry: older CNPJ reappearing,72,13192,2024-05
+2024-04 to 2024-05,Convenience,Entry: opened since last release,155,13192,2024-05
+2024-04 to 2024-05,Convenience,Exit: deregistered (baixada),82,13192,2024-05
+2024-04 to 2024-05,Convenience,Exit: suspended or void,5,13192,2024-05
+2024-04 to 2024-05,Convenience,Exit: switched to non-food activity,50,13192,2024-05
+2024-04 to 2024-05,Hypermarkets,Entry: older CNPJ reappearing,18,7545,2024-05
+2024-04 to 2024-05,Hypermarkets,Entry: opened since last release,30,7545,2024-05
+2024-04 to 2024-05,Hypermarkets,Exit: deregistered (baixada),16,7545,2024-05
+2024-04 to 2024-05,Hypermarkets,Exit: switched to non-food activity,12,7545,2024-05
+2024-04 to 2024-05,Minimarkets,Entry: older CNPJ reappearing,2275,459089,2024-05
+2024-04 to 2024-05,Minimarkets,Entry: opened since last release,4049,459089,2024-05
+2024-04 to 2024-05,Minimarkets,Exit: deregistered (baixada),3929,459089,2024-05
+2024-04 to 2024-05,Minimarkets,Exit: suspended or void,33,459089,2024-05
+2024-04 to 2024-05,Minimarkets,Exit: switched to non-food activity,1127,459089,2024-05
+2024-04 to 2024-05,Produce retailers,Entry: older CNPJ reappearing,566,107463,2024-05
+2024-04 to 2024-05,Produce retailers,Entry: opened since last release,1404,107463,2024-05
+2024-04 to 2024-05,Produce retailers,Exit: deregistered (baixada),1128,107463,2024-05
+2024-04 to 2024-05,Produce retailers,Exit: suspended or void,9,107463,2024-05
+2024-04 to 2024-05,Produce retailers,Exit: switched to non-food activity,413,107463,2024-05
+2024-04 to 2024-05,Supermarkets,Entry: older CNPJ reappearing,138,51784,2024-05
+2024-04 to 2024-05,Supermarkets,Entry: opened since last release,302,51784,2024-05
+2024-04 to 2024-05,Supermarkets,Exit: deregistered (baixada),192,51784,2024-05
+2024-04 to 2024-05,Supermarkets,Exit: suspended or void,10,51784,2024-05
+2024-04 to 2024-05,Supermarkets,Exit: switched to non-food activity,84,51784,2024-05
+2024-05 to 2024-06,Convenience,Entry: older CNPJ reappearing,38,13062,2024-06
+2024-05 to 2024-06,Convenience,Entry: opened since last release,163,13062,2024-06
+2024-05 to 2024-06,Convenience,Exit: deregistered (baixada),50,13062,2024-06
+2024-05 to 2024-06,Convenience,Exit: switched to non-food activity,14,13062,2024-06
+2024-05 to 2024-06,Hypermarkets,Entry: older CNPJ reappearing,10,6330,2024-06
+2024-05 to 2024-06,Hypermarkets,Entry: opened since last release,10,6330,2024-06
+2024-05 to 2024-06,Hypermarkets,Exit: deregistered (baixada),12,6330,2024-06
+2024-05 to 2024-06,Hypermarkets,Exit: switched to non-food activity,3,6330,2024-06
+2024-05 to 2024-06,Minimarkets,Entry: older CNPJ reappearing,1439,460325,2024-06
+2024-05 to 2024-06,Minimarkets,Entry: opened since last release,3721,460325,2024-06
+2024-05 to 2024-06,Minimarkets,Exit: deregistered (baixada),2111,460325,2024-06
+2024-05 to 2024-06,Minimarkets,Exit: suspended or void,19,460325,2024-06
+2024-05 to 2024-06,Minimarkets,Exit: switched to non-food activity,654,460325,2024-06
+2024-05 to 2024-06,Produce retailers,Entry: older CNPJ reappearing,415,107851,2024-06
+2024-05 to 2024-06,Produce retailers,Entry: opened since last release,1196,107851,2024-06
+2024-05 to 2024-06,Produce retailers,Exit: deregistered (baixada),646,107851,2024-06
+2024-05 to 2024-06,Produce retailers,Exit: suspended or void,8,107851,2024-06
+2024-05 to 2024-06,Produce retailers,Exit: switched to non-food activity,205,107851,2024-06
+2024-05 to 2024-06,Supermarkets,Entry: older CNPJ reappearing,93,51481,2024-06
+2024-05 to 2024-06,Supermarkets,Entry: opened since last release,292,51481,2024-06
+2024-05 to 2024-06,Supermarkets,Exit: deregistered (baixada),116,51481,2024-06
+2024-05 to 2024-06,Supermarkets,Exit: suspended or void,2,51481,2024-06
+2024-05 to 2024-06,Supermarkets,Exit: switched to non-food activity,52,51481,2024-06
+2024-06 to 2024-07,Convenience,Entry: older CNPJ reappearing,71,13373,2024-07
+2024-06 to 2024-07,Convenience,Entry: opened since last release,207,13373,2024-07
+2024-06 to 2024-07,Convenience,Exit: deregistered (baixada),121,13373,2024-07
+2024-06 to 2024-07,Convenience,Exit: suspended or void,6,13373,2024-07
+2024-06 to 2024-07,Convenience,Exit: switched to non-food activity,41,13373,2024-07
+2024-06 to 2024-07,Hypermarkets,Entry: older CNPJ reappearing,19,7407,2024-07
+2024-06 to 2024-07,Hypermarkets,Entry: opened since last release,36,7407,2024-07
+2024-06 to 2024-07,Hypermarkets,Exit: deregistered (baixada),45,7407,2024-07
+2024-06 to 2024-07,Hypermarkets,Exit: switched to non-food activity,5,7407,2024-07
+2024-06 to 2024-07,Minimarkets,Entry: older CNPJ reappearing,2088,462699,2024-07
+2024-06 to 2024-07,Minimarkets,Entry: opened since last release,4865,462699,2024-07
+2024-06 to 2024-07,Minimarkets,Exit: deregistered (baixada),3259,462699,2024-07
+2024-06 to 2024-07,Minimarkets,Exit: suspended or void,60,462699,2024-07
+2024-06 to 2024-07,Minimarkets,Exit: switched to non-food activity,1133,462699,2024-07
+2024-06 to 2024-07,Produce retailers,Entry: older CNPJ reappearing,528,108584,2024-07
+2024-06 to 2024-07,Produce retailers,Entry: opened since last release,1600,108584,2024-07
+2024-06 to 2024-07,Produce retailers,Exit: deregistered (baixada),926,108584,2024-07
+2024-06 to 2024-07,Produce retailers,Exit: suspended or void,5,108584,2024-07
+2024-06 to 2024-07,Produce retailers,Exit: switched to non-food activity,415,108584,2024-07
+2024-06 to 2024-07,Supermarkets,Entry: older CNPJ reappearing,158,52205,2024-07
+2024-06 to 2024-07,Supermarkets,Entry: opened since last release,372,52205,2024-07
+2024-06 to 2024-07,Supermarkets,Exit: deregistered (baixada),185,52205,2024-07
+2024-06 to 2024-07,Supermarkets,Exit: suspended or void,48,52205,2024-07
+2024-06 to 2024-07,Supermarkets,Exit: switched to non-food activity,93,52205,2024-07
+2024-07 to 2024-08,Convenience,Entry: older CNPJ reappearing,46,13490,2024-08
+2024-07 to 2024-08,Convenience,Entry: opened since last release,174,13490,2024-08
+2024-07 to 2024-08,Convenience,Exit: declared inapta (unfit),137,13490,2024-08
+2024-07 to 2024-08,Convenience,Exit: deregistered (baixada),87,13490,2024-08
+2024-07 to 2024-08,Convenience,Exit: suspended or void,3,13490,2024-08
+2024-07 to 2024-08,Convenience,Exit: switched to non-food activity,36,13490,2024-08
+2024-07 to 2024-08,Hypermarkets,Entry: older CNPJ reappearing,13,6371,2024-08
+2024-07 to 2024-08,Hypermarkets,Entry: opened since last release,17,6371,2024-08
+2024-07 to 2024-08,Hypermarkets,Exit: declared inapta (unfit),99,6371,2024-08
+2024-07 to 2024-08,Hypermarkets,Exit: deregistered (baixada),22,6371,2024-08
+2024-07 to 2024-08,Hypermarkets,Exit: suspended or void,4,6371,2024-08
+2024-07 to 2024-08,Hypermarkets,Exit: switched to non-food activity,7,6371,2024-08
+2024-07 to 2024-08,Minimarkets,Entry: older CNPJ reappearing,1725,465202,2024-08
+2024-07 to 2024-08,Minimarkets,Entry: opened since last release,3978,465202,2024-08
+2024-07 to 2024-08,Minimarkets,Exit: declared inapta (unfit),3830,465202,2024-08
+2024-07 to 2024-08,Minimarkets,Exit: deregistered (baixada),2789,465202,2024-08
+2024-07 to 2024-08,Minimarkets,Exit: suspended or void,37,465202,2024-08
+2024-07 to 2024-08,Minimarkets,Exit: switched to non-food activity,1061,465202,2024-08
+2024-07 to 2024-08,Produce retailers,Entry: older CNPJ reappearing,461,109340,2024-08
+2024-07 to 2024-08,Produce retailers,Entry: opened since last release,1340,109340,2024-08
+2024-07 to 2024-08,Produce retailers,Exit: declared inapta (unfit),1251,109340,2024-08
+2024-07 to 2024-08,Produce retailers,Exit: deregistered (baixada),802,109340,2024-08
+2024-07 to 2024-08,Produce retailers,Exit: suspended or void,5,109340,2024-08
+2024-07 to 2024-08,Produce retailers,Exit: switched to non-food activity,353,109340,2024-08
+2024-07 to 2024-08,Supermarkets,Entry: older CNPJ reappearing,113,52518,2024-08
+2024-07 to 2024-08,Supermarkets,Entry: opened since last release,287,52518,2024-08
+2024-07 to 2024-08,Supermarkets,Exit: declared inapta (unfit),361,52518,2024-08
+2024-07 to 2024-08,Supermarkets,Exit: deregistered (baixada),185,52518,2024-08
+2024-07 to 2024-08,Supermarkets,Exit: suspended or void,10,52518,2024-08
+2024-07 to 2024-08,Supermarkets,Exit: switched to non-food activity,65,52518,2024-08
+2024-08 to 2024-09,Convenience,Entry: older CNPJ reappearing,64,13422,2024-09
+2024-08 to 2024-09,Convenience,Entry: opened since last release,198,13422,2024-09
+2024-08 to 2024-09,Convenience,Exit: declared inapta (unfit),551,13422,2024-09
+2024-08 to 2024-09,Convenience,Exit: deregistered (baixada),80,13422,2024-09
+2024-08 to 2024-09,Convenience,Exit: suspended or void,4,13422,2024-09
+2024-08 to 2024-09,Convenience,Exit: switched to non-food activity,47,13422,2024-09
+2024-08 to 2024-09,Hypermarkets,Entry: older CNPJ reappearing,22,7819,2024-09
+2024-08 to 2024-09,Hypermarkets,Entry: opened since last release,21,7819,2024-09
+2024-08 to 2024-09,Hypermarkets,Exit: declared inapta (unfit),604,7819,2024-09
+2024-08 to 2024-09,Hypermarkets,Exit: deregistered (baixada),13,7819,2024-09
+2024-08 to 2024-09,Hypermarkets,Exit: suspended or void,1,7819,2024-09
+2024-08 to 2024-09,Hypermarkets,Exit: switched to non-food activity,10,7819,2024-09
+2024-08 to 2024-09,Minimarkets,Entry: older CNPJ reappearing,2290,463162,2024-09
+2024-08 to 2024-09,Minimarkets,Entry: opened since last release,4803,463162,2024-09
+2024-08 to 2024-09,Minimarkets,Exit: declared inapta (unfit),30730,463162,2024-09
+2024-08 to 2024-09,Minimarkets,Exit: deregistered (baixada),3182,463162,2024-09
+2024-08 to 2024-09,Minimarkets,Exit: suspended or void,46,463162,2024-09
+2024-08 to 2024-09,Minimarkets,Exit: switched to non-food activity,1105,463162,2024-09
+2024-08 to 2024-09,Produce retailers,Entry: older CNPJ reappearing,573,108711,2024-09
+2024-08 to 2024-09,Produce retailers,Entry: opened since last release,1661,108711,2024-09
+2024-08 to 2024-09,Produce retailers,Exit: declared inapta (unfit),11284,108711,2024-09
+2024-08 to 2024-09,Produce retailers,Exit: deregistered (baixada),873,108711,2024-09
+2024-08 to 2024-09,Produce retailers,Exit: suspended or void,5,108711,2024-09
+2024-08 to 2024-09,Produce retailers,Exit: switched to non-food activity,334,108711,2024-09
+2024-08 to 2024-09,Supermarkets,Entry: older CNPJ reappearing,176,52344,2024-09
+2024-08 to 2024-09,Supermarkets,Entry: opened since last release,334,52344,2024-09
+2024-08 to 2024-09,Supermarkets,Exit: declared inapta (unfit),1431,52344,2024-09
+2024-08 to 2024-09,Supermarkets,Exit: deregistered (baixada),166,52344,2024-09
+2024-08 to 2024-09,Supermarkets,Exit: suspended or void,52,52344,2024-09
+2024-08 to 2024-09,Supermarkets,Exit: switched to non-food activity,129,52344,2024-09
+2024-09 to 2024-11,Convenience,Entry: older CNPJ reappearing,137,13070,2024-11
+2024-09 to 2024-11,Convenience,Entry: opened since last release,350,13070,2024-11
+2024-09 to 2024-11,Convenience,Exit: deregistered (baixada),139,13070,2024-11
+2024-09 to 2024-11,Convenience,Exit: suspended or void,3,13070,2024-11
+2024-09 to 2024-11,Convenience,Exit: switched to non-food activity,68,13070,2024-11
+2024-09 to 2024-11,Hypermarkets,Entry: older CNPJ reappearing,34,7191,2024-11
+2024-09 to 2024-11,Hypermarkets,Entry: opened since last release,52,7191,2024-11
+2024-09 to 2024-11,Hypermarkets,Exit: declared inapta (unfit),1,7191,2024-11
+2024-09 to 2024-11,Hypermarkets,Exit: deregistered (baixada),31,7191,2024-11
+2024-09 to 2024-11,Hypermarkets,Exit: suspended or void,6,7191,2024-11
+2024-09 to 2024-11,Hypermarkets,Exit: switched to non-food activity,6,7191,2024-11
+2024-09 to 2024-11,Minimarkets,Entry: older CNPJ reappearing,4690,435160,2024-11
+2024-09 to 2024-11,Minimarkets,Entry: opened since last release,7357,435160,2024-11
+2024-09 to 2024-11,Minimarkets,Exit: deregistered (baixada),4375,435160,2024-11
+2024-09 to 2024-11,Minimarkets,Exit: suspended or void,46,435160,2024-11
+2024-09 to 2024-11,Minimarkets,Exit: switched to non-food activity,1670,435160,2024-11
+2024-09 to 2024-11,Produce retailers,Entry: older CNPJ reappearing,1240,98437,2024-11
+2024-09 to 2024-11,Produce retailers,Entry: opened since last release,2280,98437,2024-11
+2024-09 to 2024-11,Produce retailers,Exit: deregistered (baixada),1194,98437,2024-11
+2024-09 to 2024-11,Produce retailers,Exit: suspended or void,10,98437,2024-11
+2024-09 to 2024-11,Produce retailers,Exit: switched to non-food activity,554,98437,2024-11
+2024-09 to 2024-11,Supermarkets,Entry: older CNPJ reappearing,288,51114,2024-11
+2024-09 to 2024-11,Supermarkets,Entry: opened since last release,566,51114,2024-11
+2024-09 to 2024-11,Supermarkets,Exit: deregistered (baixada),285,51114,2024-11
+2024-09 to 2024-11,Supermarkets,Exit: suspended or void,14,51114,2024-11
+2024-09 to 2024-11,Supermarkets,Exit: switched to non-food activity,151,51114,2024-11
+2024-11 to 2024-12,Convenience,Entry: older CNPJ reappearing,85,13360,2024-12
+2024-11 to 2024-12,Convenience,Entry: opened since last release,198,13360,2024-12
+2024-11 to 2024-12,Convenience,Exit: deregistered (baixada),81,13360,2024-12
+2024-11 to 2024-12,Convenience,Exit: suspended or void,6,13360,2024-12
+2024-11 to 2024-12,Convenience,Exit: switched to non-food activity,44,13360,2024-12
+2024-11 to 2024-12,Hypermarkets,Entry: older CNPJ reappearing,21,6182,2024-12
+2024-11 to 2024-12,Hypermarkets,Entry: opened since last release,32,6182,2024-12
+2024-11 to 2024-12,Hypermarkets,Exit: deregistered (baixada),20,6182,2024-12
+2024-11 to 2024-12,Hypermarkets,Exit: switched to non-food activity,4,6182,2024-12
+2024-11 to 2024-12,Minimarkets,Entry: older CNPJ reappearing,2571,441050,2024-12
+2024-11 to 2024-12,Minimarkets,Entry: opened since last release,4344,441050,2024-12
+2024-11 to 2024-12,Minimarkets,Exit: deregistered (baixada),3144,441050,2024-12
+2024-11 to 2024-12,Minimarkets,Exit: suspended or void,51,441050,2024-12
+2024-11 to 2024-12,Minimarkets,Exit: switched to non-food activity,1054,441050,2024-12
+2024-11 to 2024-12,Produce retailers,Entry: older CNPJ reappearing,700,100189,2024-12
+2024-11 to 2024-12,Produce retailers,Entry: opened since last release,1271,100189,2024-12
+2024-11 to 2024-12,Produce retailers,Exit: deregistered (baixada),744,100189,2024-12
+2024-11 to 2024-12,Produce retailers,Exit: suspended or void,7,100189,2024-12
+2024-11 to 2024-12,Produce retailers,Exit: switched to non-food activity,338,100189,2024-12
+2024-11 to 2024-12,Supermarkets,Entry: older CNPJ reappearing,211,51583,2024-12
+2024-11 to 2024-12,Supermarkets,Entry: opened since last release,349,51583,2024-12
+2024-11 to 2024-12,Supermarkets,Exit: deregistered (baixada),190,51583,2024-12
+2024-11 to 2024-12,Supermarkets,Exit: suspended or void,44,51583,2024-12
+2024-11 to 2024-12,Supermarkets,Exit: switched to non-food activity,61,51583,2024-12
+2024-12 to 2025-01,Convenience,Entry: older CNPJ reappearing,54,13516,2025-01
+2024-12 to 2025-01,Convenience,Entry: opened since last release,99,13516,2025-01
+2024-12 to 2025-01,Convenience,Exit: deregistered (baixada),50,13516,2025-01
+2024-12 to 2025-01,Convenience,Exit: suspended or void,2,13516,2025-01
+2024-12 to 2025-01,Convenience,Exit: switched to non-food activity,24,13516,2025-01
+2024-12 to 2025-01,Hypermarkets,Entry: older CNPJ reappearing,30,6695,2025-01
+2024-12 to 2025-01,Hypermarkets,Entry: opened since last release,11,6695,2025-01
+2024-12 to 2025-01,Hypermarkets,Exit: deregistered (baixada),24,6695,2025-01
+2024-12 to 2025-01,Hypermarkets,Exit: suspended or void,1,6695,2025-01
+2024-12 to 2025-01,Hypermarkets,Exit: switched to non-food activity,7,6695,2025-01
+2024-12 to 2025-01,Minimarkets,Entry: older CNPJ reappearing,1785,443717,2025-01
+2024-12 to 2025-01,Minimarkets,Entry: opened since last release,3164,443717,2025-01
+2024-12 to 2025-01,Minimarkets,Exit: declared inapta (unfit),2,443717,2025-01
+2024-12 to 2025-01,Minimarkets,Exit: deregistered (baixada),2419,443717,2025-01
+2024-12 to 2025-01,Minimarkets,Exit: suspended or void,22,443717,2025-01
+2024-12 to 2025-01,Minimarkets,Exit: switched to non-food activity,871,443717,2025-01
+2024-12 to 2025-01,Produce retailers,Entry: older CNPJ reappearing,471,101049,2025-01
+2024-12 to 2025-01,Produce retailers,Entry: opened since last release,1008,101049,2025-01
+2024-12 to 2025-01,Produce retailers,Exit: deregistered (baixada),639,101049,2025-01
+2024-12 to 2025-01,Produce retailers,Exit: suspended or void,2,101049,2025-01
+2024-12 to 2025-01,Produce retailers,Exit: switched to non-food activity,271,101049,2025-01
+2024-12 to 2025-01,Supermarkets,Entry: older CNPJ reappearing,121,51869,2025-01
+2024-12 to 2025-01,Supermarkets,Entry: opened since last release,173,51869,2025-01
+2024-12 to 2025-01,Supermarkets,Exit: deregistered (baixada),121,51869,2025-01
+2024-12 to 2025-01,Supermarkets,Exit: suspended or void,15,51869,2025-01
+2024-12 to 2025-01,Supermarkets,Exit: switched to non-food activity,80,51869,2025-01
+2025-01 to 2025-02,Convenience,Entry: older CNPJ reappearing,101,13555,2025-02
+2025-01 to 2025-02,Convenience,Entry: opened since last release,214,13555,2025-02
+2025-01 to 2025-02,Convenience,Exit: deregistered (baixada),90,13555,2025-02
+2025-01 to 2025-02,Convenience,Exit: suspended or void,4,13555,2025-02
+2025-01 to 2025-02,Convenience,Exit: switched to non-food activity,41,13555,2025-02
+2025-01 to 2025-02,Hypermarkets,Entry: older CNPJ reappearing,15,6858,2025-02
+2025-01 to 2025-02,Hypermarkets,Entry: opened since last release,28,6858,2025-02
+2025-01 to 2025-02,Hypermarkets,Exit: deregistered (baixada),11,6858,2025-02
+2025-01 to 2025-02,Hypermarkets,Exit: suspended or void,7,6858,2025-02
+2025-01 to 2025-02,Hypermarkets,Exit: switched to non-food activity,11,6858,2025-02
+2025-01 to 2025-02,Minimarkets,Entry: older CNPJ reappearing,3203,445340,2025-02
+2025-01 to 2025-02,Minimarkets,Entry: opened since last release,6114,445340,2025-02
+2025-01 to 2025-02,Minimarkets,Exit: deregistered (baixada),3559,445340,2025-02
+2025-01 to 2025-02,Minimarkets,Exit: suspended or void,55,445340,2025-02
+2025-01 to 2025-02,Minimarkets,Exit: switched to non-food activity,2007,445340,2025-02
+2025-01 to 2025-02,Produce retailers,Entry: older CNPJ reappearing,950,101607,2025-02
+2025-01 to 2025-02,Produce retailers,Entry: opened since last release,2058,101607,2025-02
+2025-01 to 2025-02,Produce retailers,Exit: deregistered (baixada),951,101607,2025-02
+2025-01 to 2025-02,Produce retailers,Exit: suspended or void,8,101607,2025-02
+2025-01 to 2025-02,Produce retailers,Exit: switched to non-food activity,596,101607,2025-02
+2025-01 to 2025-02,Supermarkets,Entry: older CNPJ reappearing,168,51967,2025-02
+2025-01 to 2025-02,Supermarkets,Entry: opened since last release,316,51967,2025-02
+2025-01 to 2025-02,Supermarkets,Exit: deregistered (baixada),148,51967,2025-02
+2025-01 to 2025-02,Supermarkets,Exit: suspended or void,10,51967,2025-02
+2025-01 to 2025-02,Supermarkets,Exit: switched to non-food activity,105,51967,2025-02
+2025-02 to 2025-03,Convenience,Entry: older CNPJ reappearing,104,13730,2025-03
+2025-02 to 2025-03,Convenience,Entry: opened since last release,275,13730,2025-03
+2025-02 to 2025-03,Convenience,Exit: deregistered (baixada),147,13730,2025-03
+2025-02 to 2025-03,Convenience,Exit: suspended or void,2,13730,2025-03
+2025-02 to 2025-03,Convenience,Exit: switched to non-food activity,61,13730,2025-03
+2025-02 to 2025-03,Hypermarkets,Entry: older CNPJ reappearing,29,6574,2025-03
+2025-02 to 2025-03,Hypermarkets,Entry: opened since last release,21,6574,2025-03
+2025-02 to 2025-03,Hypermarkets,Exit: deregistered (baixada),24,6574,2025-03
+2025-02 to 2025-03,Hypermarkets,Exit: suspended or void,4,6574,2025-03
+2025-02 to 2025-03,Hypermarkets,Exit: switched to non-food activity,10,6574,2025-03
+2025-02 to 2025-03,Minimarkets,Entry: older CNPJ reappearing,3087,449026,2025-03
+2025-02 to 2025-03,Minimarkets,Entry: opened since last release,6499,449026,2025-03
+2025-02 to 2025-03,Minimarkets,Exit: deregistered (baixada),4659,449026,2025-03
+2025-02 to 2025-03,Minimarkets,Exit: suspended or void,55,449026,2025-03
+2025-02 to 2025-03,Minimarkets,Exit: switched to non-food activity,1669,449026,2025-03
+2025-02 to 2025-03,Produce retailers,Entry: older CNPJ reappearing,767,103045,2025-03
+2025-02 to 2025-03,Produce retailers,Entry: opened since last release,1946,103045,2025-03
+2025-02 to 2025-03,Produce retailers,Exit: deregistered (baixada),1201,103045,2025-03
+2025-02 to 2025-03,Produce retailers,Exit: suspended or void,13,103045,2025-03
+2025-02 to 2025-03,Produce retailers,Exit: switched to non-food activity,486,103045,2025-03
+2025-02 to 2025-03,Supermarkets,Entry: older CNPJ reappearing,229,52216,2025-03
+2025-02 to 2025-03,Supermarkets,Entry: opened since last release,479,52216,2025-03
+2025-02 to 2025-03,Supermarkets,Exit: deregistered (baixada),216,52216,2025-03
+2025-02 to 2025-03,Supermarkets,Exit: suspended or void,9,52216,2025-03
+2025-02 to 2025-03,Supermarkets,Exit: switched to non-food activity,120,52216,2025-03
+2025-03 to 2025-04,Convenience,Entry: older CNPJ reappearing,64,13706,2025-04
+2025-03 to 2025-04,Convenience,Entry: opened since last release,161,13706,2025-04
+2025-03 to 2025-04,Convenience,Exit: deregistered (baixada),61,13706,2025-04
+2025-03 to 2025-04,Convenience,Exit: suspended or void,1,13706,2025-04
+2025-03 to 2025-04,Convenience,Exit: switched to non-food activity,41,13706,2025-04
+2025-03 to 2025-04,Hypermarkets,Entry: older CNPJ reappearing,12,6562,2025-04
+2025-03 to 2025-04,Hypermarkets,Entry: opened since last release,15,6562,2025-04
+2025-03 to 2025-04,Hypermarkets,Exit: deregistered (baixada),43,6562,2025-04
+2025-03 to 2025-04,Hypermarkets,Exit: switched to non-food activity,5,6562,2025-04
+2025-03 to 2025-04,Minimarkets,Entry: older CNPJ reappearing,1827,452220,2025-04
+2025-03 to 2025-04,Minimarkets,Entry: opened since last release,4158,452220,2025-04
+2025-03 to 2025-04,Minimarkets,Exit: declared inapta (unfit),1,452220,2025-04
+2025-03 to 2025-04,Minimarkets,Exit: deregistered (baixada),2959,452220,2025-04
+2025-03 to 2025-04,Minimarkets,Exit: suspended or void,36,452220,2025-04
+2025-03 to 2025-04,Minimarkets,Exit: switched to non-food activity,998,452220,2025-04
+2025-03 to 2025-04,Produce retailers,Entry: older CNPJ reappearing,496,104016,2025-04
+2025-03 to 2025-04,Produce retailers,Entry: opened since last release,1228,104016,2025-04
+2025-03 to 2025-04,Produce retailers,Exit: deregistered (baixada),746,104016,2025-04
+2025-03 to 2025-04,Produce retailers,Exit: suspended or void,9,104016,2025-04
+2025-03 to 2025-04,Produce retailers,Exit: switched to non-food activity,295,104016,2025-04
+2025-03 to 2025-04,Supermarkets,Entry: older CNPJ reappearing,117,52626,2025-04
+2025-03 to 2025-04,Supermarkets,Entry: opened since last release,314,52626,2025-04
+2025-03 to 2025-04,Supermarkets,Exit: declared inapta (unfit),2,52626,2025-04
+2025-03 to 2025-04,Supermarkets,Exit: deregistered (baixada),179,52626,2025-04
+2025-03 to 2025-04,Supermarkets,Exit: suspended or void,16,52626,2025-04
+2025-03 to 2025-04,Supermarkets,Exit: switched to non-food activity,86,52626,2025-04
+2025-04 to 2025-05,Convenience,Entry: older CNPJ reappearing,46,13825,2025-05
+2025-04 to 2025-05,Convenience,Entry: opened since last release,110,13825,2025-05
+2025-04 to 2025-05,Convenience,Exit: deregistered (baixada),44,13825,2025-05
+2025-04 to 2025-05,Convenience,Exit: switched to non-food activity,24,13825,2025-05
+2025-04 to 2025-05,Hypermarkets,Entry: older CNPJ reappearing,9,5939,2025-05
+2025-04 to 2025-05,Hypermarkets,Entry: opened since last release,14,5939,2025-05
+2025-04 to 2025-05,Hypermarkets,Exit: deregistered (baixada),10,5939,2025-05
+2025-04 to 2025-05,Hypermarkets,Exit: suspended or void,6,5939,2025-05
+2025-04 to 2025-05,Hypermarkets,Exit: switched to non-food activity,5,5939,2025-05
+2025-04 to 2025-05,Minimarkets,Entry: older CNPJ reappearing,1217,454198,2025-05
+2025-04 to 2025-05,Minimarkets,Entry: opened since last release,2825,454198,2025-05
+2025-04 to 2025-05,Minimarkets,Exit: declared inapta (unfit),1,454198,2025-05
+2025-04 to 2025-05,Minimarkets,Exit: deregistered (baixada),2039,454198,2025-05
+2025-04 to 2025-05,Minimarkets,Exit: suspended or void,29,454198,2025-05
+2025-04 to 2025-05,Minimarkets,Exit: switched to non-food activity,668,454198,2025-05
+2025-04 to 2025-05,Produce retailers,Entry: older CNPJ reappearing,304,104668,2025-05
+2025-04 to 2025-05,Produce retailers,Entry: opened since last release,912,104668,2025-05
+2025-04 to 2025-05,Produce retailers,Exit: deregistered (baixada),556,104668,2025-05
+2025-04 to 2025-05,Produce retailers,Exit: suspended or void,5,104668,2025-05
+2025-04 to 2025-05,Produce retailers,Exit: switched to non-food activity,219,104668,2025-05
+2025-04 to 2025-05,Supermarkets,Entry: older CNPJ reappearing,87,52640,2025-05
+2025-04 to 2025-05,Supermarkets,Entry: opened since last release,188,52640,2025-05
+2025-04 to 2025-05,Supermarkets,Exit: deregistered (baixada),87,52640,2025-05
+2025-04 to 2025-05,Supermarkets,Exit: suspended or void,8,52640,2025-05
+2025-04 to 2025-05,Supermarkets,Exit: switched to non-food activity,75,52640,2025-05
+2025-05 to 2025-06,Convenience,Entry: older CNPJ reappearing,72,14162,2025-06
+2025-05 to 2025-06,Convenience,Entry: opened since last release,220,14162,2025-06
+2025-05 to 2025-06,Convenience,Exit: deregistered (baixada),118,14162,2025-06
+2025-05 to 2025-06,Convenience,Exit: suspended or void,4,14162,2025-06
+2025-05 to 2025-06,Convenience,Exit: switched to non-food activity,45,14162,2025-06
+2025-05 to 2025-06,Hypermarkets,Entry: older CNPJ reappearing,25,7004,2025-06
+2025-05 to 2025-06,Hypermarkets,Entry: opened since last release,30,7004,2025-06
+2025-05 to 2025-06,Hypermarkets,Exit: deregistered (baixada),24,7004,2025-06
+2025-05 to 2025-06,Hypermarkets,Exit: suspended or void,2,7004,2025-06
+2025-05 to 2025-06,Hypermarkets,Exit: switched to non-food activity,2,7004,2025-06
+2025-05 to 2025-06,Minimarkets,Entry: older CNPJ reappearing,2238,455495,2025-06
+2025-05 to 2025-06,Minimarkets,Entry: opened since last release,5142,455495,2025-06
+2025-05 to 2025-06,Minimarkets,Exit: deregistered (baixada),3823,455495,2025-06
+2025-05 to 2025-06,Minimarkets,Exit: suspended or void,47,455495,2025-06
+2025-05 to 2025-06,Minimarkets,Exit: switched to non-food activity,1208,455495,2025-06
+2025-05 to 2025-06,Produce retailers,Entry: older CNPJ reappearing,586,105091,2025-06
+2025-05 to 2025-06,Produce retailers,Entry: opened since last release,1823,105091,2025-06
+2025-05 to 2025-06,Produce retailers,Exit: deregistered (baixada),1021,105091,2025-06
+2025-05 to 2025-06,Produce retailers,Exit: suspended or void,10,105091,2025-06
+2025-05 to 2025-06,Produce retailers,Exit: switched to non-food activity,414,105091,2025-06
+2025-05 to 2025-06,Supermarkets,Entry: older CNPJ reappearing,160,52925,2025-06
+2025-05 to 2025-06,Supermarkets,Entry: opened since last release,378,52925,2025-06
+2025-05 to 2025-06,Supermarkets,Exit: deregistered (baixada),184,52925,2025-06
+2025-05 to 2025-06,Supermarkets,Exit: suspended or void,15,52925,2025-06
+2025-05 to 2025-06,Supermarkets,Exit: switched to non-food activity,85,52925,2025-06
+2025-06 to 2025-07,Convenience,Entry: older CNPJ reappearing,64,14288,2025-07
+2025-06 to 2025-07,Convenience,Entry: opened since last release,156,14288,2025-07
+2025-06 to 2025-07,Convenience,Exit: deregistered (baixada),95,14288,2025-07
+2025-06 to 2025-07,Convenience,Exit: suspended or void,2,14288,2025-07
+2025-06 to 2025-07,Convenience,Exit: switched to non-food activity,36,14288,2025-07
+2025-06 to 2025-07,Hypermarkets,Entry: older CNPJ reappearing,7,6965,2025-07
+2025-06 to 2025-07,Hypermarkets,Entry: opened since last release,19,6965,2025-07
+2025-06 to 2025-07,Hypermarkets,Exit: deregistered (baixada),14,6965,2025-07
+2025-06 to 2025-07,Hypermarkets,Exit: suspended or void,4,6965,2025-07
+2025-06 to 2025-07,Hypermarkets,Exit: switched to non-food activity,4,6965,2025-07
+2025-06 to 2025-07,Minimarkets,Entry: older CNPJ reappearing,1522,457802,2025-07
+2025-06 to 2025-07,Minimarkets,Entry: opened since last release,3695,457802,2025-07
+2025-06 to 2025-07,Minimarkets,Exit: declared inapta (unfit),2,457802,2025-07
+2025-06 to 2025-07,Minimarkets,Exit: deregistered (baixada),2693,457802,2025-07
+2025-06 to 2025-07,Minimarkets,Exit: suspended or void,30,457802,2025-07
+2025-06 to 2025-07,Minimarkets,Exit: switched to non-food activity,845,457802,2025-07
+2025-06 to 2025-07,Produce retailers,Entry: older CNPJ reappearing,407,106036,2025-07
+2025-06 to 2025-07,Produce retailers,Entry: opened since last release,1270,106036,2025-07
+2025-06 to 2025-07,Produce retailers,Exit: deregistered (baixada),752,106036,2025-07
+2025-06 to 2025-07,Produce retailers,Exit: suspended or void,7,106036,2025-07
+2025-06 to 2025-07,Produce retailers,Exit: switched to non-food activity,304,106036,2025-07
+2025-06 to 2025-07,Supermarkets,Entry: older CNPJ reappearing,114,53191,2025-07
+2025-06 to 2025-07,Supermarkets,Entry: opened since last release,306,53191,2025-07
+2025-06 to 2025-07,Supermarkets,Exit: deregistered (baixada),114,53191,2025-07
+2025-06 to 2025-07,Supermarkets,Exit: suspended or void,7,53191,2025-07
+2025-06 to 2025-07,Supermarkets,Exit: switched to non-food activity,49,53191,2025-07
+2025-07 to 2025-08,Convenience,Entry: older CNPJ reappearing,68,14197,2025-08
+2025-07 to 2025-08,Convenience,Entry: opened since last release,192,14197,2025-08
+2025-07 to 2025-08,Convenience,Exit: deregistered (baixada),137,14197,2025-08
+2025-07 to 2025-08,Convenience,Exit: suspended or void,2,14197,2025-08
+2025-07 to 2025-08,Convenience,Exit: switched to non-food activity,52,14197,2025-08
+2025-07 to 2025-08,Hypermarkets,Entry: older CNPJ reappearing,9,6789,2025-08
+2025-07 to 2025-08,Hypermarkets,Entry: opened since last release,29,6789,2025-08
+2025-07 to 2025-08,Hypermarkets,Exit: deregistered (baixada),85,6789,2025-08
+2025-07 to 2025-08,Hypermarkets,Exit: suspended or void,1,6789,2025-08
+2025-07 to 2025-08,Hypermarkets,Exit: switched to non-food activity,4,6789,2025-08
+2025-07 to 2025-08,Minimarkets,Entry: older CNPJ reappearing,1659,459425,2025-08
+2025-07 to 2025-08,Minimarkets,Entry: opened since last release,3965,459425,2025-08
+2025-07 to 2025-08,Minimarkets,Exit: deregistered (baixada),2654,459425,2025-08
+2025-07 to 2025-08,Minimarkets,Exit: suspended or void,41,459425,2025-08
+2025-07 to 2025-08,Minimarkets,Exit: switched to non-food activity,947,459425,2025-08
+2025-07 to 2025-08,Produce retailers,Entry: older CNPJ reappearing,446,106650,2025-08
+2025-07 to 2025-08,Produce retailers,Entry: opened since last release,1459,106650,2025-08
+2025-07 to 2025-08,Produce retailers,Exit: deregistered (baixada),714,106650,2025-08
+2025-07 to 2025-08,Produce retailers,Exit: suspended or void,7,106650,2025-08
+2025-07 to 2025-08,Produce retailers,Exit: switched to non-food activity,278,106650,2025-08
+2025-07 to 2025-08,Supermarkets,Entry: older CNPJ reappearing,117,53471,2025-08
+2025-07 to 2025-08,Supermarkets,Entry: opened since last release,272,53471,2025-08
+2025-07 to 2025-08,Supermarkets,Exit: deregistered (baixada),179,53471,2025-08
+2025-07 to 2025-08,Supermarkets,Exit: suspended or void,13,53471,2025-08
+2025-07 to 2025-08,Supermarkets,Exit: switched to non-food activity,98,53471,2025-08
+2025-08 to 2025-09,Convenience,Entry: older CNPJ reappearing,84,14445,2025-09
+2025-08 to 2025-09,Convenience,Entry: opened since last release,213,14445,2025-09
+2025-08 to 2025-09,Convenience,Exit: deregistered (baixada),73,14445,2025-09
+2025-08 to 2025-09,Convenience,Exit: suspended or void,1,14445,2025-09
+2025-08 to 2025-09,Convenience,Exit: switched to non-food activity,47,14445,2025-09
+2025-08 to 2025-09,Hypermarkets,Entry: older CNPJ reappearing,21,6437,2025-09
+2025-08 to 2025-09,Hypermarkets,Entry: opened since last release,23,6437,2025-09
+2025-08 to 2025-09,Hypermarkets,Exit: deregistered (baixada),15,6437,2025-09
+2025-08 to 2025-09,Hypermarkets,Exit: suspended or void,1,6437,2025-09
+2025-08 to 2025-09,Hypermarkets,Exit: switched to non-food activity,7,6437,2025-09
+2025-08 to 2025-09,Minimarkets,Entry: older CNPJ reappearing,2094,461379,2025-09
+2025-08 to 2025-09,Minimarkets,Entry: opened since last release,5173,461379,2025-09
+2025-08 to 2025-09,Minimarkets,Exit: deregistered (baixada),3247,461379,2025-09
+2025-08 to 2025-09,Minimarkets,Exit: suspended or void,40,461379,2025-09
+2025-08 to 2025-09,Minimarkets,Exit: switched to non-food activity,1197,461379,2025-09
+2025-08 to 2025-09,Produce retailers,Entry: older CNPJ reappearing,494,107543,2025-09
+2025-08 to 2025-09,Produce retailers,Entry: opened since last release,1870,107543,2025-09
+2025-08 to 2025-09,Produce retailers,Exit: deregistered (baixada),929,107543,2025-09
+2025-08 to 2025-09,Produce retailers,Exit: suspended or void,6,107543,2025-09
+2025-08 to 2025-09,Produce retailers,Exit: switched to non-food activity,414,107543,2025-09
+2025-08 to 2025-09,Supermarkets,Entry: older CNPJ reappearing,139,53501,2025-09
+2025-08 to 2025-09,Supermarkets,Entry: opened since last release,327,53501,2025-09
+2025-08 to 2025-09,Supermarkets,Exit: declared inapta (unfit),1,53501,2025-09
+2025-08 to 2025-09,Supermarkets,Exit: deregistered (baixada),197,53501,2025-09
+2025-08 to 2025-09,Supermarkets,Exit: suspended or void,10,53501,2025-09
+2025-08 to 2025-09,Supermarkets,Exit: switched to non-food activity,69,53501,2025-09
+2025-09 to 2025-10,Convenience,Entry: older CNPJ reappearing,66,14527,2025-10
+2025-09 to 2025-10,Convenience,Entry: opened since last release,198,14527,2025-10
+2025-09 to 2025-10,Convenience,Exit: deregistered (baixada),113,14527,2025-10
+2025-09 to 2025-10,Convenience,Exit: suspended or void,6,14527,2025-10
+2025-09 to 2025-10,Convenience,Exit: switched to non-food activity,35,14527,2025-10
+2025-09 to 2025-10,Hypermarkets,Entry: older CNPJ reappearing,19,6591,2025-10
+2025-09 to 2025-10,Hypermarkets,Entry: opened since last release,11,6591,2025-10
+2025-09 to 2025-10,Hypermarkets,Exit: deregistered (baixada),17,6591,2025-10
+2025-09 to 2025-10,Hypermarkets,Exit: suspended or void,12,6591,2025-10
+2025-09 to 2025-10,Hypermarkets,Exit: switched to non-food activity,9,6591,2025-10
+2025-09 to 2025-10,Minimarkets,Entry: older CNPJ reappearing,1742,464145,2025-10
+2025-09 to 2025-10,Minimarkets,Entry: opened since last release,4107,464145,2025-10
+2025-09 to 2025-10,Minimarkets,Exit: declared inapta (unfit),1,464145,2025-10
+2025-09 to 2025-10,Minimarkets,Exit: deregistered (baixada),2711,464145,2025-10
+2025-09 to 2025-10,Minimarkets,Exit: suspended or void,34,464145,2025-10
+2025-09 to 2025-10,Minimarkets,Exit: switched to non-food activity,1002,464145,2025-10
+2025-09 to 2025-10,Produce retailers,Entry: older CNPJ reappearing,446,108521,2025-10
+2025-09 to 2025-10,Produce retailers,Entry: opened since last release,1604,108521,2025-10
+2025-09 to 2025-10,Produce retailers,Exit: deregistered (baixada),752,108521,2025-10
+2025-09 to 2025-10,Produce retailers,Exit: suspended or void,21,108521,2025-10
+2025-09 to 2025-10,Produce retailers,Exit: switched to non-food activity,312,108521,2025-10
+2025-09 to 2025-10,Supermarkets,Entry: older CNPJ reappearing,135,53734,2025-10
+2025-09 to 2025-10,Supermarkets,Entry: opened since last release,288,53734,2025-10
+2025-09 to 2025-10,Supermarkets,Exit: declared inapta (unfit),1,53734,2025-10
+2025-09 to 2025-10,Supermarkets,Exit: deregistered (baixada),184,53734,2025-10
+2025-09 to 2025-10,Supermarkets,Exit: suspended or void,6,53734,2025-10
+2025-09 to 2025-10,Supermarkets,Exit: switched to non-food activity,77,53734,2025-10
+2025-10 to 2025-11,Convenience,Entry: older CNPJ reappearing,65,14702,2025-11
+2025-10 to 2025-11,Convenience,Entry: opened since last release,176,14702,2025-11
+2025-10 to 2025-11,Convenience,Exit: deregistered (baixada),166,14702,2025-11
+2025-10 to 2025-11,Convenience,Exit: suspended or void,4,14702,2025-11
+2025-10 to 2025-11,Convenience,Exit: switched to non-food activity,34,14702,2025-11
+2025-10 to 2025-11,Hypermarkets,Entry: older CNPJ reappearing,18,6937,2025-11
+2025-10 to 2025-11,Hypermarkets,Entry: opened since last release,19,6937,2025-11
+2025-10 to 2025-11,Hypermarkets,Exit: deregistered (baixada),10,6937,2025-11
+2025-10 to 2025-11,Hypermarkets,Exit: suspended or void,1,6937,2025-11
+2025-10 to 2025-11,Hypermarkets,Exit: switched to non-food activity,14,6937,2025-11
+2025-10 to 2025-11,Minimarkets,Entry: older CNPJ reappearing,1680,466217,2025-11
+2025-10 to 2025-11,Minimarkets,Entry: opened since last release,3977,466217,2025-11
+2025-10 to 2025-11,Minimarkets,Exit: deregistered (baixada),2517,466217,2025-11
+2025-10 to 2025-11,Minimarkets,Exit: suspended or void,46,466217,2025-11
+2025-10 to 2025-11,Minimarkets,Exit: switched to non-food activity,1010,466217,2025-11
+2025-10 to 2025-11,Produce retailers,Entry: older CNPJ reappearing,383,109473,2025-11
+2025-10 to 2025-11,Produce retailers,Entry: opened since last release,1426,109473,2025-11
+2025-10 to 2025-11,Produce retailers,Exit: deregistered (baixada),653,109473,2025-11
+2025-10 to 2025-11,Produce retailers,Exit: suspended or void,6,109473,2025-11
+2025-10 to 2025-11,Produce retailers,Exit: switched to non-food activity,310,109473,2025-11
+2025-10 to 2025-11,Supermarkets,Entry: older CNPJ reappearing,125,53918,2025-11
+2025-10 to 2025-11,Supermarkets,Entry: opened since last release,297,53918,2025-11
+2025-10 to 2025-11,Supermarkets,Exit: declared inapta (unfit),1,53918,2025-11
+2025-10 to 2025-11,Supermarkets,Exit: deregistered (baixada),149,53918,2025-11
+2025-10 to 2025-11,Supermarkets,Exit: suspended or void,6,53918,2025-11
+2025-10 to 2025-11,Supermarkets,Exit: switched to non-food activity,47,53918,2025-11
+2025-11 to 2025-12,Convenience,Entry: older CNPJ reappearing,74,14628,2025-12
+2025-11 to 2025-12,Convenience,Entry: opened since last release,171,14628,2025-12
+2025-11 to 2025-12,Convenience,Exit: deregistered (baixada),88,14628,2025-12
+2025-11 to 2025-12,Convenience,Exit: suspended or void,6,14628,2025-12
+2025-11 to 2025-12,Convenience,Exit: switched to non-food activity,41,14628,2025-12
+2025-11 to 2025-12,Hypermarkets,Entry: older CNPJ reappearing,12,6382,2025-12
+2025-11 to 2025-12,Hypermarkets,Entry: opened since last release,18,6382,2025-12
+2025-11 to 2025-12,Hypermarkets,Exit: deregistered (baixada),32,6382,2025-12
+2025-11 to 2025-12,Hypermarkets,Exit: suspended or void,1,6382,2025-12
+2025-11 to 2025-12,Hypermarkets,Exit: switched to non-food activity,8,6382,2025-12
+2025-11 to 2025-12,Minimarkets,Entry: older CNPJ reappearing,1858,468297,2025-12
+2025-11 to 2025-12,Minimarkets,Entry: opened since last release,4197,468297,2025-12
+2025-11 to 2025-12,Minimarkets,Exit: declared inapta (unfit),1,468297,2025-12
+2025-11 to 2025-12,Minimarkets,Exit: deregistered (baixada),3230,468297,2025-12
+2025-11 to 2025-12,Minimarkets,Exit: suspended or void,55,468297,2025-12
+2025-11 to 2025-12,Minimarkets,Exit: switched to non-food activity,1099,468297,2025-12
+2025-11 to 2025-12,Produce retailers,Entry: older CNPJ reappearing,468,110299,2025-12
+2025-11 to 2025-12,Produce retailers,Entry: opened since last release,1661,110299,2025-12
+2025-11 to 2025-12,Produce retailers,Exit: deregistered (baixada),906,110299,2025-12
+2025-11 to 2025-12,Produce retailers,Exit: suspended or void,10,110299,2025-12
+2025-11 to 2025-12,Produce retailers,Exit: switched to non-food activity,347,110299,2025-12
+2025-11 to 2025-12,Supermarkets,Entry: older CNPJ reappearing,143,54257,2025-12
+2025-11 to 2025-12,Supermarkets,Entry: opened since last release,317,54257,2025-12
+2025-11 to 2025-12,Supermarkets,Exit: deregistered (baixada),172,54257,2025-12
+2025-11 to 2025-12,Supermarkets,Exit: suspended or void,11,54257,2025-12
+2025-11 to 2025-12,Supermarkets,Exit: switched to non-food activity,92,54257,2025-12
+2025-12 to 2026-01,Convenience,Entry: older CNPJ reappearing,43,14624,2026-01
+2025-12 to 2026-01,Convenience,Entry: opened since last release,100,14624,2026-01
+2025-12 to 2026-01,Convenience,Exit: declared inapta (unfit),2,14624,2026-01
+2025-12 to 2026-01,Convenience,Exit: deregistered (baixada),59,14624,2026-01
+2025-12 to 2026-01,Convenience,Exit: suspended or void,8,14624,2026-01
+2025-12 to 2026-01,Convenience,Exit: switched to non-food activity,22,14624,2026-01
+2025-12 to 2026-01,Hypermarkets,Entry: older CNPJ reappearing,10,6716,2026-01
+2025-12 to 2026-01,Hypermarkets,Entry: opened since last release,22,6716,2026-01
+2025-12 to 2026-01,Hypermarkets,Exit: deregistered (baixada),11,6716,2026-01
+2025-12 to 2026-01,Hypermarkets,Exit: suspended or void,1,6716,2026-01
+2025-12 to 2026-01,Hypermarkets,Exit: switched to non-food activity,6,6716,2026-01
+2025-12 to 2026-01,Minimarkets,Entry: older CNPJ reappearing,1103,469957,2026-01
+2025-12 to 2026-01,Minimarkets,Entry: opened since last release,3124,469957,2026-01
+2025-12 to 2026-01,Minimarkets,Exit: declared inapta (unfit),1,469957,2026-01
+2025-12 to 2026-01,Minimarkets,Exit: deregistered (baixada),2635,469957,2026-01
+2025-12 to 2026-01,Minimarkets,Exit: suspended or void,35,469957,2026-01
+2025-12 to 2026-01,Minimarkets,Exit: switched to non-food activity,636,469957,2026-01
+2025-12 to 2026-01,Produce retailers,Entry: older CNPJ reappearing,307,111140,2026-01
+2025-12 to 2026-01,Produce retailers,Entry: opened since last release,1320,111140,2026-01
+2025-12 to 2026-01,Produce retailers,Exit: deregistered (baixada),706,111140,2026-01
+2025-12 to 2026-01,Produce retailers,Exit: suspended or void,5,111140,2026-01
+2025-12 to 2026-01,Produce retailers,Exit: switched to non-food activity,240,111140,2026-01
+2025-12 to 2026-01,Supermarkets,Entry: older CNPJ reappearing,48,54302,2026-01
+2025-12 to 2026-01,Supermarkets,Entry: opened since last release,152,54302,2026-01
+2025-12 to 2026-01,Supermarkets,Exit: deregistered (baixada),127,54302,2026-01
+2025-12 to 2026-01,Supermarkets,Exit: suspended or void,5,54302,2026-01
+2025-12 to 2026-01,Supermarkets,Exit: switched to non-food activity,33,54302,2026-01
+2026-01 to 2026-02,Convenience,Entry: older CNPJ reappearing,94,14959,2026-02
+2026-01 to 2026-02,Convenience,Entry: opened since last release,239,14959,2026-02
+2026-01 to 2026-02,Convenience,Exit: declared inapta (unfit),1,14959,2026-02
+2026-01 to 2026-02,Convenience,Exit: deregistered (baixada),125,14959,2026-02
+2026-01 to 2026-02,Convenience,Exit: suspended or void,11,14959,2026-02
+2026-01 to 2026-02,Convenience,Exit: switched to non-food activity,50,14959,2026-02
+2026-01 to 2026-02,Hypermarkets,Entry: older CNPJ reappearing,18,6734,2026-02
+2026-01 to 2026-02,Hypermarkets,Entry: opened since last release,29,6734,2026-02
+2026-01 to 2026-02,Hypermarkets,Exit: deregistered (baixada),24,6734,2026-02
+2026-01 to 2026-02,Hypermarkets,Exit: switched to non-food activity,3,6734,2026-02
+2026-01 to 2026-02,Minimarkets,Entry: older CNPJ reappearing,3155,470881,2026-02
+2026-01 to 2026-02,Minimarkets,Entry: opened since last release,6791,470881,2026-02
+2026-01 to 2026-02,Minimarkets,Exit: declared inapta (unfit),6,470881,2026-02
+2026-01 to 2026-02,Minimarkets,Exit: deregistered (baixada),4721,470881,2026-02
+2026-01 to 2026-02,Minimarkets,Exit: suspended or void,75,470881,2026-02
+2026-01 to 2026-02,Minimarkets,Exit: switched to non-food activity,2474,470881,2026-02
+2026-01 to 2026-02,Produce retailers,Entry: older CNPJ reappearing,778,111809,2026-02
+2026-01 to 2026-02,Produce retailers,Entry: opened since last release,2391,111809,2026-02
+2026-01 to 2026-02,Produce retailers,Exit: declared inapta (unfit),1,111809,2026-02
+2026-01 to 2026-02,Produce retailers,Exit: deregistered (baixada),1295,111809,2026-02
+2026-01 to 2026-02,Produce retailers,Exit: suspended or void,15,111809,2026-02
+2026-01 to 2026-02,Produce retailers,Exit: switched to non-food activity,817,111809,2026-02
+2026-01 to 2026-02,Supermarkets,Entry: older CNPJ reappearing,214,54514,2026-02
+2026-01 to 2026-02,Supermarkets,Entry: opened since last release,377,54514,2026-02
+2026-01 to 2026-02,Supermarkets,Exit: declared inapta (unfit),1,54514,2026-02
+2026-01 to 2026-02,Supermarkets,Exit: deregistered (baixada),187,54514,2026-02
+2026-01 to 2026-02,Supermarkets,Exit: suspended or void,22,54514,2026-02
+2026-01 to 2026-02,Supermarkets,Exit: switched to non-food activity,80,54514,2026-02
+2026-02 to 2026-03,Convenience,Entry: older CNPJ reappearing,81,15125,2026-03
+2026-02 to 2026-03,Convenience,Entry: opened since last release,168,15125,2026-03
+2026-02 to 2026-03,Convenience,Exit: deregistered (baixada),84,15125,2026-03
+2026-02 to 2026-03,Convenience,Exit: suspended or void,1,15125,2026-03
+2026-02 to 2026-03,Convenience,Exit: switched to non-food activity,41,15125,2026-03
+2026-02 to 2026-03,Hypermarkets,Entry: older CNPJ reappearing,9,6418,2026-03
+2026-02 to 2026-03,Hypermarkets,Entry: opened since last release,17,6418,2026-03
+2026-02 to 2026-03,Hypermarkets,Exit: deregistered (baixada),31,6418,2026-03
+2026-02 to 2026-03,Hypermarkets,Exit: suspended or void,2,6418,2026-03
+2026-02 to 2026-03,Hypermarkets,Exit: switched to non-food activity,8,6418,2026-03
+2026-02 to 2026-03,Minimarkets,Entry: older CNPJ reappearing,1789,473507,2026-03
+2026-02 to 2026-03,Minimarkets,Entry: opened since last release,4670,473507,2026-03
+2026-02 to 2026-03,Minimarkets,Exit: declared inapta (unfit),1,473507,2026-03
+2026-02 to 2026-03,Minimarkets,Exit: deregistered (baixada),3330,473507,2026-03
+2026-02 to 2026-03,Minimarkets,Exit: suspended or void,52,473507,2026-03
+2026-02 to 2026-03,Minimarkets,Exit: switched to non-food activity,1093,473507,2026-03
+2026-02 to 2026-03,Produce retailers,Entry: older CNPJ reappearing,418,112850,2026-03
+2026-02 to 2026-03,Produce retailers,Entry: opened since last release,1579,112850,2026-03
+2026-02 to 2026-03,Produce retailers,Exit: deregistered (baixada),870,112850,2026-03
+2026-02 to 2026-03,Produce retailers,Exit: suspended or void,11,112850,2026-03
+2026-02 to 2026-03,Produce retailers,Exit: switched to non-food activity,332,112850,2026-03
+2026-02 to 2026-03,Supermarkets,Entry: older CNPJ reappearing,127,54843,2026-03
+2026-02 to 2026-03,Supermarkets,Entry: opened since last release,310,54843,2026-03
+2026-02 to 2026-03,Supermarkets,Exit: deregistered (baixada),193,54843,2026-03
+2026-02 to 2026-03,Supermarkets,Exit: suspended or void,10,54843,2026-03
+2026-02 to 2026-03,Supermarkets,Exit: switched to non-food activity,95,54843,2026-03
+2026-03 to 2026-04,Convenience,Entry: older CNPJ reappearing,81,15156,2026-04
+2026-03 to 2026-04,Convenience,Entry: opened since last release,170,15156,2026-04
+2026-03 to 2026-04,Convenience,Exit: deregistered (baixada),204,15156,2026-04
+2026-03 to 2026-04,Convenience,Exit: suspended or void,5,15156,2026-04
+2026-03 to 2026-04,Convenience,Exit: switched to non-food activity,25,15156,2026-04
+2026-03 to 2026-04,Hypermarkets,Entry: older CNPJ reappearing,15,6494,2026-04
+2026-03 to 2026-04,Hypermarkets,Entry: opened since last release,22,6494,2026-04
+2026-03 to 2026-04,Hypermarkets,Exit: deregistered (baixada),14,6494,2026-04
+2026-03 to 2026-04,Hypermarkets,Exit: suspended or void,1,6494,2026-04
+2026-03 to 2026-04,Hypermarkets,Exit: switched to non-food activity,4,6494,2026-04
+2026-03 to 2026-04,Minimarkets,Entry: older CNPJ reappearing,1701,475496,2026-04
+2026-03 to 2026-04,Minimarkets,Entry: opened since last release,4615,475496,2026-04
+2026-03 to 2026-04,Minimarkets,Exit: declared inapta (unfit),1,475496,2026-04
+2026-03 to 2026-04,Minimarkets,Exit: deregistered (baixada),3088,475496,2026-04
+2026-03 to 2026-04,Minimarkets,Exit: suspended or void,49,475496,2026-04
+2026-03 to 2026-04,Minimarkets,Exit: switched to non-food activity,1061,475496,2026-04
+2026-03 to 2026-04,Produce retailers,Entry: older CNPJ reappearing,426,113607,2026-04
+2026-03 to 2026-04,Produce retailers,Entry: opened since last release,1563,113607,2026-04
+2026-03 to 2026-04,Produce retailers,Exit: deregistered (baixada),917,113607,2026-04
+2026-03 to 2026-04,Produce retailers,Exit: suspended or void,6,113607,2026-04
+2026-03 to 2026-04,Produce retailers,Exit: switched to non-food activity,331,113607,2026-04
+2026-03 to 2026-04,Supermarkets,Entry: older CNPJ reappearing,123,54998,2026-04
+2026-03 to 2026-04,Supermarkets,Entry: opened since last release,263,54998,2026-04
+2026-03 to 2026-04,Supermarkets,Exit: deregistered (baixada),130,54998,2026-04
+2026-03 to 2026-04,Supermarkets,Exit: suspended or void,12,54998,2026-04
+2026-03 to 2026-04,Supermarkets,Exit: switched to non-food activity,71,54998,2026-04
+2026-04 to 2026-05,Convenience,Entry: older CNPJ reappearing,63,15204,2026-05
+2026-04 to 2026-05,Convenience,Entry: opened since last release,179,15204,2026-05
+2026-04 to 2026-05,Convenience,Exit: deregistered (baixada),86,15204,2026-05
+2026-04 to 2026-05,Convenience,Exit: suspended or void,1,15204,2026-05
+2026-04 to 2026-05,Convenience,Exit: switched to non-food activity,35,15204,2026-05
+2026-04 to 2026-05,Hypermarkets,Entry: older CNPJ reappearing,14,6454,2026-05
+2026-04 to 2026-05,Hypermarkets,Entry: opened since last release,8,6454,2026-05
+2026-04 to 2026-05,Hypermarkets,Exit: declared inapta (unfit),1,6454,2026-05
+2026-04 to 2026-05,Hypermarkets,Exit: deregistered (baixada),21,6454,2026-05
+2026-04 to 2026-05,Hypermarkets,Exit: switched to non-food activity,4,6454,2026-05
+2026-04 to 2026-05,Minimarkets,Entry: older CNPJ reappearing,1504,477583,2026-05
+2026-04 to 2026-05,Minimarkets,Entry: opened since last release,4246,477583,2026-05
+2026-04 to 2026-05,Minimarkets,Exit: declared inapta (unfit),26,477583,2026-05
+2026-04 to 2026-05,Minimarkets,Exit: deregistered (baixada),2870,477583,2026-05
+2026-04 to 2026-05,Minimarkets,Exit: suspended or void,34,477583,2026-05
+2026-04 to 2026-05,Minimarkets,Exit: switched to non-food activity,997,477583,2026-05
+2026-04 to 2026-05,Produce retailers,Entry: older CNPJ reappearing,379,114334,2026-05
+2026-04 to 2026-05,Produce retailers,Entry: opened since last release,1578,114334,2026-05
+2026-04 to 2026-05,Produce retailers,Exit: declared inapta (unfit),1,114334,2026-05
+2026-04 to 2026-05,Produce retailers,Exit: deregistered (baixada),783,114334,2026-05
+2026-04 to 2026-05,Produce retailers,Exit: suspended or void,3,114334,2026-05
+2026-04 to 2026-05,Produce retailers,Exit: switched to non-food activity,302,114334,2026-05
+2026-04 to 2026-05,Supermarkets,Entry: older CNPJ reappearing,129,55207,2026-05
+2026-04 to 2026-05,Supermarkets,Entry: opened since last release,258,55207,2026-05
+2026-04 to 2026-05,Supermarkets,Exit: deregistered (baixada),126,55207,2026-05
+2026-04 to 2026-05,Supermarkets,Exit: suspended or void,6,55207,2026-05
+2026-04 to 2026-05,Supermarkets,Exit: switched to non-food activity,72,55207,2026-05
+2026-05 to 2026-06,Convenience,Entry: older CNPJ reappearing,81,15410,2026-06
+2026-05 to 2026-06,Convenience,Entry: opened since last release,226,15410,2026-06
+2026-05 to 2026-06,Convenience,Exit: declared inapta (unfit),938,15410,2026-06
+2026-05 to 2026-06,Convenience,Exit: deregistered (baixada),84,15410,2026-06
+2026-05 to 2026-06,Convenience,Exit: suspended or void,3,15410,2026-06
+2026-05 to 2026-06,Convenience,Exit: switched to non-food activity,41,15410,2026-06
+2026-05 to 2026-06,Hypermarkets,Entry: older CNPJ reappearing,15,7318,2026-06
+2026-05 to 2026-06,Hypermarkets,Entry: opened since last release,16,7318,2026-06
+2026-05 to 2026-06,Hypermarkets,Exit: declared inapta (unfit),672,7318,2026-06
+2026-05 to 2026-06,Hypermarkets,Exit: deregistered (baixada),14,7318,2026-06
+2026-05 to 2026-06,Hypermarkets,Exit: switched to non-food activity,6,7318,2026-06
+2026-05 to 2026-06,Minimarkets,Entry: older CNPJ reappearing,2124,479384,2026-06
+2026-05 to 2026-06,Minimarkets,Entry: opened since last release,5332,479384,2026-06
+2026-05 to 2026-06,Minimarkets,Exit: declared inapta (unfit),31458,479384,2026-06
+2026-05 to 2026-06,Minimarkets,Exit: deregistered (baixada),3899,479384,2026-06
+2026-05 to 2026-06,Minimarkets,Exit: suspended or void,47,479384,2026-06
+2026-05 to 2026-06,Minimarkets,Exit: switched to non-food activity,1266,479384,2026-06
+2026-05 to 2026-06,Produce retailers,Entry: older CNPJ reappearing,496,115186,2026-06
+2026-05 to 2026-06,Produce retailers,Entry: opened since last release,2063,115186,2026-06
+2026-05 to 2026-06,Produce retailers,Exit: declared inapta (unfit),6221,115186,2026-06
+2026-05 to 2026-06,Produce retailers,Exit: deregistered (baixada),1138,115186,2026-06
+2026-05 to 2026-06,Produce retailers,Exit: suspended or void,7,115186,2026-06
+2026-05 to 2026-06,Produce retailers,Exit: switched to non-food activity,381,115186,2026-06
+2026-05 to 2026-06,Supermarkets,Entry: older CNPJ reappearing,130,55421,2026-06
+2026-05 to 2026-06,Supermarkets,Entry: opened since last release,304,55421,2026-06
+2026-05 to 2026-06,Supermarkets,Exit: declared inapta (unfit),3296,55421,2026-06
+2026-05 to 2026-06,Supermarkets,Exit: deregistered (baixada),193,55421,2026-06
+2026-05 to 2026-06,Supermarkets,Exit: suspended or void,13,55421,2026-06
+2026-05 to 2026-06,Supermarkets,Exit: switched to non-food activity,94,55421,2026-06
+2026-06 to 2026-07,Convenience,Entry: older CNPJ reappearing,109,14657,2026-07
+2026-06 to 2026-07,Convenience,Entry: opened since last release,181,14657,2026-07
+2026-06 to 2026-07,Convenience,Exit: declared inapta (unfit),484,14657,2026-07
+2026-06 to 2026-07,Convenience,Exit: deregistered (baixada),105,14657,2026-07
+2026-06 to 2026-07,Convenience,Exit: suspended or void,1,14657,2026-07
+2026-06 to 2026-07,Convenience,Exit: switched to non-food activity,31,14657,2026-07
+2026-06 to 2026-07,Hypermarkets,Entry: older CNPJ reappearing,23,6381,2026-07
+2026-06 to 2026-07,Hypermarkets,Entry: opened since last release,15,6381,2026-07
+2026-06 to 2026-07,Hypermarkets,Exit: declared inapta (unfit),459,6381,2026-07
+2026-06 to 2026-07,Hypermarkets,Exit: deregistered (baixada),14,6381,2026-07
+2026-06 to 2026-07,Hypermarkets,Exit: suspended or void,1,6381,2026-07
+2026-06 to 2026-07,Hypermarkets,Exit: switched to non-food activity,6,6381,2026-07
+2026-06 to 2026-07,Minimarkets,Entry: older CNPJ reappearing,3020,450172,2026-07
+2026-06 to 2026-07,Minimarkets,Entry: opened since last release,4055,450172,2026-07
+2026-06 to 2026-07,Minimarkets,Exit: declared inapta (unfit),10398,450172,2026-07
+2026-06 to 2026-07,Minimarkets,Exit: deregistered (baixada),2651,450172,2026-07
+2026-06 to 2026-07,Minimarkets,Exit: suspended or void,39,450172,2026-07
+2026-06 to 2026-07,Minimarkets,Exit: switched to non-food activity,921,450172,2026-07
+2026-06 to 2026-07,Produce retailers,Entry: older CNPJ reappearing,649,109978,2026-07
+2026-06 to 2026-07,Produce retailers,Entry: opened since last release,1589,109978,2026-07
+2026-06 to 2026-07,Produce retailers,Exit: declared inapta (unfit),3295,109978,2026-07
+2026-06 to 2026-07,Produce retailers,Exit: deregistered (baixada),743,109978,2026-07
+2026-06 to 2026-07,Produce retailers,Exit: suspended or void,2,109978,2026-07
+2026-06 to 2026-07,Produce retailers,Exit: switched to non-food activity,295,109978,2026-07
+2026-06 to 2026-07,Supermarkets,Entry: older CNPJ reappearing,266,52273,2026-07
+2026-06 to 2026-07,Supermarkets,Entry: opened since last release,253,52273,2026-07
+2026-06 to 2026-07,Supermarkets,Exit: declared inapta (unfit),748,52273,2026-07
+2026-06 to 2026-07,Supermarkets,Exit: deregistered (baixada),116,52273,2026-07
+2026-06 to 2026-07,Supermarkets,Exit: suspended or void,13,52273,2026-07
+2026-06 to 2026-07,Supermarkets,Exit: switched to non-food activity,76,52273,2026-07
+2026-07 to 2026-08,Convenience,Entry: older CNPJ reappearing,122,14331,2026-08
+2026-07 to 2026-08,Convenience,Entry: opened since last release,218,14331,2026-08
+2026-07 to 2026-08,Convenience,Exit: declared inapta (unfit),12,14331,2026-08
+2026-07 to 2026-08,Convenience,Exit: deregistered (baixada),72,14331,2026-08
+2026-07 to 2026-08,Convenience,Exit: suspended or void,1,14331,2026-08
+2026-07 to 2026-08,Convenience,Exit: switched to non-food activity,39,14331,2026-08
+2026-07 to 2026-08,Hypermarkets,Entry: older CNPJ reappearing,47,5790,2026-08
+2026-07 to 2026-08,Hypermarkets,Entry: opened since last release,17,5790,2026-08
+2026-07 to 2026-08,Hypermarkets,Exit: declared inapta (unfit),27,5790,2026-08
+2026-07 to 2026-08,Hypermarkets,Exit: deregistered (baixada),12,5790,2026-08
+2026-07 to 2026-08,Hypermarkets,Exit: suspended or void,1,5790,2026-08
+2026-07 to 2026-08,Hypermarkets,Exit: switched to non-food activity,7,5790,2026-08
+2026-07 to 2026-08,Minimarkets,Entry: older CNPJ reappearing,3001,443216,2026-08
+2026-07 to 2026-08,Minimarkets,Entry: opened since last release,4237,443216,2026-08
+2026-07 to 2026-08,Minimarkets,Exit: declared inapta (unfit),572,443216,2026-08
+2026-07 to 2026-08,Minimarkets,Exit: deregistered (baixada),2616,443216,2026-08
+2026-07 to 2026-08,Minimarkets,Exit: suspended or void,20,443216,2026-08
+2026-07 to 2026-08,Minimarkets,Exit: switched to non-food activity,985,443216,2026-08
+2026-07 to 2026-08,Produce retailers,Entry: older CNPJ reappearing,719,107870,2026-08
+2026-07 to 2026-08,Produce retailers,Entry: opened since last release,1620,107870,2026-08
+2026-07 to 2026-08,Produce retailers,Exit: declared inapta (unfit),166,107870,2026-08
+2026-07 to 2026-08,Produce retailers,Exit: deregistered (baixada),699,107870,2026-08
+2026-07 to 2026-08,Produce retailers,Exit: suspended or void,9,107870,2026-08
+2026-07 to 2026-08,Produce retailers,Exit: switched to non-food activity,294,107870,2026-08
+2026-07 to 2026-08,Supermarkets,Entry: older CNPJ reappearing,205,51867,2026-08
+2026-07 to 2026-08,Supermarkets,Entry: opened since last release,235,51867,2026-08
+2026-07 to 2026-08,Supermarkets,Exit: declared inapta (unfit),48,51867,2026-08
+2026-07 to 2026-08,Supermarkets,Exit: deregistered (baixada),117,51867,2026-08
+2026-07 to 2026-08,Supermarkets,Exit: suspended or void,1,51867,2026-08
+2026-07 to 2026-08,Supermarkets,Exit: switched to non-food activity,73,51867,2026-08
+2026-08 to 2026-09,Convenience,Entry: older CNPJ reappearing,113,14549,2026-09
+2026-08 to 2026-09,Convenience,Entry: opened since last release,227,14549,2026-09
+2026-08 to 2026-09,Convenience,Exit: declared inapta (unfit),248,14549,2026-09
+2026-08 to 2026-09,Convenience,Exit: deregistered (baixada),96,14549,2026-09
+2026-08 to 2026-09,Convenience,Exit: suspended or void,3,14549,2026-09
+2026-08 to 2026-09,Convenience,Exit: switched to non-food activity,53,14549,2026-09
+2026-08 to 2026-09,Hypermarkets,Entry: older CNPJ reappearing,21,5741,2026-09
+2026-08 to 2026-09,Hypermarkets,Entry: opened since last release,16,5741,2026-09
+2026-08 to 2026-09,Hypermarkets,Exit: declared inapta (unfit),48,5741,2026-09
+2026-08 to 2026-09,Hypermarkets,Exit: deregistered (baixada),12,5741,2026-09
+2026-08 to 2026-09,Hypermarkets,Exit: switched to non-food activity,6,5741,2026-09
+2026-08 to 2026-09,Minimarkets,Entry: older CNPJ reappearing,2940,446263,2026-09
+2026-08 to 2026-09,Minimarkets,Entry: opened since last release,5178,446263,2026-09
+2026-08 to 2026-09,Minimarkets,Exit: declared inapta (unfit),6588,446263,2026-09
+2026-08 to 2026-09,Minimarkets,Exit: deregistered (baixada),3187,446263,2026-09
+2026-08 to 2026-09,Minimarkets,Exit: suspended or void,53,446263,2026-09
+2026-08 to 2026-09,Minimarkets,Exit: switched to non-food activity,1170,446263,2026-09
+2026-08 to 2026-09,Produce retailers,Entry: older CNPJ reappearing,734,109020,2026-09
+2026-08 to 2026-09,Produce retailers,Entry: opened since last release,2299,109020,2026-09
+2026-08 to 2026-09,Produce retailers,Exit: declared inapta (unfit),2096,109020,2026-09
+2026-08 to 2026-09,Produce retailers,Exit: deregistered (baixada),891,109020,2026-09
+2026-08 to 2026-09,Produce retailers,Exit: suspended or void,15,109020,2026-09
+2026-08 to 2026-09,Produce retailers,Exit: switched to non-food activity,367,109020,2026-09
+2026-08 to 2026-09,Supermarkets,Entry: older CNPJ reappearing,205,52091,2026-09
+2026-08 to 2026-09,Supermarkets,Entry: opened since last release,390,52091,2026-09
+2026-08 to 2026-09,Supermarkets,Exit: declared inapta (unfit),431,52091,2026-09
+2026-08 to 2026-09,Supermarkets,Exit: deregistered (baixada),166,52091,2026-09
+2026-08 to 2026-09,Supermarkets,Exit: suspended or void,14,52091,2026-09
+2026-08 to 2026-09,Supermarkets,Exit: switched to non-food activity,97,52091,2026-09
+2026-09 to 2026-10,Convenience,Entry: older CNPJ reappearing,107,14329,2026-10
+2026-09 to 2026-10,Convenience,Entry: opened since last release,172,14329,2026-10
+2026-09 to 2026-10,Convenience,Exit: declared inapta (unfit),91,14329,2026-10
+2026-09 to 2026-10,Convenience,Exit: deregistered (baixada),90,14329,2026-10
+2026-09 to 2026-10,Convenience,Exit: suspended or void,11,14329,2026-10
+2026-09 to 2026-10,Convenience,Exit: switched to non-food activity,33,14329,2026-10
+2026-09 to 2026-10,Hypermarkets,Entry: older CNPJ reappearing,11,5948,2026-10
+2026-09 to 2026-10,Hypermarkets,Entry: opened since last release,27,5948,2026-10
+2026-09 to 2026-10,Hypermarkets,Exit: declared inapta (unfit),90,5948,2026-10
+2026-09 to 2026-10,Hypermarkets,Exit: deregistered (baixada),7,5948,2026-10
+2026-09 to 2026-10,Hypermarkets,Exit: suspended or void,1,5948,2026-10
+2026-09 to 2026-10,Hypermarkets,Exit: switched to non-food activity,4,5948,2026-10
+2026-09 to 2026-10,Minimarkets,Entry: older CNPJ reappearing,2475,443360,2026-10
+2026-09 to 2026-10,Minimarkets,Entry: opened since last release,4108,443360,2026-10
+2026-09 to 2026-10,Minimarkets,Exit: declared inapta (unfit),2320,443360,2026-10
+2026-09 to 2026-10,Minimarkets,Exit: deregistered (baixada),2606,443360,2026-10
+2026-09 to 2026-10,Minimarkets,Exit: suspended or void,37,443360,2026-10
+2026-09 to 2026-10,Minimarkets,Exit: switched to non-food activity,958,443360,2026-10
+2026-09 to 2026-10,Produce retailers,Entry: older CNPJ reappearing,573,108671,2026-10
+2026-09 to 2026-10,Produce retailers,Entry: opened since last release,1830,108671,2026-10
+2026-09 to 2026-10,Produce retailers,Exit: declared inapta (unfit),1100,108671,2026-10
+2026-09 to 2026-10,Produce retailers,Exit: deregistered (baixada),733,108671,2026-10
+2026-09 to 2026-10,Produce retailers,Exit: suspended or void,5,108671,2026-10
+2026-09 to 2026-10,Produce retailers,Exit: switched to non-food activity,313,108671,2026-10
+2026-09 to 2026-10,Supermarkets,Entry: older CNPJ reappearing,189,52002,2026-10
+2026-09 to 2026-10,Supermarkets,Entry: opened since last release,284,52002,2026-10
+2026-09 to 2026-10,Supermarkets,Exit: declared inapta (unfit),115,52002,2026-10
+2026-09 to 2026-10,Supermarkets,Exit: deregistered (baixada),109,52002,2026-10
+2026-09 to 2026-10,Supermarkets,Exit: suspended or void,9,52002,2026-10
+2026-09 to 2026-10,Supermarkets,Exit: switched to non-food activity,81,52002,2026-10
+2026-10 to 2026-11,Convenience,Entry: older CNPJ reappearing,124,14507,2026-11
+2026-10 to 2026-11,Convenience,Entry: opened since last release,210,14507,2026-11
+2026-10 to 2026-11,Convenience,Exit: declared inapta (unfit),33,14507,2026-11
+2026-10 to 2026-11,Convenience,Exit: deregistered (baixada),124,14507,2026-11
+2026-10 to 2026-11,Convenience,Exit: suspended or void,2,14507,2026-11
+2026-10 to 2026-11,Convenience,Exit: switched to non-food activity,44,14507,2026-11
+2026-10 to 2026-11,Hypermarkets,Entry: older CNPJ reappearing,22,5807,2026-11
+2026-10 to 2026-11,Hypermarkets,Entry: opened since last release,45,5807,2026-11
+2026-10 to 2026-11,Hypermarkets,Exit: declared inapta (unfit),47,5807,2026-11
+2026-10 to 2026-11,Hypermarkets,Exit: deregistered (baixada),14,5807,2026-11
+2026-10 to 2026-11,Hypermarkets,Exit: switched to non-food activity,9,5807,2026-11
+2026-10 to 2026-11,Minimarkets,Entry: older CNPJ reappearing,3018,443999,2026-11
+2026-10 to 2026-11,Minimarkets,Entry: opened since last release,5419,443999,2026-11
+2026-10 to 2026-11,Minimarkets,Exit: declared inapta (unfit),1488,443999,2026-11
+2026-10 to 2026-11,Minimarkets,Exit: deregistered (baixada),2792,443999,2026-11
+2026-10 to 2026-11,Minimarkets,Exit: suspended or void,32,443999,2026-11
+2026-10 to 2026-11,Minimarkets,Exit: switched to non-food activity,1114,443999,2026-11
+2026-10 to 2026-11,Produce retailers,Entry: older CNPJ reappearing,742,108911,2026-11
+2026-10 to 2026-11,Produce retailers,Entry: opened since last release,2333,108911,2026-11
+2026-10 to 2026-11,Produce retailers,Exit: declared inapta (unfit),777,108911,2026-11
+2026-10 to 2026-11,Produce retailers,Exit: deregistered (baixada),806,108911,2026-11
+2026-10 to 2026-11,Produce retailers,Exit: suspended or void,5,108911,2026-11
+2026-10 to 2026-11,Produce retailers,Exit: switched to non-food activity,415,108911,2026-11
+2026-10 to 2026-11,Supermarkets,Entry: older CNPJ reappearing,178,52028,2026-11
+2026-10 to 2026-11,Supermarkets,Entry: opened since last release,292,52028,2026-11
+2026-10 to 2026-11,Supermarkets,Exit: declared inapta (unfit),72,52028,2026-11
+2026-10 to 2026-11,Supermarkets,Exit: deregistered (baixada),150,52028,2026-11
+2026-10 to 2026-11,Supermarkets,Exit: suspended or void,5,52028,2026-11
+2026-10 to 2026-11,Supermarkets,Exit: switched to non-food activity,57,52028,2026-11
+2026-11 to 2026-12,Convenience,Entry: older CNPJ reappearing,87,14644,2026-12
+2026-11 to 2026-12,Convenience,Entry: opened since last release,195,14644,2026-12
+2026-11 to 2026-12,Convenience,Exit: declared inapta (unfit),3,14644,2026-12
+2026-11 to 2026-12,Convenience,Exit: deregistered (baixada),98,14644,2026-12
+2026-11 to 2026-12,Convenience,Exit: suspended or void,10,14644,2026-12
+2026-11 to 2026-12,Convenience,Exit: switched to non-food activity,30,14644,2026-12
+2026-11 to 2026-12,Hypermarkets,Entry: older CNPJ reappearing,19,5416,2026-12
+2026-11 to 2026-12,Hypermarkets,Entry: opened since last release,17,5416,2026-12
+2026-11 to 2026-12,Hypermarkets,Exit: declared inapta (unfit),1,5416,2026-12
+2026-11 to 2026-12,Hypermarkets,Exit: deregistered (baixada),15,5416,2026-12
+2026-11 to 2026-12,Hypermarkets,Exit: switched to non-food activity,7,5416,2026-12
+2026-11 to 2026-12,Minimarkets,Entry: older CNPJ reappearing,2511,447015,2026-12
+2026-11 to 2026-12,Minimarkets,Entry: opened since last release,4376,447015,2026-12
+2026-11 to 2026-12,Minimarkets,Exit: declared inapta (unfit),77,447015,2026-12
+2026-11 to 2026-12,Minimarkets,Exit: deregistered (baixada),2466,447015,2026-12
+2026-11 to 2026-12,Minimarkets,Exit: suspended or void,28,447015,2026-12
+2026-11 to 2026-12,Minimarkets,Exit: switched to non-food activity,927,447015,2026-12
+2026-11 to 2026-12,Produce retailers,Entry: older CNPJ reappearing,648,109960,2026-12
+2026-11 to 2026-12,Produce retailers,Entry: opened since last release,1765,109960,2026-12
+2026-11 to 2026-12,Produce retailers,Exit: declared inapta (unfit),40,109960,2026-12
+2026-11 to 2026-12,Produce retailers,Exit: deregistered (baixada),687,109960,2026-12
+2026-11 to 2026-12,Produce retailers,Exit: suspended or void,8,109960,2026-12
+2026-11 to 2026-12,Produce retailers,Exit: switched to non-food activity,323,109960,2026-12
+2026-11 to 2026-12,Supermarkets,Entry: older CNPJ reappearing,123,52231,2026-12
+2026-11 to 2026-12,Supermarkets,Entry: opened since last release,252,52231,2026-12
+2026-11 to 2026-12,Supermarkets,Exit: declared inapta (unfit),17,52231,2026-12
+2026-11 to 2026-12,Supermarkets,Exit: deregistered (baixada),194,52231,2026-12
+2026-11 to 2026-12,Supermarkets,Exit: suspended or void,5,52231,2026-12
+2026-11 to 2026-12,Supermarkets,Exit: switched to non-food activity,57,52231,2026-12

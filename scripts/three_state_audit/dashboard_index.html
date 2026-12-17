@@ -1,0 +1,370 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.cf{font-family:var(--font-anthropic-sans);color:var(--color-fg);display:flex;flex-direction:column;gap:var(--cds-gap-xl)}
+.cf h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.cf h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-xs)}
+.cf .lead{font-size:var(--cds-font-size-body);max-width:60rem;margin:var(--cds-gap-sm) 0 0;line-height:1.5}
+.cf .sub{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:0 0 var(--cds-gap-md);line-height:1.45;max-width:60rem}
+.cf .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:var(--cds-gap-md)}
+.cf .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.cf .tile .lab{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.cf .tile .val{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;margin-top:var(--cds-gap-xs)}
+.cf .tile .note{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin-top:var(--cds-gap-xs)}
+.cf .chart{position:relative;min-height:260px}
+.cf .mapbox{position:relative;min-height:320px}
+.cf .row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:var(--cds-gap-lg)}
+.cf .legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm) var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:var(--cds-gap-sm)}
+.cf .legend span.k{display:inline-flex;align-items:center;gap:6px}
+.cf .sw{display:inline-block;width:10px;height:10px;border-radius:2px}
+.cf .ctrl{display:flex;gap:var(--cds-gap-sm);align-items:center;flex-wrap:wrap;margin-bottom:var(--cds-gap-sm);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.cf .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:6px 8px;font-size:var(--cds-font-size-caption);line-height:1.4;white-space:nowrap;z-index:2}
+.cf .tip .t2{color:var(--cds-text-secondary)}
+.cf .axis text{fill:var(--cds-text-secondary);font-size:11px}
+.cf .axis path,.cf .axis line{stroke:var(--cds-chart-axis)}
+.cf .grid line{stroke:var(--cds-chart-grid)}
+.cf .tw{overflow-x:auto}
+.cf table.t{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption)}
+.cf table.t th{text-align:left;color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium);border-bottom:1px solid var(--color-border-line);padding:6px 8px;vertical-align:bottom}
+.cf table.t td{border-bottom:1px solid var(--color-border-line);padding:6px 8px;vertical-align:top;line-height:1.4}
+.cf table.t td.n,.cf table.t th.n{text-align:right;font-variant-numeric:tabular-nums}
+.cf .sev{font-weight:var(--cds-font-weight-medium)}
+.cf .err{color:var(--color-bad);font-size:var(--cds-font-size-caption)}
+.cf details{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);line-height:1.5}
+.cf details li{margin-bottom:4px}
+</style>
+
+<div class="cf">
+  <header id="top">
+    <h1>Food retail in São Paulo, Minas Gerais and Rio de Janeiro, Sept 2023 – Sept 2026</h1>
+    <p class="lead" id="lead">Across the three states, establishments in the five food-retail formats changed by <b data-draw="lead_all" data-source="fmt_change" data-field="chg_pct" data-where="format=All five formats" class="dash-skeleton">—</b>% over three years. Produce retailers changed by <b data-draw="lead_prod" data-source="fmt_change" data-field="chg_pct" data-where="format=Produce retailers" class="dash-skeleton">—</b>% and hypermarkets by <b data-draw="lead_hyper" data-source="fmt_change" data-field="chg_pct" data-where="format=Hypermarkets" class="dash-skeleton">—</b>%. Only <b data-draw="lead_first" data-source="first_entries" class="dash-skeleton">—</b> municipalities received their first chain supermarket in 2024–2026. That is too few for a three-state staggered DiD, so the panel has to go national and back in time.</p>
+  </header>
+
+  <section class="tiles" id="kpis">
+    <div class="card tile" id="kpi-2023" data-embeddable><div class="lab">Stores, Sept 2023</div><div class="val" data-draw="k23" data-source="fmt_change" data-field="n2023" data-where="format=All five formats">—</div><div class="note">Five formats, active CNPJ establishments</div></div>
+    <div class="card tile" id="kpi-2026" data-embeddable><div class="lab">Stores, Sept 2026</div><div class="val" data-draw="k26" data-source="fmt_change" data-field="n2026" data-where="format=All five formats">—</div><div class="note">Five formats, active CNPJ establishments</div></div>
+    <div class="card tile" id="kpi-chg" data-embeddable><div class="lab">Change, Sept 2023 → Sept 2026</div><div class="val" data-draw="kchg" data-source="fmt_change" data-field="chg_pct" data-where="format=All five formats">—</div><div class="note">Three-year change in store count</div></div>
+    <div class="card tile" id="kpi-first" data-embeddable><div class="lab">First chain entries, 2024–2026</div><div class="val" data-draw="kfirst" data-source="first_entries">—</div><div class="note">Municipalities with no chain store in 2023</div></div>
+  </section>
+
+  <section class="card" id="stocks" data-embeddable>
+    <h2>Store counts by format (Sept 2023 = 100)</h2>
+    <p class="sub">The 2024 dip is mostly an administrative purge: Receita Federal declared thousands of CNPJs unfit (<i>inapta</i>) in Nov 2023 and Aug 2024. It is not a wave of real closures.</p>
+    <div class="chart" data-draw="stockchart" data-source="stocks stock_index"></div>
+    <div class="legend" id="stock-legend">
+      <span class="k"><i class="sw" data-sw="0"></i>Minimarkets</span>
+      <span class="k"><i class="sw" data-sw="1"></i>Produce retailers</span>
+      <span class="k"><i class="sw" data-sw="2"></i>Supermarkets</span>
+      <span class="k"><i class="sw" data-sw="3"></i>Hypermarkets</span>
+      <span class="k"><i class="sw" data-sw="4"></i>Convenience</span>
+    </div>
+  </section>
+
+  <section class="card" id="flows" data-embeddable>
+    <h2>Entries and exits between snapshots, as % of the starting stock</h2>
+    <p class="sub">Exits are split by what happened to the CNPJ. Entries are split into stores that opened within the year and older CNPJs that reappear (reactivated, switched into these formats, or moved in from another state).</p>
+    <div class="ctrl"><label for="fmtsel">Format</label>
+      <select class="dash-select" id="fmtsel" aria-label="Format">
+        <option value="">All five formats</option><option>Minimarkets</option><option>Produce retailers</option><option>Supermarkets</option><option>Hypermarkets</option><option>Convenience</option>
+      </select></div>
+    <div class="chart" data-draw="flowchart" data-source="flows"></div>
+    <div class="legend" id="flow-legend">
+      <span class="k"><i class="sw" data-fl="Entry: opened within the year"></i>Opened within the year</span>
+      <span class="k"><i class="sw" data-fl="Entry: older CNPJ reappearing"></i>Older CNPJ reappearing</span>
+      <span class="k"><i class="sw" data-fl="Exit: declared inapta (unfit)"></i>Declared inapta</span>
+      <span class="k"><i class="sw" data-fl="Exit: deregistered (baixada)"></i>Deregistered (baixada)</span>
+      <span class="k"><i class="sw" data-fl="Exit: switched to non-food activity"></i>Switched to non-food activity</span>
+      <span class="k"><i class="sw" data-fl="Exit: suspended or void"></i>Suspended, void or other</span>
+    </div>
+  </section>
+
+  <section class="card" id="map" data-embeddable>
+    <h2>Where the network changed, by municipality</h2>
+    <p class="sub">Each municipality's change from Sept 2023 to Sept 2026. Half of the municipalities had fewer than 42 stores in 2023, so a large percentage change there can come from a few stores. Hover a municipality for its counts.</p>
+    <div class="ctrl"><label for="mapsel">Show</label>
+      <select class="dash-select" id="mapsel" aria-label="Map measure">
+        <option value="chg_total_pct">Change in all five formats (%)</option>
+        <option value="chg_fresh_pct">Change in minimarkets + produce retailers (%)</option>
+        <option value="treat_group">Chain store presence and first entry</option>
+      </select></div>
+    <div class="mapbox" data-draw="mapdraw" data-source="map_munis map_states"></div>
+    <div class="legend" id="map-legend-pct">
+      <span class="k"><i class="sw" style="background:#b2182b"></i>below −10%</span>
+      <span class="k"><i class="sw" style="background:#ef8a62"></i>−10% to −3%</span>
+      <span class="k"><i class="sw" style="background:#cfcfcf"></i>−3% to +3%</span>
+      <span class="k"><i class="sw" style="background:#67a9cf"></i>+3% to +10%</span>
+      <span class="k"><i class="sw" style="background:#2166ac"></i>above +10%</span>
+    </div>
+    <div class="legend" id="map-legend-tg" hidden>
+      <span class="k"><i class="sw" data-tg="never (2023-26)"></i>No chain store, 2023–2026</span>
+      <span class="k"><i class="sw" data-tg="already in 2023"></i>Chain store already in 2023</span>
+      <span class="k"><i class="sw" data-tg="first entry 2024"></i>First entry 2024</span>
+      <span class="k"><i class="sw" data-tg="first entry 2025"></i>First entry 2025</span>
+      <span class="k"><i class="sw" data-tg="first entry 2026"></i>First entry 2026</span>
+    </div>
+  </section>
+
+  <section class="card" id="cnae" data-embeddable>
+    <h2>What stores are registered to sell</h2>
+    <p class="sub">Each store is grouped by the secondary activity codes (CNAEs) it declares beyond its primary one. <b>Fresh</b> means produce, butcher or fishmonger. <b>UPF-leaning</b> means beverages, sweets, snack bar, bar or tobacco. Bakery and dairy codes count as neither. Codes are activities the firm is licensed for, declared at registration and seldom updated. They show the registered profile, not the shelf: a store with no fresh code may still sell fruit. See the audit table.</p>
+    <div class="ctrl"><label for="cnaesel">Format</label>
+      <select class="dash-select" id="cnaesel" aria-label="Format for activity profile">
+        <option>Minimarkets</option><option>Produce retailers</option><option>Supermarkets</option><option>Hypermarkets</option><option>Convenience</option>
+      </select></div>
+    <h3 class="sub" style="margin:var(--cds-gap-sm) 0 0;color:var(--color-fg)">Share of stores by declared profile, each September</h3>
+    <div class="chart" style="min-height:200px" data-draw="cnaechart" data-source="cnae_share"></div>
+    <div class="legend" id="cnae-legend">
+      <span class="k"><i class="sw" data-pf="Fresh, no UPF-leaning"></i>Fresh, no UPF-leaning</span>
+      <span class="k"><i class="sw" data-pf="Both fresh and UPF-leaning"></i>Both fresh and UPF-leaning</span>
+      <span class="k"><i class="sw" data-pf="UPF-leaning, no fresh"></i>UPF-leaning, no fresh</span>
+      <span class="k"><i class="sw" data-pf="Other secondary codes only"></i>Other secondary codes only</span>
+      <span class="k"><i class="sw" data-pf="No secondary codes"></i>No secondary codes</span>
+    </div>
+    <div class="row2" style="margin-top:var(--cds-gap-lg)">
+      <div id="cnae-exit">
+        <h3 class="sub" style="margin:0 0 var(--cds-gap-xs);color:var(--color-fg)">Exit rate by profile (three transitions pooled)</h3>
+        <div class="tw"><table class="t" data-source="cnae_exit" data-row-key="key">
+          <thead><tr><th data-field="profile">Profile</th><th class="n" data-field="n">Store-years</th><th class="n" data-field="exit_rate_pct">Any exit (%)</th><th class="n" data-field="baixada_rate_pct">Deregistered (%)</th></tr></thead>
+          <tbody data-draw="cnae_exit_rows"></tbody></table></div>
+      </div>
+      <div id="cnae-top">
+        <h3 class="sub" style="margin:0 0 var(--cds-gap-xs);color:var(--color-fg)">Most common secondary codes, Sept 2026</h3>
+        <div class="tw"><table class="t" data-source="cnae_top" data-row-key="key">
+          <thead><tr><th data-field="cnae">CNAE</th><th data-field="activity">Activity</th><th data-field="group">Group</th><th class="n" data-field="share_pct">% of stores</th></tr></thead>
+          <tbody data-draw="cnae_top_rows"></tbody></table></div>
+      </div>
+    </div>
+    <h3 class="sub" style="margin:var(--cds-gap-lg) 0 var(--cds-gap-xs);color:var(--color-fg)">Minimarkets by profile and chain status of the municipality, 2023 → 2026</h3>
+    <p class="sub">A lead for thread T1, not a result: the first-entry group is small, and the UPF tilt also appears in towns with no chain at all.</p>
+    <div class="tw"><table class="t" data-source="cnae_chain" data-row-key="key">
+      <thead><tr><th data-field="chain_status">Municipality group</th><th data-field="profile">Profile</th><th class="n" data-field="n2023">Stores 2023</th><th class="n" data-field="n2026">Stores 2026</th><th class="n" data-field="chg_pct">Change (%)</th><th class="n" data-field="share2023_pct">Share 2023 (%)</th><th class="n" data-field="share2026_pct">Share 2026 (%)</th></tr></thead>
+      <tbody data-draw="cnae_chain_rows"></tbody></table></div>
+  </section>
+
+  <div class="row2">
+    <section class="card" id="treat" data-embeddable>
+      <h2>Treatment groups for the power analysis</h2>
+      <p class="sub">A chain is a CNPJ root with 10 or more super- or hypermarkets in these three states in any snapshot. Timing is the first September snapshot with a chain store in the municipality.</p>
+      <div class="tw"><table class="t" data-source="treat_groups" data-row-key="treat_group">
+        <thead><tr><th data-field="treat_group">Group</th><th class="n" data-field="municipalities">Municipalities</th><th class="n" data-field="median_stores_2023">Median stores, 2023</th><th class="n" data-field="stores_2023">Stores, 2023</th></tr></thead>
+        <tbody data-draw="treat_rows"></tbody></table></div>
+    </section>
+    <section class="card" id="chains" data-embeddable>
+      <h2>Chain concentration among super- and hypermarkets</h2>
+      <p class="sub">Single-store share counts stores whose CNPJ root has only one super- or hypermarket in the three states.</p>
+      <div class="tw"><table class="t" data-source="chain_share" data-row-key="yr">
+        <thead><tr><th data-field="yr">September</th><th class="n" data-field="super_hyper">Super + hyper stores</th><th class="n" data-field="single_store_share_%">Single-store share (%)</th><th class="n" data-field="chain_share_%">Chain share (%)</th><th class="n" data-field="n_chain_stores">Chain stores</th></tr></thead>
+        <tbody data-draw="chain_rows"></tbody></table></div>
+    </section>
+  </div>
+
+  <section class="card" id="audit" data-embeddable>
+    <h2>Data audit: outliers and ambiguities</h2>
+    <p class="sub">Checks on all 893,491 rows of the extract, most serious first. The first three change how the panel must be built before any estimation.</p>
+    <div class="tw"><table class="t" data-source="audit" data-row-key="id">
+      <thead><tr><th data-field="severity">Severity</th><th data-field="issue">Issue</th><th data-field="evidence">Evidence</th><th data-field="implication">Why it matters</th><th data-field="next_step">Next step</th></tr></thead>
+      <tbody data-draw="audit_rows"></tbody></table></div>
+  </section>
+
+  <section class="card" id="outliers" data-embeddable>
+    <h2>Largest municipal changes (municipalities with 30+ stores in 2023)</h2>
+    <p class="sub">The eight biggest falls and the eight biggest rises. The Baixada Santista rises (Cubatão, São Vicente, Santos) look like a registration wave and need checking.</p>
+    <div class="tw"><table class="t" data-source="outliers" data-row-key="ibge_code">
+      <thead><tr><th data-field="municipality">Municipality</th><th data-field="uf">State</th><th class="n" data-field="total_2023">Stores 2023</th><th class="n" data-field="total_2026">Stores 2026</th><th class="n" data-field="chg_total_pct">Change (%)</th><th data-field="treat_group">Chain status</th></tr></thead>
+      <tbody data-draw="outlier_rows"></tbody></table></div>
+  </section>
+
+  <details id="defs"><summary>Definitions and source</summary>
+    <ul>
+      <li>Source: the Retail establishments sheet of CNPJ_Analysis.xlsx. It holds Receita Federal CNPJ establishments active in the September 2023, 2024, 2025 and 2026 releases, for primary CNAEs 4712100 (minimarkets), 4724500 (produce), 4711302 (supermarkets), 4711301 (hypermarkets) and 4729602 (convenience).</li>
+      <li>Exit: a CNPJ in one snapshot that is absent from the next, classified by its next-September status (04 inapta, 08 baixada, 03/01 suspended or void) or by a primary activity outside the five formats.</li>
+      <li>Entry: a CNPJ absent from one snapshot and present in the next. "Opened within the year" means its activity start falls in the 12 months before the snapshot.</li>
+      <li>Chain: a CNPJ root (first 8 digits) with 10 or more super- or hypermarket establishments in SP, MG and RJ in at least one snapshot. Stores elsewhere in Brazil are not counted.</li>
+      <li>Municipality boundaries: IBGE meshes via the tbrugz/geodata-br repository, simplified for display.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+const FMT=['Minimarkets','Produce retailers','Supermarkets','Hypermarkets','Convenience'];
+window.cfFmtColor=(f)=>dash.colors[FMT.indexOf(f)%dash.colors.length];
+window.cfFlowColor={
+  'Entry: opened within the year':'var(--color-ok)',
+  'Entry: older CNPJ reappearing':'var(--cds-chart-muted)',
+  'Exit: declared inapta (unfit)':'var(--color-warn)',
+  'Exit: deregistered (baixada)':'var(--color-bad)',
+  'Exit: switched to non-food activity':'var(--cds-chart-reference)',
+  'Exit: suspended or void':'var(--cds-chart-axis)',
+  'Exit: other':'var(--cds-chart-axis)'};
+window.cfTgColor={'never (2023-26)':'var(--cds-chart-muted)','already in 2023':'var(--cds-chart-grid)','first entry 2024':dash.colors[0],'first entry 2025':dash.colors[1],'first entry 2026':dash.colors[2]};
+window.cfFmt=d3.format(',');
+window.cfPct=(v)=>(v>0?'+':'')+d3.format('.1f')(v);
+
+dash.calc('fmt_change',{inputs:['stocks'],title:'Store change by format, Sept 2023 to Sept 2026',
+  description:'Sum of the three states per format and year, then the percentage change from 2023 to 2026.',
+  fn:(stocks)=>{
+    const by={};
+    for(const r of stocks){const f=r.format,y=+r.yr,n=+r.n; if(!by[f])by[f]={}; by[f][y]=(by[f][y]||0)+n;}
+    const rows=Object.keys(by).map(f=>({format:f,n2023:by[f][2023]||0,n2026:by[f][2026]||0}));
+    rows.push({format:'All five formats',n2023:rows.reduce((a,r)=>a+r.n2023,0),n2026:rows.reduce((a,r)=>a+r.n2026,0)});
+    rows.forEach(r=>{r.chg_pct=Math.round((r.n2026/r.n2023-1)*1000)/10;});
+    return rows;}});
+
+dash.calc('stock_index',{inputs:['stocks'],title:'Store index by format (2023 = 100)',
+  description:'Three-state total per format and year, divided by its September 2023 value.',
+  fn:(stocks)=>{
+    const by={};
+    for(const r of stocks){const k=r.format+'|'+r.yr; by[k]=(by[k]||0)+(+r.n);}
+    const out=[];
+    for(const k of Object.keys(by)){const [f,y]=k.split('|'); out.push({format:f,yr:+y,n:by[k],idx:Math.round(by[k]/by[f+'|2023']*1000)/10});}
+    return out;}});
+
+dash.calc('first_entries',{inputs:['treat_groups'],title:'Municipalities with a first chain entry, 2024–2026',
+  description:'Sum of municipalities in the first-entry 2024, 2025 and 2026 groups.',
+  fn:(treat_groups)=>treat_groups.filter(r=>String(r.treat_group).startsWith('first entry')).reduce((a,r)=>a+(+r.municipalities),0)});
+</script>
+
+<script>
+function cfVal(id,pick,fmt){return (el)=>{const d=dash.data(id); if(d.status==='loading')return; el.classList.remove('dash-skeleton'); if(d.status!=='ok'){el.textContent='—';return;} const v=pick(d.data); el.textContent=(v==null||Number.isNaN(v))?'—':fmt(v);};}
+const allRow=(rows)=>rows.find(r=>r.format==='All five formats');
+dash.draw('lead_all',cfVal('fmt_change',r=>allRow(r)?.chg_pct,cfPct));
+dash.draw('lead_prod',cfVal('fmt_change',r=>r.find(x=>x.format==='Produce retailers')?.chg_pct,cfPct));
+dash.draw('lead_hyper',cfVal('fmt_change',r=>r.find(x=>x.format==='Hypermarkets')?.chg_pct,cfPct));
+dash.draw('lead_first',cfVal('first_entries',v=>v,d3.format(',')));
+dash.draw('k23',cfVal('fmt_change',r=>allRow(r)?.n2023,cfFmt));
+dash.draw('k26',cfVal('fmt_change',r=>allRow(r)?.n2026,cfFmt));
+dash.draw('kchg',cfVal('fmt_change',r=>allRow(r)?.chg_pct,v=>cfPct(v)+'%'));
+dash.draw('kfirst',cfVal('first_entries',v=>v,d3.format(',')));
+
+dash.onData(()=>{
+  document.querySelectorAll('#stock-legend [data-sw]').forEach(s=>{s.style.background=dash.colors[+s.dataset.sw%dash.colors.length];});
+  document.querySelectorAll('#flow-legend [data-fl]').forEach(s=>{s.style.background=cfFlowColor[s.dataset.fl];});
+  document.querySelectorAll('#map-legend-tg [data-tg]').forEach(s=>{s.style.background=cfTgColor[s.dataset.tg];});
+});
+
+function cfTip(box){let t=box.querySelector('.tip'); if(!t){t=document.createElement('div'); t.className='tip'; t.hidden=true; box.appendChild(t);} return t;}
+function cfShow(box,t,ev,lines){t.replaceChildren(...lines.map((l,i)=>{const d=document.createElement('div'); if(i>0)d.className='t2'; d.textContent=l; return d;})); t.hidden=false;
+  const r=box.getBoundingClientRect(); let x=ev.clientX-r.left+12, y=ev.clientY-r.top+12; const w=t.offsetWidth; if(x+w>r.width)x=Math.max(0,ev.clientX-r.left-w-12); t.style.left=x+'px'; t.style.top=y+'px';}
+function cfFail(el,d,msg){el.replaceChildren(); if(d.status==='error'){const p=document.createElement('p'); p.className='err'; p.textContent=msg; el.appendChild(p);} else el.textContent='—';}
+
+/* stock index line chart */
+dash.draw('stockchart',(el)=>{
+  const d=dash.data('stock_index'); if(d.status==='loading')return;
+  if(d.status!=='ok'){cfFail(el,d,'Store counts could not be loaded.');return;}
+  el.replaceChildren();
+  const W=el.clientWidth||600,H=260,m={t:10,r:16,b:28,l:40};
+  const rows=d.data, years=[2023,2024,2025,2026];
+  const x=d3.scalePoint().domain(years).range([m.l,W-m.r]).padding(0.1);
+  const ext=d3.extent(rows,r=>r.idx); const y=d3.scaleLinear().domain([Math.min(75,ext[0]-2),Math.max(105,ext[1]+2)]).nice().range([H-m.b,m.t]);
+  const svg=d3.select(el).append('svg').attr('width',W).attr('height',H).attr('role','img').attr('aria-label','Line chart of store counts by format, indexed to September 2023 = 100');
+  svg.append('g').attr('class','grid').selectAll('line').data(y.ticks(5)).join('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',v=>y(v)).attr('y2',v=>y(v));
+  svg.append('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',y(100)).attr('y2',y(100)).style('stroke','var(--cds-chart-reference)').style('stroke-dasharray','3 3');
+  svg.append('g').attr('class','axis').attr('transform',`translate(0,${H-m.b})`).call(d3.axisBottom(x).tickFormat(v=>'Sept '+v).tickSizeOuter(0));
+  svg.append('g').attr('class','axis').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSizeOuter(0));
+  const g=d3.group(rows,r=>r.format);
+  for(const f of FMT){const s=(g.get(f)||[]).sort((a,b)=>a.yr-b.yr);
+    svg.append('path').datum(s).attr('fill','none').style('stroke',cfFmtColor(f)).attr('stroke-width',2).attr('d',d3.line().x(r=>x(r.yr)).y(r=>y(r.idx)));
+    svg.append('g').selectAll('circle').data(s).join('circle').attr('cx',r=>x(r.yr)).attr('cy',r=>y(r.idx)).attr('r',3.5).style('fill',cfFmtColor(f));}
+  const tip=cfTip(el);
+  svg.append('g').selectAll('rect').data(years).join('rect').attr('x',v=>x(v)-x.step()/2).attr('width',x.step()).attr('y',m.t).attr('height',H-m.t-m.b).attr('fill','transparent')
+    .on('mousemove',(ev,v)=>{const rs=FMT.map(f=>rows.find(r=>r.format===f&&r.yr===v)).filter(Boolean); cfShow(el,tip,ev,['Sept '+v,...rs.map(r=>`${r.format}: ${cfFmt(r.n)} (${r.idx})`)]);})
+    .on('mouseleave',()=>{tip.hidden=true;});
+});
+
+/* controls: listeners only, set up once */
+window.cfFlowFmt=''; window.cfMapMetric='chg_total_pct'; window.cfCnaeFmt='Minimarkets';
+document.querySelectorAll('#fmtsel').forEach(s=>s.addEventListener('change',()=>{window.cfFlowFmt=s.value; dash.draw('flowchart');}));
+document.querySelectorAll('#mapsel').forEach(s=>s.addEventListener('change',()=>{window.cfMapMetric=s.value;
+  document.querySelectorAll('#map-legend-pct').forEach(e=>{e.hidden=s.value==='treat_group';});
+  document.querySelectorAll('#map-legend-tg').forEach(e=>{e.hidden=s.value!=='treat_group';});
+  dash.draw('mapdraw');}));
+document.querySelectorAll('#cnaesel').forEach(s=>s.addEventListener('change',()=>{window.cfCnaeFmt=s.value; ['cnaechart','cnae_exit_rows','cnae_top_rows'].forEach(n=>dash.draw(n));}));
+
+/* flows diverging stacked bars */
+dash.draw('flowchart',(el)=>{
+  const d=dash.data('flows'); if(d.status==='loading')return;
+  if(d.status!=='ok'){cfFail(el,d,'Entry and exit data could not be loaded.');return;}
+  el.replaceChildren();
+  const f=window.cfFlowFmt;
+  const rows=d.data.filter(r=>!f||r.format===f);
+  const periods=['2023-2024','2024-2025','2025-2026'];
+  const start={}; for(const p of periods){start[p]=d3.sum(new Map(rows.filter(r=>r.period===p).map(r=>[r.format,+r.stock_start])).values());}
+  const comps=['Entry: opened within the year','Entry: older CNPJ reappearing','Exit: declared inapta (unfit)','Exit: deregistered (baixada)','Exit: switched to non-food activity','Exit: suspended or void','Exit: other'];
+  const val={}; for(const r of rows){const k=r.period+'|'+r.component; val[k]=(val[k]||0)+(+r.n);}
+  const segs=[];
+  for(const p of periods){let up=0,dn=0; for(const c of comps){const n=val[p+'|'+c]||0; const pct=n/start[p]*100; if(c.startsWith('Entry')){segs.push({p,c,n,pct,y0:up,y1:up+pct}); up+=pct;} else {segs.push({p,c,n,pct,y0:dn-pct,y1:dn}); dn-=pct;}}}
+  const W=el.clientWidth||600,H=280,m={t:10,r:12,b:28,l:44};
+  const x=d3.scaleBand().domain(periods).range([m.l,W-m.r]).padding(0.35);
+  const lo=d3.min(segs,s=>s.y0), hi=d3.max(segs,s=>s.y1);
+  const y=d3.scaleLinear().domain([Math.min(lo,-5),Math.max(hi,5)]).nice().range([H-m.b,m.t]);
+  const svg=d3.select(el).append('svg').attr('width',W).attr('height',H).attr('role','img').attr('aria-label','Stacked bars of entries above zero and exits below zero, as a percentage of the starting stock, for each pair of snapshots');
+  svg.append('g').attr('class','grid').selectAll('line').data(y.ticks(6)).join('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',v=>y(v)).attr('y2',v=>y(v));
+  svg.append('g').attr('class','axis').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(6).tickFormat(v=>v+'%').tickSizeOuter(0));
+  svg.append('g').attr('class','axis').attr('transform',`translate(0,${H-m.b})`).call(d3.axisBottom(x).tickFormat(p=>'Sept '+p.replace('-',' → ')).tickSizeOuter(0));
+  svg.append('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',y(0)).attr('y2',y(0)).style('stroke','var(--cds-chart-axis)');
+  const tip=cfTip(el);
+  svg.append('g').selectAll('rect').data(segs.filter(s=>s.n>0)).join('rect').attr('x',s=>x(s.p)).attr('width',x.bandwidth()).attr('y',s=>y(s.y1)).attr('height',s=>Math.max(0,y(s.y0)-y(s.y1))).style('fill',s=>cfFlowColor[s.c])
+    .on('mousemove',(ev,s)=>cfShow(el,tip,ev,[s.c,`${cfFmt(s.n)} establishments`,`${d3.format('.1f')(s.pct)}% of ${cfFmt(start[s.p])} at the start`]))
+    .on('mouseleave',()=>{tip.hidden=true;});
+  for(const p of periods){const up=d3.sum(segs.filter(s=>s.p===p&&s.c.startsWith('Entry')),s=>s.pct), dn=d3.sum(segs.filter(s=>s.p===p&&s.c.startsWith('Exit')),s=>s.pct);
+    svg.append('text').attr('x',x(p)+x.bandwidth()/2).attr('y',y(up)-4).attr('text-anchor','middle').style('fill','var(--cds-text-secondary)').style('font-size','11px').text('+'+d3.format('.1f')(up)+'%');
+    svg.append('text').attr('x',x(p)+x.bandwidth()/2).attr('y',y(-dn)+13).attr('text-anchor','middle').style('fill','var(--cds-text-secondary)').style('font-size','11px').text('−'+d3.format('.1f')(dn)+'%');}
+});
+
+/* map */
+function cfBin(v){if(v==null||v==='')return 'var(--cds-chart-grid)'; v=+v; return v<-10?'#b2182b':v<-3?'#ef8a62':v<=3?'#cfcfcf':v<=10?'#67a9cf':'#2166ac';}
+dash.draw('mapdraw',(el)=>{
+  const dm=dash.data('map_munis'), ds=dash.data('map_states'); if(dm.status==='loading'||ds.status==='loading')return;
+  if(dm.status!=='ok'){cfFail(el,dm,'The map could not be loaded.');return;}
+  el.replaceChildren();
+  const mtr=window.cfMapMetric;
+  const svg=d3.select(el).append('svg').attr('viewBox','0 0 1000 883').attr('width','100%').style('display','block').style('max-height','640px').attr('role','img').attr('aria-label','Map of municipalities in São Paulo, Minas Gerais and Rio de Janeiro colored by '+(mtr==='treat_group'?'chain store presence':'percentage change in food-retail establishments'));
+  const tip=cfTip(el);
+  svg.append('g').selectAll('path').data(dm.data).join('path').attr('d',r=>r.d)
+    .style('fill',r=>mtr==='treat_group'?cfTgColor[r.treat_group]:cfBin(r[mtr])).style('stroke','var(--color-bg)').style('stroke-width','0.4')
+    .on('mousemove',(ev,r)=>{d3.select(ev.currentTarget).style('stroke','var(--color-fg)').style('stroke-width','1.2').raise();
+      cfShow(el,tip,ev,[`${r.municipality} (${r.uf})`,`All five formats: ${cfFmt(r.total_2023)} → ${cfFmt(r.total_2026)} (${cfPct(+r.chg_total_pct)}%)`,`Minimarkets + produce: ${cfFmt(r.fresh_2023)} → ${cfFmt(r.fresh_2026)}${r.chg_fresh_pct==null?'':' ('+cfPct(+r.chg_fresh_pct)+'%)'}`,`Chain: ${r.treat_group}; chain stores in 2026: ${r.chain_stores_2026}`]);})
+    .on('mouseleave',(ev)=>{d3.select(ev.currentTarget).style('stroke','var(--color-bg)').style('stroke-width','0.4'); tip.hidden=true;});
+  if(ds.status==='ok') svg.append('g').selectAll('path').data(ds.data).join('path').attr('d',r=>r.d).style('fill','none').style('stroke','var(--color-fg)').style('stroke-width','1.2').style('pointer-events','none');
+});
+
+/* tables */
+function cfRows(id,cols,keyCol){return (el)=>{const d=dash.data(id); if(d.status==='loading')return; el.replaceChildren();
+  if(d.status!=='ok'){if(d.status==='error'){const tr=document.createElement('tr'),td=document.createElement('td'); td.colSpan=cols.length; td.className='err'; td.textContent='This table could not be loaded.'; tr.appendChild(td); el.appendChild(tr);} return;}
+  for(const r of d.data){const tr=document.createElement('tr'); tr.dataset.key=String(r[keyCol]);
+    for(const c of cols){const td=document.createElement('td'); const v=r[c.f]; if(c.n){td.className='n'; td.textContent=c.fmt?c.fmt(+v):v;} else {td.textContent=v; if(c.cls)td.className=c.cls;} tr.appendChild(td);} el.appendChild(tr);} };}
+dash.draw('treat_rows',cfRows('treat_groups',[{f:'treat_group'},{f:'municipalities',n:1,fmt:cfFmt},{f:'median_stores_2023',n:1,fmt:d3.format(',.0f')},{f:'stores_2023',n:1,fmt:d3.format(',.0f')}],'treat_group'));
+dash.draw('chain_rows',cfRows('chain_share',[{f:'yr'},{f:'super_hyper',n:1,fmt:cfFmt},{f:'single_store_share_%',n:1,fmt:d3.format('.1f')},{f:'chain_share_%',n:1,fmt:d3.format('.1f')},{f:'n_chain_stores',n:1,fmt:cfFmt}],'yr'));
+dash.draw('audit_rows',cfRows('audit',[{f:'severity',cls:'sev'},{f:'issue'},{f:'evidence'},{f:'implication'},{f:'next_step'}],'id'));
+/* activity profiles */
+window.cfPfColor={'Fresh, no UPF-leaning':'var(--color-ok)','Both fresh and UPF-leaning':dash.colors[0],'UPF-leaning, no fresh':'var(--color-warn)','Other secondary codes only':'var(--cds-chart-reference)','No secondary codes':'var(--cds-chart-muted)'};
+const PF=Object.keys(cfPfColor);
+dash.onData(()=>{document.querySelectorAll('#cnae-legend [data-pf]').forEach(s=>{s.style.background=cfPfColor[s.dataset.pf];});});
+dash.draw('cnaechart',(el)=>{
+  const d=dash.data('cnae_share'); if(d.status==='loading')return;
+  if(d.status!=='ok'){cfFail(el,d,'Activity profiles could not be loaded.');return;}
+  el.replaceChildren();
+  const f=window.cfCnaeFmt, rows=d.data.filter(r=>r.format===f), years=[2023,2024,2025,2026];
+  const W=el.clientWidth||600, m={t:6,r:24,b:24,l:72}, bh=30, H=m.t+m.b+years.length*(bh+12);
+  const x=d3.scaleLinear().domain([0,100]).range([m.l,W-m.r]);
+  const y=d3.scaleBand().domain(years).range([m.t,H-m.b]).padding(0.25);
+  const svg=d3.select(el).append('svg').attr('width',W).attr('height',H).attr('role','img').attr('aria-label','Stacked bars of the share of '+f.toLowerCase()+' by declared activity profile in each September snapshot');
+  svg.append('g').attr('class','axis').attr('transform',`translate(0,${H-m.b})`).call(d3.axisBottom(x).ticks(W<500?4:10).tickFormat(v=>v+'%').tickSizeOuter(0));
+  svg.append('g').attr('class','axis').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).tickFormat(v=>'Sept '+v).tickSize(0)).select('.domain').remove();
+  const tip=cfTip(el), segs=[];
+  for(const yr of years){let acc=0; for(const p of PF){const r=rows.find(q=>+q.yr===yr&&q.profile===p); if(!r)continue; const s=+r.share_pct; segs.push({yr,p,n:+r.n,s,x0:acc,x1:acc+s}); acc+=s;}}
+  const g=svg.append('g').selectAll('g').data(segs).join('g');
+  g.append('rect').attr('x',s=>x(s.x0)).attr('width',s=>Math.max(0,x(s.x1)-x(s.x0)-1)).attr('y',s=>y(s.yr)).attr('height',y.bandwidth()).style('fill',s=>cfPfColor[s.p])
+    .on('mousemove',(ev,s)=>cfShow(el,tip,ev,[`${f}, Sept ${s.yr}`,s.p,`${cfFmt(s.n)} stores (${d3.format('.1f')(s.s)}%)`])).on('mouseleave',()=>{tip.hidden=true;});
+  g.filter(s=>x(s.x1)-x(s.x0)>34).append('text').attr('x',s=>(x(s.x0)+x(s.x1))/2).attr('y',s=>y(s.yr)+y.bandwidth()/2+4).attr('text-anchor','middle').style('font-size','11px').style('fill','var(--color-bg)').style('pointer-events','none').text(s=>d3.format('.0f')(s.s)+'%');
+});
+function cfFiltRows(id,cols,keyCol,filt){return (el)=>{const d=dash.data(id); if(d.status==='loading')return; el.replaceChildren();
+  if(d.status!=='ok'){if(d.status==='error'){const tr=document.createElement('tr'),td=document.createElement('td'); td.colSpan=cols.length; td.className='err'; td.textContent='This table could not be loaded.'; tr.appendChild(td); el.appendChild(tr);} return;}
+  for(const r of d.data.filter(filt)){const tr=document.createElement('tr'); tr.dataset.key=String(r[keyCol]);
+    for(const c of cols){const td=document.createElement('td'); const v=r[c.f]; if(c.n){td.className='n'; td.textContent=c.fmt?c.fmt(+v):v;} else td.textContent=v; tr.appendChild(td);} el.appendChild(tr);} };}
+dash.draw('cnae_exit_rows',cfFiltRows('cnae_exit',[{f:'profile'},{f:'n',n:1,fmt:cfFmt},{f:'exit_rate_pct',n:1,fmt:d3.format('.1f')},{f:'baixada_rate_pct',n:1,fmt:d3.format('.1f')}],'key',r=>r.format===window.cfCnaeFmt));
+dash.draw('cnae_top_rows',cfFiltRows('cnae_top',[{f:'cnae'},{f:'activity'},{f:'group'},{f:'share_pct',n:1,fmt:d3.format('.1f')}],'key',r=>r.format===window.cfCnaeFmt));
+dash.draw('cnae_chain_rows',cfFiltRows('cnae_chain',[{f:'chain_status'},{f:'profile'},{f:'n2023',n:1,fmt:cfFmt},{f:'n2026',n:1,fmt:cfFmt},{f:'chg_pct',n:1,fmt:d3.format('.1f')},{f:'share2023_pct',n:1,fmt:d3.format('.1f')},{f:'share2026_pct',n:1,fmt:d3.format('.1f')}],'key',()=>true));
+
+dash.draw('outlier_rows',cfRows('outliers',[{f:'municipality'},{f:'uf'},{f:'total_2023',n:1,fmt:cfFmt},{f:'total_2026',n:1,fmt:cfFmt},{f:'chg_total_pct',n:1,fmt:d3.format('.1f')},{f:'treat_group'}],'ibge_code'));
+</script>

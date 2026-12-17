@@ -1,0 +1,596 @@
+18:08:03 INFO 2023-05: downloading 12 files, 4.17 GB, 10 at a time
+18:12:49 INFO 2023-05: downloading 12 files, 4.17 GB, in 37 segments, 12 at a time
+18:20:36 INFO 2023-06: downloading 12 files, 4.20 GB, in 37 segments, 12 at a time
+18:20:56 INFO 2023-05 Estabelecimentos0.zip: 13,739,707 rows, 0 invalid
+18:21:04 INFO 2023-05 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+18:21:12 INFO 2023-05 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+18:21:21 INFO 2023-05 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+18:21:29 INFO 2023-05 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+18:21:37 INFO 2023-05 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+18:21:44 INFO 2023-05 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+18:21:52 INFO 2023-05 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+18:21:59 INFO 2023-05 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+18:22:06 INFO 2023-05 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+18:22:07 INFO 2023-05: 663,601 panel rows, 0 follow-up rows, 0 invalid rows
+18:28:21 INFO 2023-07: downloading 12 files, 4.22 GB, in 38 segments, 12 at a time
+18:28:46 INFO 2023-06 Estabelecimentos0.zip: 14,051,433 rows, 0 invalid
+18:28:55 INFO 2023-06 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+18:29:04 INFO 2023-06 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+18:29:12 INFO 2023-06 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+18:29:21 INFO 2023-06 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+18:29:30 INFO 2023-06 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+18:29:39 INFO 2023-06 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+18:29:48 INFO 2023-06 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+18:29:57 INFO 2023-06 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+18:30:06 INFO 2023-06 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+18:30:06 INFO 2023-06: 666,113 panel rows, 5,670 follow-up rows, 0 invalid rows
+18:36:04 INFO 2023-08: downloading 12 files, 3.85 GB, in 35 segments, 12 at a time
+18:36:30 INFO 2023-07 Estabelecimentos0.zip: 14,375,726 rows, 0 invalid
+18:36:39 INFO 2023-07 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+18:36:48 INFO 2023-07 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+18:36:57 INFO 2023-07 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+18:37:06 INFO 2023-07 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+18:37:16 INFO 2023-07 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+18:37:25 INFO 2023-07 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+18:37:34 INFO 2023-07 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+18:37:44 INFO 2023-07 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+18:37:53 INFO 2023-07 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+18:37:54 INFO 2023-07: 668,945 panel rows, 11,057 follow-up rows, 0 invalid rows
+18:40:58 WARNING Estabelecimentos3.zip.seg001 bytes 134217728-268435455: ("Connection broken: ConnectionResetError(104, 'Connection reset by peer')", ConnectionResetError(104, 'Connection reset by peer')); retrying in 5s
+18:43:42 INFO 2023-09: downloading 12 files, 4.28 GB, in 38 segments, 12 at a time
+18:44:11 INFO 2023-08 Estabelecimentos0.zip: 14,785,878 rows, 0 invalid
+18:44:21 INFO 2023-08 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+18:44:30 INFO 2023-08 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+18:44:39 INFO 2023-08 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+18:44:48 INFO 2023-08 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+18:44:58 INFO 2023-08 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+Traceback (most recent call last):
+  File "/home/claude/cnpj-food-retail-panel/run.py", line 133, in <module>
+    main()
+    ~~~~^^
+  File "/home/claude/cnpj-food-retail-panel/run.py", line 122, in main
+    extract_month(m, raw, ext, state, ufs, a.force)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/claude/cnpj-food-retail-panel/cnpjpanel/extract.py", line 88, in extract_month
+    with zipfile.ZipFile(zp) as z:
+         ~~~~~~~~~~~~~~~^^^^
+  File "/usr/local/lib/python3.13/zipfile/__init__.py", line 1432, in __init__
+    self._RealGetContents()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/zipfile/__init__.py", line 1499, in _RealGetContents
+    raise BadZipFile("File is not a zip file")
+zipfile.BadZipFile: File is not a zip file
+19:06:09 INFO 2023-05 already extracted; skipping download
+19:06:09 INFO 2023-06 already extracted; skipping download
+19:06:09 INFO 2023-07 already extracted; skipping download
+19:06:10 WARNING 2023-08: using corrected file Estabelecimentos6-RF0819000032530.zip in place of Estabelecimentos6.zip
+19:06:10 WARNING 2023-08: using corrected file Estabelecimentos7-RF0819000032530.zip in place of Estabelecimentos7.zip
+19:06:10 INFO 2023-08: downloading 2 files, 0.70 GB, in 6 segments, 12 at a time
+19:06:10 WARNING Estabelecimentos7.zip.seg002 bytes 268435456-344595996: expected 206 Partial Content, got 200; retrying in 5s
+19:08:44 INFO 2023-09: downloading 0 files, 0.00 GB, in 0 segments, 12 at a time
+19:09:09 INFO 2023-08 Estabelecimentos0.zip: 14,785,878 rows, 0 invalid
+19:09:17 INFO 2023-08 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+19:09:25 INFO 2023-08 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+19:09:33 INFO 2023-08 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+19:09:41 INFO 2023-08 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+19:09:50 INFO 2023-08 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+19:09:58 INFO 2023-08 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+19:10:07 INFO 2023-08 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+19:10:15 INFO 2023-08 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+19:10:23 INFO 2023-08 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+19:10:24 INFO 2023-08: 672,841 panel rows, 17,800 follow-up rows, 0 invalid rows
+19:10:26 INFO 2023-10: downloading 12 files, 4.32 GB, in 38 segments, 12 at a time
+19:10:52 INFO 2023-09 Estabelecimentos0.zip: 15,092,722 rows, 0 invalid
+19:11:01 INFO 2023-09 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+19:11:09 INFO 2023-09 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+19:11:18 INFO 2023-09 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+19:11:27 INFO 2023-09 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+19:11:36 INFO 2023-09 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+19:11:45 INFO 2023-09 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+19:11:54 INFO 2023-09 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+19:12:03 INFO 2023-09 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+19:12:11 INFO 2023-09 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+19:12:12 INFO 2023-09: 675,490 panel rows, 22,804 follow-up rows, 0 invalid rows
+19:17:11 WARNING Estabelecimentos9.zip.seg001 bytes 134217728-268435455: ("Connection broken: ConnectionResetError(104, 'Connection reset by peer')", ConnectionResetError(104, 'Connection reset by peer')); retrying in 5s
+19:17:51 WARNING Estabelecimentos5.zip.seg000 bytes 0-134217727: ("Connection broken: ConnectionResetError(104, 'Connection reset by peer')", ConnectionResetError(104, 'Connection reset by peer')); retrying in 5s
+19:18:28 INFO 2023-11: downloading 12 files, 4.35 GB, in 38 segments, 12 at a time
+19:18:55 INFO 2023-10 Estabelecimentos0.zip: 15,469,797 rows, 0 invalid
+19:19:03 INFO 2023-10 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+19:19:12 INFO 2023-10 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+19:19:21 INFO 2023-10 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+19:19:29 INFO 2023-10 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+19:19:38 INFO 2023-10 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+19:19:47 INFO 2023-10 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+19:19:56 INFO 2023-10 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+19:20:04 INFO 2023-10 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+19:20:13 INFO 2023-10 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+19:20:14 INFO 2023-10: 678,995 panel rows, 28,968 follow-up rows, 0 invalid rows
+19:26:23 INFO 2023-12: downloading 12 files, 4.26 GB, in 38 segments, 12 at a time
+19:26:51 INFO 2023-11 Estabelecimentos0.zip: 15,781,959 rows, 0 invalid
+19:27:00 INFO 2023-11 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+19:27:09 INFO 2023-11 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+19:27:18 INFO 2023-11 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+19:27:27 INFO 2023-11 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+19:27:36 INFO 2023-11 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+19:27:45 INFO 2023-11 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+19:27:54 INFO 2023-11 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+19:28:02 INFO 2023-11 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+19:28:11 INFO 2023-11 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+19:28:12 INFO 2023-11: 643,977 panel rows, 71,800 follow-up rows, 0 invalid rows
+19:34:05 INFO 2024-01: downloading 12 files, 4.27 GB, in 38 segments, 12 at a time
+19:34:34 INFO 2023-12 Estabelecimentos0.zip: 16,053,486 rows, 0 invalid
+19:34:43 INFO 2023-12 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+19:34:52 INFO 2023-12 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+19:35:00 INFO 2023-12 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+19:35:09 INFO 2023-12 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+19:35:18 INFO 2023-12 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+19:35:27 INFO 2023-12 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+19:35:36 INFO 2023-12 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+19:35:45 INFO 2023-12 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+19:35:53 INFO 2023-12 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+19:35:53 INFO 2023-12: 626,039 panel rows, 96,856 follow-up rows, 0 invalid rows
+19:37:09 WARNING Estabelecimentos5.zip.seg002 bytes 268435456-358710189: ("Connection broken: ConnectionResetError(104, 'Connection reset by peer')", ConnectionResetError(104, 'Connection reset by peer')); retrying in 5s
+19:41:51 INFO 2024-02: downloading 12 files, 4.30 GB, in 39 segments, 12 at a time
+19:42:21 INFO 2024-01 Estabelecimentos0.zip: 16,347,368 rows, 0 invalid
+19:42:30 INFO 2024-01 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+19:42:39 INFO 2024-01 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+19:42:48 INFO 2024-01 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+19:42:56 INFO 2024-01 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+19:43:06 INFO 2024-01 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+19:43:15 INFO 2024-01 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+19:43:24 INFO 2024-01 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+19:43:32 INFO 2024-01 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+19:43:41 INFO 2024-01 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+19:43:42 INFO 2024-01: 629,224 panel rows, 101,524 follow-up rows, 0 invalid rows
+19:49:33 INFO 2024-03: downloading 12 files, 4.33 GB, in 39 segments, 12 at a time
+19:50:26 INFO 2024-02 Estabelecimentos0.zip: 16,714,504 rows, 0 invalid
+19:50:41 INFO 2024-02 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+19:50:54 INFO 2024-02 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+19:51:04 INFO 2024-02 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+19:51:13 INFO 2024-02 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+19:51:22 INFO 2024-02 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+19:51:31 INFO 2024-02 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+19:51:40 INFO 2024-02 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+19:51:49 INFO 2024-02 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+19:51:59 INFO 2024-02 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+19:51:59 INFO 2024-02: 632,497 panel rows, 107,161 follow-up rows, 0 invalid rows
+19:57:17 INFO 2024-04: downloading 12 files, 4.36 GB, in 39 segments, 12 at a time
+19:57:48 INFO 2024-03 Estabelecimentos0.zip: 17,059,087 rows, 0 invalid
+19:57:57 INFO 2024-03 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+19:58:06 INFO 2024-03 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+19:58:14 INFO 2024-03 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+19:58:23 INFO 2024-03 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+19:58:32 INFO 2024-03 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+19:58:41 INFO 2024-03 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+19:58:50 INFO 2024-03 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+19:58:59 INFO 2024-03 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+19:59:07 INFO 2024-03 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+19:59:08 INFO 2024-03: 635,896 panel rows, 111,994 follow-up rows, 0 invalid rows
+20:05:03 INFO 2024-05: downloading 12 files, 4.39 GB, in 39 segments, 12 at a time
+20:05:34 INFO 2024-04 Estabelecimentos0.zip: 17,486,904 rows, 0 invalid
+20:05:43 INFO 2024-04 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+20:05:52 INFO 2024-04 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+20:06:01 INFO 2024-04 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+20:06:10 INFO 2024-04 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+20:06:19 INFO 2024-04 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+20:06:28 INFO 2024-04 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+20:06:37 INFO 2024-04 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+20:06:46 INFO 2024-04 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+20:06:55 INFO 2024-04 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+20:06:55 INFO 2024-04: 639,536 panel rows, 117,958 follow-up rows, 0 invalid rows
+20:12:48 INFO 2024-06: downloading 12 files, 4.41 GB, in 39 segments, 12 at a time
+20:13:22 INFO 2024-05 Estabelecimentos0.zip: 17,832,754 rows, 0 invalid
+20:13:31 INFO 2024-05 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+20:13:40 INFO 2024-05 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+20:13:49 INFO 2024-05 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+20:13:59 INFO 2024-05 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+20:14:08 INFO 2024-05 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+20:14:17 INFO 2024-05 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+20:14:27 INFO 2024-05 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+20:14:36 INFO 2024-05 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+20:14:45 INFO 2024-05 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+20:14:46 INFO 2024-05: 641,455 panel rows, 124,395 follow-up rows, 0 invalid rows
+20:20:43 INFO 2024-07: downloading 12 files, 4.45 GB, in 40 segments, 12 at a time
+20:21:19 INFO 2024-06 Estabelecimentos0.zip: 18,163,911 rows, 0 invalid
+20:21:29 INFO 2024-06 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+20:21:39 INFO 2024-06 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+20:21:48 INFO 2024-06 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+20:21:58 INFO 2024-06 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+20:22:07 INFO 2024-06 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+20:22:17 INFO 2024-06 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+20:22:26 INFO 2024-06 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+20:22:36 INFO 2024-06 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+20:22:45 INFO 2024-06 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+20:22:46 INFO 2024-06: 644,940 panel rows, 127,799 follow-up rows, 0 invalid rows
+20:28:44 INFO 2024-08: downloading 12 files, 4.48 GB, in 40 segments, 12 at a time
+20:29:19 INFO 2024-07 Estabelecimentos0.zip: 18,598,740 rows, 0 invalid
+20:29:29 INFO 2024-07 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+20:29:39 INFO 2024-07 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+20:29:48 INFO 2024-07 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+20:29:58 INFO 2024-07 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+20:30:08 INFO 2024-07 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+20:30:17 INFO 2024-07 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+20:30:26 INFO 2024-07 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+20:30:35 INFO 2024-07 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+20:30:45 INFO 2024-07 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+20:30:46 INFO 2024-07: 648,542 panel rows, 133,697 follow-up rows, 0 invalid rows
+20:36:40 INFO 2024-09: downloading 12 files, 4.54 GB, in 40 segments, 12 at a time
+20:37:19 INFO 2024-08 Estabelecimentos0.zip: 19,073,410 rows, 0 invalid
+20:37:29 INFO 2024-08 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+20:37:39 INFO 2024-08 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+20:37:49 INFO 2024-08 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+20:37:59 INFO 2024-08 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+20:38:09 INFO 2024-08 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+20:38:19 INFO 2024-08 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+20:38:28 INFO 2024-08 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+20:38:38 INFO 2024-08 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+20:38:48 INFO 2024-08 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+20:38:49 INFO 2024-08: 645,552 panel rows, 144,434 follow-up rows, 0 invalid rows
+20:44:32 INFO 2024-10: downloading 12 files, 4.68 GB, in 41 segments, 12 at a time
+20:45:10 INFO 2024-09 Estabelecimentos0.zip: 19,853,948 rows, 0 invalid
+20:45:19 INFO 2024-09 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+20:45:29 INFO 2024-09 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+20:45:38 INFO 2024-09 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+20:45:48 INFO 2024-09 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+20:45:57 INFO 2024-09 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+20:46:06 INFO 2024-09 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+20:46:16 INFO 2024-09 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+20:46:25 INFO 2024-09 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+20:46:35 INFO 2024-09 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+20:46:35 INFO 2024-09: 605,047 panel rows, 194,357 follow-up rows, 0 invalid rows
+20:53:16 INFO 2024-11: downloading 12 files, 4.59 GB, in 41 segments, 12 at a time
+20:53:55 INFO 2024-10 Estabelecimentos0.zip: 20,202,754 rows, 0 invalid
+20:54:04 INFO 2024-10 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+20:54:13 INFO 2024-10 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+20:54:26 INFO 2024-10 Estabelecimentos3.zip: 6,298,367 rows, 0 invalid
+20:54:36 INFO 2024-10 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+20:54:46 INFO 2024-10 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+20:54:55 INFO 2024-10 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+20:55:05 INFO 2024-10 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+20:55:15 INFO 2024-10 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+20:55:24 INFO 2024-10 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+20:55:25 INFO 2024-10: 622,933 panel rows, 200,628 follow-up rows, 0 invalid rows
+21:01:20 INFO 2024-12: downloading 12 files, 4.62 GB, in 41 segments, 12 at a time
+21:01:59 INFO 2024-11 Estabelecimentos0.zip: 20,552,730 rows, 0 invalid
+21:02:08 INFO 2024-11 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+21:02:17 INFO 2024-11 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+21:02:26 INFO 2024-11 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+21:02:35 INFO 2024-11 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+21:02:44 INFO 2024-11 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+21:02:53 INFO 2024-11 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+21:03:03 INFO 2024-11 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+21:03:13 INFO 2024-11 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+21:03:22 INFO 2024-11 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+21:03:23 INFO 2024-11: 613,488 panel rows, 200,349 follow-up rows, 0 invalid rows
+21:10:09 INFO 2025-01: downloading 12 files, 4.65 GB, in 41 segments, 12 at a time
+21:10:45 INFO 2024-12 Estabelecimentos0.zip: 20,942,945 rows, 0 invalid
+21:10:53 INFO 2024-12 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+21:11:02 INFO 2024-12 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+21:11:10 INFO 2024-12 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+21:11:19 INFO 2024-12 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+21:11:28 INFO 2024-12 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+21:11:36 INFO 2024-12 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+21:11:38 WARNING Estabelecimentos0.zip.seg008 bytes 1073741824-1207959551: ("Connection broken: ConnectionResetError(104, 'Connection reset by peer')", ConnectionResetError(104, 'Connection reset by peer')); retrying in 5s
+21:11:43 WARNING Estabelecimentos0.zip.seg001 bytes 134217728-268435455: ("Connection broken: ConnectionResetError(104, 'Connection reset by peer')", ConnectionResetError(104, 'Connection reset by peer')); retrying in 5s
+21:11:45 INFO 2024-12 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+21:11:54 INFO 2024-12 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+21:12:02 INFO 2024-12 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+21:12:03 INFO 2024-12: 617,482 panel rows, 204,882 follow-up rows, 0 invalid rows
+21:14:57 WARNING Estabelecimentos2.zip.seg001 bytes 134217728-268435455: ("Connection broken: ConnectionResetError(104, 'Connection reset by peer')", ConnectionResetError(104, 'Connection reset by peer')); retrying in 5s
+21:19:10 INFO 2025-02: downloading 12 files, 4.69 GB, in 41 segments, 12 at a time
+21:19:46 INFO 2025-01 Estabelecimentos0.zip: 21,236,453 rows, 0 invalid
+21:19:55 INFO 2025-01 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+21:20:04 INFO 2025-01 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+21:20:12 INFO 2025-01 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+21:20:21 INFO 2025-01 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+21:20:30 INFO 2025-01 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+21:20:38 INFO 2025-01 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+21:20:46 INFO 2025-01 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+21:20:55 INFO 2025-01 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+21:21:04 INFO 2025-01 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+21:21:05 INFO 2025-01: 619,848 panel rows, 208,682 follow-up rows, 0 invalid rows
+21:26:59 WARNING Estabelecimentos9.zip.seg001 bytes 134217728-268435455: ("Connection broken: ConnectionResetError(104, 'Connection reset by peer')", ConnectionResetError(104, 'Connection reset by peer')); retrying in 5s
+21:28:18 INFO 2025-03: downloading 12 files, 4.74 GB, in 42 segments, 12 at a time
+21:28:56 INFO 2025-02 Estabelecimentos0.zip: 21,766,858 rows, 0 invalid
+21:29:05 INFO 2025-02 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+21:29:13 INFO 2025-02 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+21:29:22 INFO 2025-02 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+21:29:30 INFO 2025-02 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+21:29:39 INFO 2025-02 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+21:29:47 INFO 2025-02 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+21:29:56 INFO 2025-02 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+21:30:05 INFO 2025-02 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+21:30:14 INFO 2025-02 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+21:30:14 INFO 2025-02: 625,412 panel rows, 214,851 follow-up rows, 0 invalid rows
+21:37:13 INFO 2025-04: downloading 12 files, 4.75 GB, in 42 segments, 12 at a time
+21:37:53 INFO 2025-03 Estabelecimentos0.zip: 22,387,655 rows, 0 invalid
+21:38:01 INFO 2025-03 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+21:38:11 INFO 2025-03 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+21:38:20 INFO 2025-03 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+21:38:29 INFO 2025-03 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+21:38:38 INFO 2025-03 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+21:38:47 INFO 2025-03 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+21:38:56 INFO 2025-03 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+21:39:04 INFO 2025-03 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+21:39:13 INFO 2025-03 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+21:39:13 INFO 2025-03: 630,172 panel rows, 222,365 follow-up rows, 0 invalid rows
+21:44:44 WARNING Estabelecimentos9.zip.seg002 bytes 268435456-334294275: ("Connection broken: ConnectionResetError(104, 'Connection reset by peer')", ConnectionResetError(104, 'Connection reset by peer')); retrying in 5s
+21:46:07 INFO 2025-05: downloading 12 files, 4.79 GB, in 42 segments, 12 at a time
+21:46:47 INFO 2025-04 Estabelecimentos0.zip: 22,784,090 rows, 0 invalid
+21:46:55 INFO 2025-04 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+21:47:03 INFO 2025-04 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+21:47:12 INFO 2025-04 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+21:47:21 INFO 2025-04 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+21:47:29 INFO 2025-04 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+21:47:38 INFO 2025-04 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+21:47:46 INFO 2025-04 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+21:47:55 INFO 2025-04 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+21:48:04 INFO 2025-04 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+21:48:04 INFO 2025-04: 633,086 panel rows, 227,183 follow-up rows, 0 invalid rows
+21:54:31 WARNING Estabelecimentos9.zip.seg001 bytes 134217728-268435455: ("Connection broken: ConnectionResetError(104, 'Connection reset by peer')", ConnectionResetError(104, 'Connection reset by peer')); retrying in 5s
+21:55:18 INFO 2025-06: downloading 12 files, 4.83 GB, in 42 segments, 12 at a time
+21:56:01 INFO 2025-05 Estabelecimentos0.zip: 23,066,747 rows, 0 invalid
+21:56:11 INFO 2025-05 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+21:56:22 INFO 2025-05 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+21:56:33 INFO 2025-05 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+21:56:43 INFO 2025-05 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+21:56:54 INFO 2025-05 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+21:57:04 INFO 2025-05 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+21:57:13 INFO 2025-05 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+21:57:23 INFO 2025-05 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+21:57:30 WARNING Estabelecimentos0.zip.seg004 bytes 536870912-671088639: ("Connection broken: ConnectionResetError(104, 'Connection reset by peer')", ConnectionResetError(104, 'Connection reset by peer')); retrying in 5s
+21:57:33 INFO 2025-05 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+21:57:34 INFO 2025-05: 635,022 panel rows, 230,564 follow-up rows, 0 invalid rows
+22:04:22 INFO 2025-07: downloading 12 files, 4.86 GB, in 43 segments, 12 at a time
+22:05:06 INFO 2025-06 Estabelecimentos0.zip: 23,568,460 rows, 0 invalid
+22:05:17 INFO 2025-06 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+22:05:28 INFO 2025-06 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+22:05:37 INFO 2025-06 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+22:05:46 INFO 2025-06 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+22:05:55 INFO 2025-06 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+22:06:05 INFO 2025-06 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+22:06:14 INFO 2025-06 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+22:06:24 INFO 2025-06 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+22:06:33 INFO 2025-06 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+22:06:34 INFO 2025-06: 638,694 panel rows, 236,831 follow-up rows, 0 invalid rows
+22:13:30 INFO 2025-08: downloading 12 files, 4.89 GB, in 43 segments, 12 at a time
+22:14:15 INFO 2025-07 Estabelecimentos0.zip: 23,942,642 rows, 0 invalid
+22:14:26 INFO 2025-07 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+22:14:35 INFO 2025-07 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+22:14:45 INFO 2025-07 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+22:14:55 INFO 2025-07 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+22:15:04 INFO 2025-07 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+22:15:13 INFO 2025-07 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+22:15:23 INFO 2025-07 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+22:15:33 INFO 2025-07 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+22:15:42 INFO 2025-07 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+22:15:43 INFO 2025-07: 641,296 panel rows, 241,349 follow-up rows, 0 invalid rows
+22:22:30 INFO 2025-09: downloading 12 files, 4.93 GB, in 43 segments, 12 at a time
+22:23:18 INFO 2025-08 Estabelecimentos0.zip: 24,344,984 rows, 0 invalid
+22:23:29 INFO 2025-08 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+22:23:38 INFO 2025-08 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+22:23:48 INFO 2025-08 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+22:23:58 INFO 2025-08 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+22:24:09 INFO 2025-08 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+22:24:18 INFO 2025-08 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+22:24:29 INFO 2025-08 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+22:24:39 INFO 2025-08 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+22:24:50 INFO 2025-08 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+22:24:51 INFO 2025-08: 644,300 panel rows, 246,055 follow-up rows, 0 invalid rows
+22:31:36 INFO 2025-10: downloading 12 files, 4.96 GB, in 43 segments, 12 at a time
+22:32:25 INFO 2025-09 Estabelecimentos0.zip: 24,859,848 rows, 0 invalid
+22:32:36 INFO 2025-09 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+22:32:47 INFO 2025-09 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+22:32:57 INFO 2025-09 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+22:33:08 INFO 2025-09 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+22:33:19 INFO 2025-09 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+22:33:29 INFO 2025-09 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+22:33:40 INFO 2025-09 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+22:33:53 INFO 2025-09 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+22:34:03 INFO 2025-09 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+22:34:04 INFO 2025-09: 648,484 panel rows, 251,770 follow-up rows, 0 invalid rows
+22:40:45 INFO 2025-11: downloading 12 files, 4.99 GB, in 44 segments, 12 at a time
+22:41:36 INFO 2025-10 Estabelecimentos0.zip: 25,267,971 rows, 0 invalid
+22:41:49 INFO 2025-10 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+22:42:00 INFO 2025-10 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+22:42:11 INFO 2025-10 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+22:42:23 INFO 2025-10 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+22:42:36 INFO 2025-10 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+22:42:48 INFO 2025-10 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+22:43:02 INFO 2025-10 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+22:43:14 INFO 2025-10 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+22:43:26 INFO 2025-10 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+22:43:27 INFO 2025-10: 651,807 panel rows, 256,578 follow-up rows, 0 invalid rows
+22:49:58 INFO 2025-12: downloading 12 files, 5.03 GB, in 44 segments, 12 at a time
+22:50:58 INFO 2025-11 Estabelecimentos0.zip: 25,667,430 rows, 0 invalid
+22:51:10 INFO 2025-11 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+22:51:21 INFO 2025-11 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+22:51:36 INFO 2025-11 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+22:51:50 INFO 2025-11 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+22:52:03 INFO 2025-11 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+22:52:15 INFO 2025-11 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+22:52:27 INFO 2025-11 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+22:52:43 INFO 2025-11 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+22:52:57 INFO 2025-11 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+22:52:58 INFO 2025-11: 654,999 panel rows, 261,141 follow-up rows, 0 invalid rows
+22:59:15 INFO 2026-01: downloading 12 files, 5.05 GB, in 44 segments, 12 at a time
+23:00:26 INFO 2025-12 Estabelecimentos0.zip: 26,098,579 rows, 0 invalid
+23:00:39 INFO 2025-12 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+23:00:50 INFO 2025-12 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+23:01:05 INFO 2025-12 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+23:01:15 INFO 2025-12 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+23:01:26 INFO 2025-12 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+23:01:38 INFO 2025-12 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+23:01:50 INFO 2025-12 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+23:02:01 INFO 2025-12 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+23:02:11 INFO 2025-12 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+23:02:12 INFO 2025-12: 657,819 panel rows, 266,803 follow-up rows, 0 invalid rows
+23:09:55 INFO 2026-02: downloading 12 files, 5.10 GB, in 44 segments, 12 at a time
+23:11:06 INFO 2026-01 Estabelecimentos0.zip: 26,419,353 rows, 0 invalid
+23:11:19 INFO 2026-01 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+23:11:30 INFO 2026-01 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+23:11:41 INFO 2026-01 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+23:11:55 INFO 2026-01 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+23:12:07 INFO 2026-01 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+23:12:20 INFO 2026-01 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+23:12:32 INFO 2026-01 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+23:12:45 INFO 2026-01 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+23:13:00 INFO 2026-01 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+23:13:01 INFO 2026-01: 659,516 panel rows, 271,053 follow-up rows, 0 invalid rows
+23:19:47 INFO 2026-03: downloading 12 files, 5.14 GB, in 45 segments, 12 at a time
+23:21:16 INFO 2026-02 Estabelecimentos0.zip: 27,101,415 rows, 0 invalid
+23:21:30 INFO 2026-02 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+23:21:43 INFO 2026-02 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+23:21:57 INFO 2026-02 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+23:22:12 INFO 2026-02 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+23:22:24 INFO 2026-02 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+23:22:40 INFO 2026-02 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+23:22:54 INFO 2026-02 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+23:23:06 INFO 2026-02 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+23:23:22 INFO 2026-02 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+23:23:23 INFO 2026-02: 663,694 panel rows, 280,253 follow-up rows, 0 invalid rows
+23:27:11 WARNING Estabelecimentos7.zip.seg001 bytes 134217728-268435455: ("Connection broken: ConnectionResetError(104, 'Connection reset by peer')", ConnectionResetError(104, 'Connection reset by peer')); retrying in 5s
+23:29:20 INFO 2026-04: downloading 12 files, 5.18 GB, in 45 segments, 12 at a time
+23:30:42 INFO 2026-03 Estabelecimentos0.zip: 27,605,427 rows, 0 invalid
+23:30:55 INFO 2026-03 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+23:31:10 INFO 2026-03 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+23:31:22 INFO 2026-03 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+23:31:37 INFO 2026-03 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+23:31:50 INFO 2026-03 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+23:32:04 INFO 2026-03 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+23:32:19 INFO 2026-03 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+23:32:31 INFO 2026-03 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+23:32:43 INFO 2026-03 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+23:32:44 INFO 2026-03: 666,708 panel rows, 286,047 follow-up rows, 0 invalid rows
+23:34:12 WARNING Estabelecimentos3.zip.seg002 bytes 268435456-365527128: ("Connection broken: ConnectionResetError(104, 'Connection reset by peer')", ConnectionResetError(104, 'Connection reset by peer')); retrying in 5s
+23:37:47 WARNING Estabelecimentos9.zip.seg000 bytes 0-134217727: ("Connection broken: ConnectionResetError(104, 'Connection reset by peer')", ConnectionResetError(104, 'Connection reset by peer')); retrying in 5s
+23:38:55 INFO 2026-05: downloading 12 files, 5.21 GB, in 45 segments, 12 at a time
+23:40:09 INFO 2026-04 Estabelecimentos0.zip: 28,083,087 rows, 0 invalid
+23:40:20 INFO 2026-04 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+23:40:32 INFO 2026-04 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+23:40:47 INFO 2026-04 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+23:41:01 INFO 2026-04 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+23:41:12 INFO 2026-04 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+23:41:25 INFO 2026-04 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+23:41:37 INFO 2026-04 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+23:41:49 INFO 2026-04 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+23:42:01 INFO 2026-04 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+23:42:02 INFO 2026-04: 669,768 panel rows, 291,603 follow-up rows, 0 invalid rows
+23:48:40 INFO 2026-06: downloading 12 files, 5.26 GB, in 45 segments, 12 at a time
+23:49:57 INFO 2026-05 Estabelecimentos0.zip: 28,533,138 rows, 0 invalid
+23:50:09 INFO 2026-05 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+23:50:20 INFO 2026-05 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+23:50:32 INFO 2026-05 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+23:50:46 INFO 2026-05 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+23:50:56 INFO 2026-05 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+23:51:06 INFO 2026-05 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+23:51:19 INFO 2026-05 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+23:51:30 INFO 2026-05 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+23:51:41 INFO 2026-05 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+23:51:42 INFO 2026-05: 672,758 panel rows, 296,645 follow-up rows, 0 invalid rows
+23:58:34 INFO 2026-07: downloading 12 files, 5.30 GB, in 46 segments, 12 at a time
+23:59:44 INFO 2026-06 Estabelecimentos0.zip: 29,093,533 rows, 0 invalid
+23:59:56 INFO 2026-06 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+00:00:07 INFO 2026-06 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+00:00:18 INFO 2026-06 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+00:00:30 INFO 2026-06 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+00:00:42 INFO 2026-06 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+00:00:53 INFO 2026-06 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+00:01:04 INFO 2026-06 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+00:01:14 INFO 2026-06 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+00:01:28 INFO 2026-06 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+00:01:28 INFO 2026-06: 633,774 panel rows, 345,959 follow-up rows, 0 invalid rows
+00:08:51 INFO 2026-08: downloading 12 files, 5.34 GB, in 46 segments, 12 at a time
+00:10:16 INFO 2026-07 Estabelecimentos0.zip: 29,538,053 rows, 0 invalid
+00:10:33 INFO 2026-07 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+00:10:47 INFO 2026-07 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+00:11:04 INFO 2026-07 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+00:11:19 INFO 2026-07 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+00:11:29 INFO 2026-07 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+00:11:40 INFO 2026-07 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+00:11:50 INFO 2026-07 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+00:12:02 INFO 2026-07 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+00:12:12 INFO 2026-07 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+00:12:13 INFO 2026-07: 623,536 panel rows, 364,112 follow-up rows, 0 invalid rows
+00:19:05 INFO 2026-09: downloading 12 files, 5.38 GB, in 46 segments, 12 at a time
+00:20:16 INFO 2026-08 Estabelecimentos0.zip: 30,008,723 rows, 0 invalid
+00:20:29 INFO 2026-08 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+00:20:40 INFO 2026-08 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+00:20:52 INFO 2026-08 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+00:21:03 INFO 2026-08 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+00:21:16 INFO 2026-08 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+00:21:29 INFO 2026-08 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+00:21:40 INFO 2026-08 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+00:21:51 INFO 2026-08 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+00:22:05 INFO 2026-08 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+00:22:06 INFO 2026-08: 628,186 panel rows, 367,692 follow-up rows, 0 invalid rows
+00:29:19 INFO 2026-10: downloading 12 files, 5.42 GB, in 46 segments, 12 at a time
+00:30:30 INFO 2026-09 Estabelecimentos0.zip: 30,585,232 rows, 0 invalid
+00:30:44 INFO 2026-09 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+00:30:55 INFO 2026-09 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+00:31:08 INFO 2026-09 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+00:31:19 INFO 2026-09 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+00:31:31 INFO 2026-09 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+00:31:42 INFO 2026-09 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+00:31:54 INFO 2026-09 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+00:32:08 INFO 2026-09 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+00:32:19 INFO 2026-09 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+00:32:20 INFO 2026-09: 624,768 panel rows, 381,636 follow-up rows, 0 invalid rows
+00:39:30 INFO 2026-11: downloading 12 files, 5.46 GB, in 47 segments, 12 at a time
+00:41:00 INFO 2026-10 Estabelecimentos0.zip: 31,028,464 rows, 0 invalid
+00:41:12 INFO 2026-10 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+00:41:23 INFO 2026-10 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+00:41:35 INFO 2026-10 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+00:41:46 INFO 2026-10 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+00:41:56 INFO 2026-10 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+00:42:08 INFO 2026-10 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+00:42:21 INFO 2026-10 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+00:42:33 INFO 2026-10 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+00:42:47 INFO 2026-10 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+00:42:48 INFO 2026-10: 625,831 panel rows, 388,878 follow-up rows, 0 invalid rows
+00:49:49 INFO 2026-12: downloading 12 files, 5.49 GB, in 47 segments, 12 at a time
+00:51:34 INFO 2026-11 Estabelecimentos0.zip: 31,592,502 rows, 0 invalid
+00:51:48 INFO 2026-11 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+00:52:04 INFO 2026-11 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+00:52:20 INFO 2026-11 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+00:52:34 INFO 2026-11 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+00:52:48 INFO 2026-11 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+00:53:02 INFO 2026-11 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+00:53:16 INFO 2026-11 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+00:53:30 INFO 2026-11 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+00:53:44 INFO 2026-11 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+00:53:45 INFO 2026-11: 630,228 panel rows, 395,152 follow-up rows, 0 invalid rows
+01:01:26 INFO 2026-12 Estabelecimentos0.zip: 32,010,931 rows, 0 invalid
+01:01:39 INFO 2026-12 Estabelecimentos1.zip: 4,753,435 rows, 0 invalid
+01:01:50 INFO 2026-12 Estabelecimentos2.zip: 4,753,435 rows, 0 invalid
+01:02:01 INFO 2026-12 Estabelecimentos3.zip: 4,753,435 rows, 0 invalid
+01:02:14 INFO 2026-12 Estabelecimentos4.zip: 4,753,435 rows, 0 invalid
+01:02:25 INFO 2026-12 Estabelecimentos5.zip: 4,753,435 rows, 0 invalid
+01:02:39 INFO 2026-12 Estabelecimentos6.zip: 4,753,435 rows, 0 invalid
+01:02:53 INFO 2026-12 Estabelecimentos7.zip: 4,753,435 rows, 0 invalid
+01:03:07 INFO 2026-12 Estabelecimentos8.zip: 4,753,435 rows, 0 invalid
+01:03:18 INFO 2026-12 Estabelecimentos9.zip: 4,753,435 rows, 0 invalid
+01:03:19 INFO 2026-12: 635,228 panel rows, 398,805 follow-up rows, 0 invalid rows
+01:03:36 INFO 2023-05: 663,601 panel rows (next = 2023-06)
+01:03:50 INFO 2023-06: 666,113 panel rows (next = 2023-07)
+01:04:06 INFO 2023-07: 668,945 panel rows (next = 2023-08)
+01:04:22 INFO 2023-08: 672,841 panel rows (next = 2023-09)
+01:04:37 INFO 2023-09: 675,490 panel rows (next = 2023-10)
+01:04:52 INFO 2023-10: 678,995 panel rows (next = 2023-11)
+01:05:06 INFO 2023-11: 643,977 panel rows (next = 2023-12)
+01:05:21 INFO 2023-12: 626,039 panel rows (next = 2024-01)
+01:05:35 INFO 2024-01: 629,224 panel rows (next = 2024-02)
+01:05:51 INFO 2024-02: 632,497 panel rows (next = 2024-03)
+01:06:04 INFO 2024-03: 635,896 panel rows (next = 2024-04)
+01:06:19 INFO 2024-04: 639,536 panel rows (next = 2024-05)
+01:06:33 INFO 2024-05: 641,455 panel rows (next = 2024-06)
+01:06:46 INFO 2024-06: 644,940 panel rows (next = 2024-07)
+01:06:59 INFO 2024-07: 648,542 panel rows (next = 2024-08)
+01:07:12 INFO 2024-08: 645,552 panel rows (next = 2024-09)
+01:07:16 WARNING 2024-09: 37452 panel CNPJs not found in 2024-10
+01:07:27 INFO 2024-09: 605,047 panel rows (next = 2024-10)
+01:07:28 WARNING 2024-10: 51574 duplicated CNPJs in panel rows; keeping the first
+01:07:39 INFO 2024-10: 571,359 panel rows (next = 2024-11)
+01:07:52 INFO 2024-11: 613,488 panel rows (next = 2024-12)
+01:08:06 INFO 2024-12: 617,482 panel rows (next = 2025-01)
+01:28:50 INFO summary tables written (aggregate run separately)

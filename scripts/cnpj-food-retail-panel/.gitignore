@@ -1,0 +1,9 @@
+data/
+data_*/
+mock/
+*.zip
+*.parquet
+*.part
+__pycache__/
+.pytest_cache/
+CNPJ_Analysis.xlsx

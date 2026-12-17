@@ -1,0 +1,101 @@
+format,yr,profile,n,share_pct
+Convenience,2023,Both fresh and UPF-leaning,84,1.88
+Convenience,2023,"Fresh, no UPF-leaning",19,0.42
+Convenience,2023,No secondary codes,965,21.54
+Convenience,2023,Other secondary codes only,848,18.93
+Convenience,2023,"UPF-leaning, no fresh",2563,57.22
+Convenience,2024,Both fresh and UPF-leaning,92,2.01
+Convenience,2024,"Fresh, no UPF-leaning",18,0.39
+Convenience,2024,No secondary codes,930,20.34
+Convenience,2024,Other secondary codes only,899,19.66
+Convenience,2024,"UPF-leaning, no fresh",2634,57.6
+Convenience,2025,Both fresh and UPF-leaning,122,2.43
+Convenience,2025,"Fresh, no UPF-leaning",19,0.38
+Convenience,2025,No secondary codes,1019,20.33
+Convenience,2025,Other secondary codes only,993,19.81
+Convenience,2025,"UPF-leaning, no fresh",2860,57.05
+Convenience,2026,Both fresh and UPF-leaning,121,2.46
+Convenience,2026,"Fresh, no UPF-leaning",16,0.33
+Convenience,2026,No secondary codes,929,18.89
+Convenience,2026,Other secondary codes only,1004,20.41
+Convenience,2026,"UPF-leaning, no fresh",2849,57.92
+Hypermarkets,2023,Both fresh and UPF-leaning,348,11.92
+Hypermarkets,2023,"Fresh, no UPF-leaning",56,1.92
+Hypermarkets,2023,No secondary codes,1858,63.63
+Hypermarkets,2023,Other secondary codes only,409,14.01
+Hypermarkets,2023,"UPF-leaning, no fresh",249,8.53
+Hypermarkets,2024,Both fresh and UPF-leaning,391,14.84
+Hypermarkets,2024,"Fresh, no UPF-leaning",74,2.81
+Hypermarkets,2024,No secondary codes,1473,55.92
+Hypermarkets,2024,Other secondary codes only,368,13.97
+Hypermarkets,2024,"UPF-leaning, no fresh",328,12.45
+Hypermarkets,2025,Both fresh and UPF-leaning,393,14.91
+Hypermarkets,2025,"Fresh, no UPF-leaning",100,3.8
+Hypermarkets,2025,No secondary codes,1439,54.61
+Hypermarkets,2025,Other secondary codes only,368,13.97
+Hypermarkets,2025,"UPF-leaning, no fresh",335,12.71
+Hypermarkets,2026,Both fresh and UPF-leaning,389,17.11
+Hypermarkets,2026,"Fresh, no UPF-leaning",101,4.44
+Hypermarkets,2026,No secondary codes,1061,46.66
+Hypermarkets,2026,Other secondary codes only,382,16.8
+Hypermarkets,2026,"UPF-leaning, no fresh",341,15.0
+Minimarkets,2023,Both fresh and UPF-leaning,13086,8.57
+Minimarkets,2023,"Fresh, no UPF-leaning",11233,7.36
+Minimarkets,2023,No secondary codes,60536,39.66
+Minimarkets,2023,Other secondary codes only,24877,16.3
+Minimarkets,2023,"UPF-leaning, no fresh",42918,28.12
+Minimarkets,2024,Both fresh and UPF-leaning,13021,9.3
+Minimarkets,2024,"Fresh, no UPF-leaning",10391,7.42
+Minimarkets,2024,No secondary codes,52079,37.18
+Minimarkets,2024,Other secondary codes only,23354,16.67
+Minimarkets,2024,"UPF-leaning, no fresh",41239,29.44
+Minimarkets,2025,Both fresh and UPF-leaning,14550,9.66
+Minimarkets,2025,"Fresh, no UPF-leaning",10925,7.25
+Minimarkets,2025,No secondary codes,54444,36.13
+Minimarkets,2025,Other secondary codes only,25396,16.86
+Minimarkets,2025,"UPF-leaning, no fresh",45357,30.1
+Minimarkets,2026,Both fresh and UPF-leaning,14443,9.77
+Minimarkets,2026,"Fresh, no UPF-leaning",10280,6.95
+Minimarkets,2026,No secondary codes,50900,34.43
+Minimarkets,2026,Other secondary codes only,25878,17.5
+Minimarkets,2026,"UPF-leaning, no fresh",46351,31.35
+Produce retailers,2023,Both fresh and UPF-leaning,1091,2.03
+Produce retailers,2023,"Fresh, no UPF-leaning",1039,1.93
+Produce retailers,2023,No secondary codes,30279,56.38
+Produce retailers,2023,Other secondary codes only,15204,28.31
+Produce retailers,2023,"UPF-leaning, no fresh",6088,11.34
+Produce retailers,2024,Both fresh and UPF-leaning,1043,2.31
+Produce retailers,2024,"Fresh, no UPF-leaning",930,2.06
+Produce retailers,2024,No secondary codes,24088,53.45
+Produce retailers,2024,Other secondary codes only,13561,30.09
+Produce retailers,2024,"UPF-leaning, no fresh",5447,12.09
+Produce retailers,2025,Both fresh and UPF-leaning,1140,2.3
+Produce retailers,2025,"Fresh, no UPF-leaning",1015,2.04
+Produce retailers,2025,No secondary codes,26745,53.86
+Produce retailers,2025,Other secondary codes only,14843,29.89
+Produce retailers,2025,"UPF-leaning, no fresh",5916,11.91
+Produce retailers,2026,Both fresh and UPF-leaning,1210,2.39
+Produce retailers,2026,"Fresh, no UPF-leaning",1063,2.1
+Produce retailers,2026,No secondary codes,27232,53.75
+Produce retailers,2026,Other secondary codes only,15352,30.3
+Produce retailers,2026,"UPF-leaning, no fresh",5811,11.47
+Supermarkets,2023,Both fresh and UPF-leaning,4841,26.53
+Supermarkets,2023,"Fresh, no UPF-leaning",3062,16.78
+Supermarkets,2023,No secondary codes,3648,19.99
+Supermarkets,2023,Other secondary codes only,4057,22.23
+Supermarkets,2023,"UPF-leaning, no fresh",2641,14.47
+Supermarkets,2024,Both fresh and UPF-leaning,5171,28.61
+Supermarkets,2024,"Fresh, no UPF-leaning",3022,16.72
+Supermarkets,2024,No secondary codes,3207,17.75
+Supermarkets,2024,Other secondary codes only,4083,22.59
+Supermarkets,2024,"UPF-leaning, no fresh",2588,14.32
+Supermarkets,2025,Both fresh and UPF-leaning,5785,30.75
+Supermarkets,2025,"Fresh, no UPF-leaning",3129,16.63
+Supermarkets,2025,No secondary codes,3093,16.44
+Supermarkets,2025,Other secondary codes only,4107,21.83
+Supermarkets,2025,"UPF-leaning, no fresh",2696,14.33
+Supermarkets,2026,Both fresh and UPF-leaning,6035,32.52
+Supermarkets,2026,"Fresh, no UPF-leaning",2966,15.98
+Supermarkets,2026,No secondary codes,2645,14.25
+Supermarkets,2026,Other secondary codes only,4096,22.07
+Supermarkets,2026,"UPF-leaning, no fresh",2817,15.18

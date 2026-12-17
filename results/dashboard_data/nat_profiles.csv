@@ -1,0 +1,1076 @@
+snapshot,format,profile,stores,share_pct
+2023-05,Convenience,Both fresh and UPF-leaning,390,3.12
+2023-05,Convenience,"Fresh, no UPF-leaning",80,0.64
+2023-05,Convenience,No secondary codes,2209,17.68
+2023-05,Convenience,Other secondary codes only,2252,18.02
+2023-05,Convenience,"UPF-leaning, no fresh",7564,60.54
+2023-05,Hypermarkets,Both fresh and UPF-leaning,825,10.03
+2023-05,Hypermarkets,"Fresh, no UPF-leaning",266,3.23
+2023-05,Hypermarkets,No secondary codes,5302,64.47
+2023-05,Hypermarkets,Other secondary codes only,1045,12.71
+2023-05,Hypermarkets,"UPF-leaning, no fresh",786,9.56
+2023-05,Minimarkets,Both fresh and UPF-leaning,48258,10.15
+2023-05,Minimarkets,"Fresh, no UPF-leaning",36282,7.63
+2023-05,Minimarkets,No secondary codes,182357,38.37
+2023-05,Minimarkets,Other secondary codes only,81366,17.12
+2023-05,Minimarkets,"UPF-leaning, no fresh",126993,26.72
+2023-05,Produce retailers,Both fresh and UPF-leaning,2586,2.22
+2023-05,Produce retailers,"Fresh, no UPF-leaning",3593,3.08
+2023-05,Produce retailers,No secondary codes,61369,52.68
+2023-05,Produce retailers,Other secondary codes only,34853,29.92
+2023-05,Produce retailers,"UPF-leaning, no fresh",14090,12.1
+2023-05,Supermarkets,Both fresh and UPF-leaning,14935,29.21
+2023-05,Supermarkets,"Fresh, no UPF-leaning",8545,16.71
+2023-05,Supermarkets,No secondary codes,9943,19.44
+2023-05,Supermarkets,Other secondary codes only,10930,21.37
+2023-05,Supermarkets,"UPF-leaning, no fresh",6782,13.26
+2023-06,Convenience,Both fresh and UPF-leaning,394,3.13
+2023-06,Convenience,"Fresh, no UPF-leaning",81,0.64
+2023-06,Convenience,No secondary codes,2212,17.57
+2023-06,Convenience,Other secondary codes only,2255,17.91
+2023-06,Convenience,"UPF-leaning, no fresh",7649,60.75
+2023-06,Hypermarkets,Both fresh and UPF-leaning,831,10.09
+2023-06,Hypermarkets,"Fresh, no UPF-leaning",267,3.24
+2023-06,Hypermarkets,No secondary codes,5296,64.32
+2023-06,Hypermarkets,Other secondary codes only,1052,12.78
+2023-06,Hypermarkets,"UPF-leaning, no fresh",788,9.57
+2023-06,Minimarkets,Both fresh and UPF-leaning,48628,10.2
+2023-06,Minimarkets,"Fresh, no UPF-leaning",36369,7.63
+2023-06,Minimarkets,No secondary codes,182542,38.27
+2023-06,Minimarkets,Other secondary codes only,81711,17.13
+2023-06,Minimarkets,"UPF-leaning, no fresh",127679,26.77
+2023-06,Produce retailers,Both fresh and UPF-leaning,2600,2.22
+2023-06,Produce retailers,"Fresh, no UPF-leaning",3592,3.07
+2023-06,Produce retailers,No secondary codes,61533,52.59
+2023-06,Produce retailers,Other secondary codes only,35111,30.01
+2023-06,Produce retailers,"UPF-leaning, no fresh",14166,12.11
+2023-06,Supermarkets,Both fresh and UPF-leaning,15093,29.39
+2023-06,Supermarkets,"Fresh, no UPF-leaning",8545,16.64
+2023-06,Supermarkets,No secondary codes,9905,19.29
+2023-06,Supermarkets,Other secondary codes only,10991,21.4
+2023-06,Supermarkets,"UPF-leaning, no fresh",6823,13.29
+2023-07,Convenience,Both fresh and UPF-leaning,399,3.14
+2023-07,Convenience,"Fresh, no UPF-leaning",83,0.65
+2023-07,Convenience,No secondary codes,2234,17.6
+2023-07,Convenience,Other secondary codes only,2256,17.78
+2023-07,Convenience,"UPF-leaning, no fresh",7719,60.82
+2023-07,Hypermarkets,Both fresh and UPF-leaning,838,10.16
+2023-07,Hypermarkets,"Fresh, no UPF-leaning",267,3.24
+2023-07,Hypermarkets,No secondary codes,5295,64.2
+2023-07,Hypermarkets,Other secondary codes only,1054,12.78
+2023-07,Hypermarkets,"UPF-leaning, no fresh",794,9.63
+2023-07,Minimarkets,Both fresh and UPF-leaning,49068,10.24
+2023-07,Minimarkets,"Fresh, no UPF-leaning",36512,7.62
+2023-07,Minimarkets,No secondary codes,182691,38.14
+2023-07,Minimarkets,Other secondary codes only,82085,17.14
+2023-07,Minimarkets,"UPF-leaning, no fresh",128614,26.85
+2023-07,Produce retailers,Both fresh and UPF-leaning,2618,2.23
+2023-07,Produce retailers,"Fresh, no UPF-leaning",3628,3.09
+2023-07,Produce retailers,No secondary codes,61755,52.55
+2023-07,Produce retailers,Other secondary codes only,35303,30.04
+2023-07,Produce retailers,"UPF-leaning, no fresh",14216,12.1
+2023-07,Supermarkets,Both fresh and UPF-leaning,15207,29.52
+2023-07,Supermarkets,"Fresh, no UPF-leaning",8593,16.68
+2023-07,Supermarkets,No secondary codes,9867,19.15
+2023-07,Supermarkets,Other secondary codes only,10997,21.35
+2023-07,Supermarkets,"UPF-leaning, no fresh",6852,13.3
+2023-08,Convenience,Both fresh and UPF-leaning,404,3.16
+2023-08,Convenience,"Fresh, no UPF-leaning",83,0.65
+2023-08,Convenience,No secondary codes,2253,17.6
+2023-08,Convenience,Other secondary codes only,2278,17.8
+2023-08,Convenience,"UPF-leaning, no fresh",7780,60.79
+2023-08,Hypermarkets,Both fresh and UPF-leaning,860,10.38
+2023-08,Hypermarkets,"Fresh, no UPF-leaning",266,3.21
+2023-08,Hypermarkets,No secondary codes,5279,63.69
+2023-08,Hypermarkets,Other secondary codes only,1053,12.71
+2023-08,Hypermarkets,"UPF-leaning, no fresh",830,10.01
+2023-08,Minimarkets,Both fresh and UPF-leaning,49602,10.3
+2023-08,Minimarkets,"Fresh, no UPF-leaning",36692,7.62
+2023-08,Minimarkets,No secondary codes,183010,38.0
+2023-08,Minimarkets,Other secondary codes only,82548,17.14
+2023-08,Minimarkets,"UPF-leaning, no fresh",129749,26.94
+2023-08,Produce retailers,Both fresh and UPF-leaning,2649,2.24
+2023-08,Produce retailers,"Fresh, no UPF-leaning",3682,3.11
+2023-08,Produce retailers,No secondary codes,62159,52.49
+2023-08,Produce retailers,Other secondary codes only,35590,30.05
+2023-08,Produce retailers,"UPF-leaning, no fresh",14347,12.11
+2023-08,Supermarkets,Both fresh and UPF-leaning,15363,29.7
+2023-08,Supermarkets,"Fresh, no UPF-leaning",8625,16.67
+2023-08,Supermarkets,No secondary codes,9825,18.99
+2023-08,Supermarkets,Other secondary codes only,11019,21.3
+2023-08,Supermarkets,"UPF-leaning, no fresh",6895,13.33
+2023-09,Convenience,Both fresh and UPF-leaning,411,3.18
+2023-09,Convenience,"Fresh, no UPF-leaning",83,0.64
+2023-09,Convenience,No secondary codes,2265,17.52
+2023-09,Convenience,Other secondary codes only,2300,17.79
+2023-09,Convenience,"UPF-leaning, no fresh",7870,60.87
+2023-09,Hypermarkets,Both fresh and UPF-leaning,863,10.42
+2023-09,Hypermarkets,"Fresh, no UPF-leaning",269,3.25
+2023-09,Hypermarkets,No secondary codes,5270,63.61
+2023-09,Hypermarkets,Other secondary codes only,1048,12.65
+2023-09,Hypermarkets,"UPF-leaning, no fresh",835,10.08
+2023-09,Minimarkets,Both fresh and UPF-leaning,49961,10.34
+2023-09,Minimarkets,"Fresh, no UPF-leaning",36794,7.61
+2023-09,Minimarkets,No secondary codes,183169,37.89
+2023-09,Minimarkets,Other secondary codes only,82956,17.16
+2023-09,Minimarkets,"UPF-leaning, no fresh",130500,27.0
+2023-09,Produce retailers,Both fresh and UPF-leaning,2666,2.24
+2023-09,Produce retailers,"Fresh, no UPF-leaning",3693,3.1
+2023-09,Produce retailers,No secondary codes,62412,52.46
+2023-09,Produce retailers,Other secondary codes only,35780,30.08
+2023-09,Produce retailers,"UPF-leaning, no fresh",14418,12.12
+2023-09,Supermarkets,Both fresh and UPF-leaning,15464,29.78
+2023-09,Supermarkets,"Fresh, no UPF-leaning",8680,16.72
+2023-09,Supermarkets,No secondary codes,9807,18.89
+2023-09,Supermarkets,Other secondary codes only,11031,21.24
+2023-09,Supermarkets,"UPF-leaning, no fresh",6945,13.37
+2023-10,Convenience,Both fresh and UPF-leaning,417,3.19
+2023-10,Convenience,"Fresh, no UPF-leaning",83,0.64
+2023-10,Convenience,No secondary codes,2290,17.52
+2023-10,Convenience,Other secondary codes only,2316,17.72
+2023-10,Convenience,"UPF-leaning, no fresh",7963,60.93
+2023-10,Hypermarkets,Both fresh and UPF-leaning,873,10.51
+2023-10,Hypermarkets,"Fresh, no UPF-leaning",271,3.26
+2023-10,Hypermarkets,No secondary codes,5271,63.47
+2023-10,Hypermarkets,Other secondary codes only,1048,12.62
+2023-10,Hypermarkets,"UPF-leaning, no fresh",842,10.14
+2023-10,Minimarkets,Both fresh and UPF-leaning,50494,10.4
+2023-10,Minimarkets,"Fresh, no UPF-leaning",36899,7.6
+2023-10,Minimarkets,No secondary codes,183564,37.79
+2023-10,Minimarkets,Other secondary codes only,83419,17.17
+2023-10,Minimarkets,"UPF-leaning, no fresh",131374,27.05
+2023-10,Produce retailers,Both fresh and UPF-leaning,2698,2.25
+2023-10,Produce retailers,"Fresh, no UPF-leaning",3718,3.11
+2023-10,Produce retailers,No secondary codes,62755,52.41
+2023-10,Produce retailers,Other secondary codes only,36043,30.1
+2023-10,Produce retailers,"UPF-leaning, no fresh",14516,12.12
+2023-10,Supermarkets,Both fresh and UPF-leaning,15620,29.96
+2023-10,Supermarkets,"Fresh, no UPF-leaning",8710,16.7
+2023-10,Supermarkets,No secondary codes,9790,18.78
+2023-10,Supermarkets,Other secondary codes only,11049,21.19
+2023-10,Supermarkets,"UPF-leaning, no fresh",6972,13.37
+2023-11,Convenience,Both fresh and UPF-leaning,411,3.22
+2023-11,Convenience,"Fresh, no UPF-leaning",81,0.64
+2023-11,Convenience,No secondary codes,2230,17.49
+2023-11,Convenience,Other secondary codes only,2277,17.86
+2023-11,Convenience,"UPF-leaning, no fresh",7751,60.79
+2023-11,Hypermarkets,Both fresh and UPF-leaning,873,10.88
+2023-11,Hypermarkets,"Fresh, no UPF-leaning",271,3.38
+2023-11,Hypermarkets,No secondary codes,5014,62.47
+2023-11,Hypermarkets,Other secondary codes only,1030,12.83
+2023-11,Hypermarkets,"UPF-leaning, no fresh",838,10.44
+2023-11,Minimarkets,Both fresh and UPF-leaning,48646,10.53
+2023-11,Minimarkets,"Fresh, no UPF-leaning",35150,7.61
+2023-11,Minimarkets,No secondary codes,173064,37.48
+2023-11,Minimarkets,Other secondary codes only,79413,17.2
+2023-11,Minimarkets,"UPF-leaning, no fresh",125516,27.18
+2023-11,Produce retailers,Both fresh and UPF-leaning,2561,2.32
+2023-11,Produce retailers,"Fresh, no UPF-leaning",3428,3.11
+2023-11,Produce retailers,No secondary codes,56958,51.71
+2023-11,Produce retailers,Other secondary codes only,33631,30.53
+2023-11,Produce retailers,"UPF-leaning, no fresh",13576,12.32
+2023-11,Supermarkets,Both fresh and UPF-leaning,15411,30.07
+2023-11,Supermarkets,"Fresh, no UPF-leaning",8591,16.76
+2023-11,Supermarkets,No secondary codes,9477,18.49
+2023-11,Supermarkets,Other secondary codes only,10905,21.27
+2023-11,Supermarkets,"UPF-leaning, no fresh",6874,13.41
+2023-12,Convenience,Both fresh and UPF-leaning,416,3.27
+2023-12,Convenience,"Fresh, no UPF-leaning",80,0.63
+2023-12,Convenience,No secondary codes,2188,17.19
+2023-12,Convenience,Other secondary codes only,2267,17.82
+2023-12,Convenience,"UPF-leaning, no fresh",7774,61.09
+2023-12,Hypermarkets,Both fresh and UPF-leaning,880,11.31
+2023-12,Hypermarkets,"Fresh, no UPF-leaning",274,3.52
+2023-12,Hypermarkets,No secondary codes,4768,61.26
+2023-12,Hypermarkets,Other secondary codes only,1014,13.03
+2023-12,Hypermarkets,"UPF-leaning, no fresh",847,10.88
+2023-12,Minimarkets,Both fresh and UPF-leaning,48200,10.71
+2023-12,Minimarkets,"Fresh, no UPF-leaning",34495,7.66
+2023-12,Minimarkets,No secondary codes,166841,37.07
+2023-12,Minimarkets,Other secondary codes only,77951,17.32
+2023-12,Minimarkets,"UPF-leaning, no fresh",122625,27.24
+2023-12,Produce retailers,Both fresh and UPF-leaning,2500,2.39
+2023-12,Produce retailers,"Fresh, no UPF-leaning",3348,3.21
+2023-12,Produce retailers,No secondary codes,53148,50.9
+2023-12,Produce retailers,Other secondary codes only,32374,31.0
+2023-12,Produce retailers,"UPF-leaning, no fresh",13047,12.5
+2023-12,Supermarkets,Both fresh and UPF-leaning,15478,30.35
+2023-12,Supermarkets,"Fresh, no UPF-leaning",8545,16.75
+2023-12,Supermarkets,No secondary codes,9316,18.27
+2023-12,Supermarkets,Other secondary codes only,10813,21.2
+2023-12,Supermarkets,"UPF-leaning, no fresh",6850,13.43
+2024-01,Convenience,Both fresh and UPF-leaning,419,3.27
+2024-01,Convenience,"Fresh, no UPF-leaning",79,0.62
+2024-01,Convenience,No secondary codes,2194,17.12
+2024-01,Convenience,Other secondary codes only,2269,17.7
+2024-01,Convenience,"UPF-leaning, no fresh",7855,61.29
+2024-01,Hypermarkets,Both fresh and UPF-leaning,887,11.32
+2024-01,Hypermarkets,"Fresh, no UPF-leaning",277,3.54
+2024-01,Hypermarkets,No secondary codes,4803,61.32
+2024-01,Hypermarkets,Other secondary codes only,1015,12.96
+2024-01,Hypermarkets,"UPF-leaning, no fresh",851,10.86
+2024-01,Minimarkets,Both fresh and UPF-leaning,48559,10.73
+2024-01,Minimarkets,"Fresh, no UPF-leaning",34597,7.65
+2024-01,Minimarkets,No secondary codes,167309,36.99
+2024-01,Minimarkets,Other secondary codes only,78409,17.33
+2024-01,Minimarkets,"UPF-leaning, no fresh",123473,27.3
+2024-01,Produce retailers,Both fresh and UPF-leaning,2513,2.39
+2024-01,Produce retailers,"Fresh, no UPF-leaning",3378,3.22
+2024-01,Produce retailers,No secondary codes,53477,50.92
+2024-01,Produce retailers,Other secondary codes only,32564,31.01
+2024-01,Produce retailers,"UPF-leaning, no fresh",13088,12.46
+2024-01,Supermarkets,Both fresh and UPF-leaning,15591,30.45
+2024-01,Supermarkets,"Fresh, no UPF-leaning",8600,16.79
+2024-01,Supermarkets,No secondary codes,9337,18.23
+2024-01,Supermarkets,Other secondary codes only,10839,21.17
+2024-01,Supermarkets,"UPF-leaning, no fresh",6841,13.36
+2024-02,Convenience,Both fresh and UPF-leaning,427,3.3
+2024-02,Convenience,"Fresh, no UPF-leaning",78,0.6
+2024-02,Convenience,No secondary codes,2216,17.13
+2024-02,Convenience,Other secondary codes only,2292,17.72
+2024-02,Convenience,"UPF-leaning, no fresh",7920,61.24
+2024-02,Hypermarkets,Both fresh and UPF-leaning,908,11.59
+2024-02,Hypermarkets,"Fresh, no UPF-leaning",274,3.5
+2024-02,Hypermarkets,No secondary codes,4789,61.13
+2024-02,Hypermarkets,Other secondary codes only,1014,12.94
+2024-02,Hypermarkets,"UPF-leaning, no fresh",849,10.84
+2024-02,Minimarkets,Both fresh and UPF-leaning,48916,10.76
+2024-02,Minimarkets,"Fresh, no UPF-leaning",34641,7.62
+2024-02,Minimarkets,No secondary codes,167638,36.88
+2024-02,Minimarkets,Other secondary codes only,78919,17.36
+2024-02,Minimarkets,"UPF-leaning, no fresh",124385,27.37
+2024-02,Produce retailers,Both fresh and UPF-leaning,2536,2.4
+2024-02,Produce retailers,"Fresh, no UPF-leaning",3393,3.21
+2024-02,Produce retailers,No secondary codes,53962,50.98
+2024-02,Produce retailers,Other secondary codes only,32806,30.99
+2024-02,Produce retailers,"UPF-leaning, no fresh",13161,12.43
+2024-02,Supermarkets,Both fresh and UPF-leaning,15714,30.59
+2024-02,Supermarkets,"Fresh, no UPF-leaning",8631,16.8
+2024-02,Supermarkets,No secondary codes,9295,18.09
+2024-02,Supermarkets,Other secondary codes only,10872,21.16
+2024-02,Supermarkets,"UPF-leaning, no fresh",6861,13.36
+2024-03,Convenience,Both fresh and UPF-leaning,434,3.33
+2024-03,Convenience,"Fresh, no UPF-leaning",78,0.6
+2024-03,Convenience,No secondary codes,2220,17.01
+2024-03,Convenience,Other secondary codes only,2329,17.85
+2024-03,Convenience,"UPF-leaning, no fresh",7988,61.22
+2024-03,Hypermarkets,Both fresh and UPF-leaning,952,12.07
+2024-03,Hypermarkets,"Fresh, no UPF-leaning",278,3.52
+2024-03,Hypermarkets,No secondary codes,4784,60.64
+2024-03,Hypermarkets,Other secondary codes only,1005,12.74
+2024-03,Hypermarkets,"UPF-leaning, no fresh",870,11.03
+2024-03,Minimarkets,Both fresh and UPF-leaning,49345,10.8
+2024-03,Minimarkets,"Fresh, no UPF-leaning",34736,7.61
+2024-03,Minimarkets,No secondary codes,168060,36.79
+2024-03,Minimarkets,Other secondary codes only,79343,17.37
+2024-03,Minimarkets,"UPF-leaning, no fresh",125263,27.43
+2024-03,Produce retailers,Both fresh and UPF-leaning,2556,2.4
+2024-03,Produce retailers,"Fresh, no UPF-leaning",3405,3.19
+2024-03,Produce retailers,No secondary codes,54365,50.99
+2024-03,Produce retailers,Other secondary codes only,33050,31.0
+2024-03,Produce retailers,"UPF-leaning, no fresh",13251,12.43
+2024-03,Supermarkets,Both fresh and UPF-leaning,15859,30.74
+2024-03,Supermarkets,"Fresh, no UPF-leaning",8688,16.84
+2024-03,Supermarkets,No secondary codes,9222,17.88
+2024-03,Supermarkets,Other secondary codes only,10922,21.17
+2024-03,Supermarkets,"UPF-leaning, no fresh",6893,13.36
+2024-04,Convenience,Both fresh and UPF-leaning,449,3.4
+2024-04,Convenience,"Fresh, no UPF-leaning",79,0.6
+2024-04,Convenience,No secondary codes,2240,16.98
+2024-04,Convenience,Other secondary codes only,2358,17.87
+2024-04,Convenience,"UPF-leaning, no fresh",8066,61.14
+2024-04,Hypermarkets,Both fresh and UPF-leaning,958,12.11
+2024-04,Hypermarkets,"Fresh, no UPF-leaning",289,3.65
+2024-04,Hypermarkets,No secondary codes,4778,60.4
+2024-04,Hypermarkets,Other secondary codes only,1013,12.8
+2024-04,Hypermarkets,"UPF-leaning, no fresh",873,11.04
+2024-04,Minimarkets,Both fresh and UPF-leaning,49798,10.85
+2024-04,Minimarkets,"Fresh, no UPF-leaning",34875,7.6
+2024-04,Minimarkets,No secondary codes,168417,36.68
+2024-04,Minimarkets,Other secondary codes only,79800,17.38
+2024-04,Minimarkets,"UPF-leaning, no fresh",126204,27.49
+2024-04,Produce retailers,Both fresh and UPF-leaning,2592,2.41
+2024-04,Produce retailers,"Fresh, no UPF-leaning",3433,3.19
+2024-04,Produce retailers,No secondary codes,54792,50.99
+2024-04,Produce retailers,Other secondary codes only,33318,31.0
+2024-04,Produce retailers,"UPF-leaning, no fresh",13330,12.4
+2024-04,Supermarkets,Both fresh and UPF-leaning,16094,31.03
+2024-04,Supermarkets,"Fresh, no UPF-leaning",8759,16.89
+2024-04,Supermarkets,No secondary codes,9184,17.7
+2024-04,Supermarkets,Other secondary codes only,10926,21.06
+2024-04,Supermarkets,"UPF-leaning, no fresh",6911,13.32
+2024-05,Convenience,Both fresh and UPF-leaning,457,3.44
+2024-05,Convenience,"Fresh, no UPF-leaning",78,0.59
+2024-05,Convenience,No secondary codes,2257,16.99
+2024-05,Convenience,Other secondary codes only,2375,17.88
+2024-05,Convenience,"UPF-leaning, no fresh",8116,61.1
+2024-05,Hypermarkets,Both fresh and UPF-leaning,935,11.79
+2024-05,Hypermarkets,"Fresh, no UPF-leaning",287,3.62
+2024-05,Hypermarkets,No secondary codes,4772,60.18
+2024-05,Hypermarkets,Other secondary codes only,1021,12.88
+2024-05,Hypermarkets,"UPF-leaning, no fresh",914,11.53
+2024-05,Minimarkets,Both fresh and UPF-leaning,50259,10.92
+2024-05,Minimarkets,"Fresh, no UPF-leaning",34989,7.6
+2024-05,Minimarkets,No secondary codes,168129,36.52
+2024-05,Minimarkets,Other secondary codes only,80103,17.4
+2024-05,Minimarkets,"UPF-leaning, no fresh",126850,27.56
+2024-05,Produce retailers,Both fresh and UPF-leaning,2626,2.43
+2024-05,Produce retailers,"Fresh, no UPF-leaning",3425,3.18
+2024-05,Produce retailers,No secondary codes,54948,50.95
+2024-05,Produce retailers,Other secondary codes only,33491,31.05
+2024-05,Produce retailers,"UPF-leaning, no fresh",13363,12.39
+2024-05,Supermarkets,Both fresh and UPF-leaning,16249,31.21
+2024-05,Supermarkets,"Fresh, no UPF-leaning",8793,16.89
+2024-05,Supermarkets,No secondary codes,9140,17.56
+2024-05,Supermarkets,Other secondary codes only,10982,21.09
+2024-05,Supermarkets,"UPF-leaning, no fresh",6896,13.25
+2024-06,Convenience,Both fresh and UPF-leaning,465,3.46
+2024-06,Convenience,"Fresh, no UPF-leaning",79,0.59
+2024-06,Convenience,No secondary codes,2275,16.95
+2024-06,Convenience,Other secondary codes only,2394,17.84
+2024-06,Convenience,"UPF-leaning, no fresh",8208,61.16
+2024-06,Hypermarkets,Both fresh and UPF-leaning,942,11.87
+2024-06,Hypermarkets,"Fresh, no UPF-leaning",289,3.64
+2024-06,Hypermarkets,No secondary codes,4769,60.11
+2024-06,Hypermarkets,Other secondary codes only,1019,12.84
+2024-06,Hypermarkets,"UPF-leaning, no fresh",915,11.53
+2024-06,Minimarkets,Both fresh and UPF-leaning,50643,10.95
+2024-06,Minimarkets,"Fresh, no UPF-leaning",35133,7.59
+2024-06,Minimarkets,No secondary codes,168662,36.45
+2024-06,Minimarkets,Other secondary codes only,80518,17.4
+2024-06,Minimarkets,"UPF-leaning, no fresh",127748,27.61
+2024-06,Produce retailers,Both fresh and UPF-leaning,2646,2.44
+2024-06,Produce retailers,"Fresh, no UPF-leaning",3466,3.19
+2024-06,Produce retailers,No secondary codes,55271,50.9
+2024-06,Produce retailers,Other secondary codes only,33750,31.08
+2024-06,Produce retailers,"UPF-leaning, no fresh",13453,12.39
+2024-06,Supermarkets,Both fresh and UPF-leaning,16390,31.34
+2024-06,Supermarkets,"Fresh, no UPF-leaning",8825,16.88
+2024-06,Supermarkets,No secondary codes,9104,17.41
+2024-06,Supermarkets,Other secondary codes only,11043,21.12
+2024-06,Supermarkets,"UPF-leaning, no fresh",6933,13.26
+2024-07,Convenience,Both fresh and UPF-leaning,468,3.46
+2024-07,Convenience,"Fresh, no UPF-leaning",79,0.58
+2024-07,Convenience,No secondary codes,2289,16.92
+2024-07,Convenience,Other secondary codes only,2409,17.8
+2024-07,Convenience,"UPF-leaning, no fresh",8285,61.23
+2024-07,Hypermarkets,Both fresh and UPF-leaning,966,12.17
+2024-07,Hypermarkets,"Fresh, no UPF-leaning",296,3.73
+2024-07,Hypermarkets,No secondary codes,4756,59.91
+2024-07,Hypermarkets,Other secondary codes only,1003,12.63
+2024-07,Hypermarkets,"UPF-leaning, no fresh",918,11.56
+2024-07,Minimarkets,Both fresh and UPF-leaning,51175,11.0
+2024-07,Minimarkets,"Fresh, no UPF-leaning",35291,7.59
+2024-07,Minimarkets,No secondary codes,168924,36.31
+2024-07,Minimarkets,Other secondary codes only,81025,17.42
+2024-07,Minimarkets,"UPF-leaning, no fresh",128792,27.68
+2024-07,Produce retailers,Both fresh and UPF-leaning,2661,2.43
+2024-07,Produce retailers,"Fresh, no UPF-leaning",3485,3.19
+2024-07,Produce retailers,No secondary codes,55552,50.81
+2024-07,Produce retailers,Other secondary codes only,34095,31.18
+2024-07,Produce retailers,"UPF-leaning, no fresh",13549,12.39
+2024-07,Supermarkets,Both fresh and UPF-leaning,16567,31.54
+2024-07,Supermarkets,"Fresh, no UPF-leaning",8867,16.88
+2024-07,Supermarkets,No secondary codes,9074,17.28
+2024-07,Supermarkets,Other secondary codes only,11060,21.06
+2024-07,Supermarkets,"UPF-leaning, no fresh",6956,13.24
+2024-08,Convenience,Both fresh and UPF-leaning,474,3.51
+2024-08,Convenience,"Fresh, no UPF-leaning",75,0.56
+2024-08,Convenience,No secondary codes,2295,17.02
+2024-08,Convenience,Other secondary codes only,2390,17.72
+2024-08,Convenience,"UPF-leaning, no fresh",8252,61.19
+2024-08,Hypermarkets,Both fresh and UPF-leaning,971,12.38
+2024-08,Hypermarkets,"Fresh, no UPF-leaning",293,3.74
+2024-08,Hypermarkets,No secondary codes,4659,59.41
+2024-08,Hypermarkets,Other secondary codes only,1002,12.78
+2024-08,Hypermarkets,"UPF-leaning, no fresh",917,11.69
+2024-08,Minimarkets,Both fresh and UPF-leaning,51041,11.02
+2024-08,Minimarkets,"Fresh, no UPF-leaning",35040,7.57
+2024-08,Minimarkets,No secondary codes,167802,36.23
+2024-08,Minimarkets,Other secondary codes only,80824,17.45
+2024-08,Minimarkets,"UPF-leaning, no fresh",128460,27.74
+2024-08,Produce retailers,Both fresh and UPF-leaning,2656,2.44
+2024-08,Produce retailers,"Fresh, no UPF-leaning",3476,3.2
+2024-08,Produce retailers,No secondary codes,55060,50.65
+2024-08,Produce retailers,Other secondary codes only,34020,31.29
+2024-08,Produce retailers,"UPF-leaning, no fresh",13501,12.42
+2024-08,Supermarkets,Both fresh and UPF-leaning,16594,31.7
+2024-08,Supermarkets,"Fresh, no UPF-leaning",8816,16.84
+2024-08,Supermarkets,No secondary codes,8981,17.16
+2024-08,Supermarkets,Other secondary codes only,11019,21.05
+2024-08,Supermarkets,"UPF-leaning, no fresh",6934,13.25
+2024-09,Convenience,Both fresh and UPF-leaning,470,3.6
+2024-09,Convenience,"Fresh, no UPF-leaning",71,0.54
+2024-09,Convenience,No secondary codes,2194,16.79
+2024-09,Convenience,Other secondary codes only,2338,17.89
+2024-09,Convenience,"UPF-leaning, no fresh",7997,61.19
+2024-09,Hypermarkets,Both fresh and UPF-leaning,968,13.34
+2024-09,Hypermarkets,"Fresh, no UPF-leaning",289,3.98
+2024-09,Hypermarkets,No secondary codes,4113,56.7
+2024-09,Hypermarkets,Other secondary codes only,972,13.4
+2024-09,Hypermarkets,"UPF-leaning, no fresh",912,12.57
+2024-09,Minimarkets,Both fresh and UPF-leaning,48931,11.24
+2024-09,Minimarkets,"Fresh, no UPF-leaning",33222,7.63
+2024-09,Minimarkets,No secondary codes,154784,35.57
+2024-09,Minimarkets,Other secondary codes only,76256,17.52
+2024-09,Minimarkets,"UPF-leaning, no fresh",121972,28.03
+2024-09,Produce retailers,Both fresh and UPF-leaning,2501,2.54
+2024-09,Produce retailers,"Fresh, no UPF-leaning",3222,3.27
+2024-09,Produce retailers,No secondary codes,48593,49.36
+2024-09,Produce retailers,Other secondary codes only,31596,32.1
+2024-09,Produce retailers,"UPF-leaning, no fresh",12527,12.73
+2024-09,Supermarkets,Both fresh and UPF-leaning,16419,32.12
+2024-09,Supermarkets,"Fresh, no UPF-leaning",8622,16.87
+2024-09,Supermarkets,No secondary codes,8521,16.67
+2024-09,Supermarkets,Other secondary codes only,10793,21.11
+2024-09,Supermarkets,"UPF-leaning, no fresh",6764,13.23
+2024-11,Convenience,Both fresh and UPF-leaning,486,3.64
+2024-11,Convenience,"Fresh, no UPF-leaning",71,0.53
+2024-11,Convenience,No secondary codes,2217,16.59
+2024-11,Convenience,Other secondary codes only,2389,17.88
+2024-11,Convenience,"UPF-leaning, no fresh",8197,61.35
+2024-11,Hypermarkets,Both fresh and UPF-leaning,985,13.5
+2024-11,Hypermarkets,"Fresh, no UPF-leaning",299,4.1
+2024-11,Hypermarkets,No secondary codes,4116,56.43
+2024-11,Hypermarkets,Other secondary codes only,982,13.46
+2024-11,Hypermarkets,"UPF-leaning, no fresh",912,12.5
+2024-11,Minimarkets,Both fresh and UPF-leaning,49928,11.32
+2024-11,Minimarkets,"Fresh, no UPF-leaning",33606,7.62
+2024-11,Minimarkets,No secondary codes,155799,35.32
+2024-11,Minimarkets,Other secondary codes only,77471,17.56
+2024-11,Minimarkets,"UPF-leaning, no fresh",124251,28.17
+2024-11,Produce retailers,Both fresh and UPF-leaning,2546,2.54
+2024-11,Produce retailers,"Fresh, no UPF-leaning",3279,3.27
+2024-11,Produce retailers,No secondary codes,49323,49.23
+2024-11,Produce retailers,Other secondary codes only,32287,32.23
+2024-11,Produce retailers,"UPF-leaning, no fresh",12756,12.73
+2024-11,Supermarkets,Both fresh and UPF-leaning,16715,32.4
+2024-11,Supermarkets,"Fresh, no UPF-leaning",8734,16.93
+2024-11,Supermarkets,No secondary codes,8496,16.47
+2024-11,Supermarkets,Other secondary codes only,10848,21.03
+2024-11,Supermarkets,"UPF-leaning, no fresh",6795,13.17
+2024-12,Convenience,Both fresh and UPF-leaning,491,3.63
+2024-12,Convenience,"Fresh, no UPF-leaning",74,0.55
+2024-12,Convenience,No secondary codes,2240,16.57
+2024-12,Convenience,Other secondary codes only,2414,17.86
+2024-12,Convenience,"UPF-leaning, no fresh",8297,61.39
+2024-12,Hypermarkets,Both fresh and UPF-leaning,1002,13.69
+2024-12,Hypermarkets,"Fresh, no UPF-leaning",303,4.14
+2024-12,Hypermarkets,No secondary codes,4112,56.18
+2024-12,Hypermarkets,Other secondary codes only,987,13.49
+2024-12,Hypermarkets,"UPF-leaning, no fresh",915,12.5
+2024-12,Minimarkets,Both fresh and UPF-leaning,50455,11.37
+2024-12,Minimarkets,"Fresh, no UPF-leaning",33817,7.62
+2024-12,Minimarkets,No secondary codes,156146,35.19
+2024-12,Minimarkets,Other secondary codes only,78055,17.59
+2024-12,Minimarkets,"UPF-leaning, no fresh",125249,28.23
+2024-12,Produce retailers,Both fresh and UPF-leaning,2588,2.56
+2024-12,Produce retailers,"Fresh, no UPF-leaning",3287,3.25
+2024-12,Produce retailers,No secondary codes,49686,49.17
+2024-12,Produce retailers,Other secondary codes only,32625,32.29
+2024-12,Produce retailers,"UPF-leaning, no fresh",12865,12.73
+2024-12,Supermarkets,Both fresh and UPF-leaning,16916,32.61
+2024-12,Supermarkets,"Fresh, no UPF-leaning",8774,16.91
+2024-12,Supermarkets,No secondary codes,8480,16.35
+2024-12,Supermarkets,Other secondary codes only,10850,20.92
+2024-12,Supermarkets,"UPF-leaning, no fresh",6854,13.21
+2025-01,Convenience,Both fresh and UPF-leaning,497,3.66
+2025-01,Convenience,"Fresh, no UPF-leaning",75,0.55
+2025-01,Convenience,No secondary codes,2254,16.58
+2025-01,Convenience,Other secondary codes only,2417,17.78
+2025-01,Convenience,"UPF-leaning, no fresh",8352,61.43
+2025-01,Hypermarkets,Both fresh and UPF-leaning,1002,13.68
+2025-01,Hypermarkets,"Fresh, no UPF-leaning",309,4.22
+2025-01,Hypermarkets,No secondary codes,4128,56.34
+2025-01,Hypermarkets,Other secondary codes only,980,13.38
+2025-01,Hypermarkets,"UPF-leaning, no fresh",908,12.39
+2025-01,Minimarkets,Both fresh and UPF-leaning,50754,11.4
+2025-01,Minimarkets,"Fresh, no UPF-leaning",33849,7.6
+2025-01,Minimarkets,No secondary codes,156615,35.17
+2025-01,Minimarkets,Other secondary codes only,78289,17.58
+2025-01,Minimarkets,"UPF-leaning, no fresh",125838,28.26
+2025-01,Produce retailers,Both fresh and UPF-leaning,2617,2.58
+2025-01,Produce retailers,"Fresh, no UPF-leaning",3312,3.26
+2025-01,Produce retailers,No secondary codes,49956,49.16
+2025-01,Produce retailers,Other secondary codes only,32815,32.3
+2025-01,Produce retailers,"UPF-leaning, no fresh",12909,12.7
+2025-01,Supermarkets,Both fresh and UPF-leaning,16983,32.68
+2025-01,Supermarkets,"Fresh, no UPF-leaning",8798,16.93
+2025-01,Supermarkets,No secondary codes,8467,16.29
+2025-01,Supermarkets,Other secondary codes only,10842,20.86
+2025-01,Supermarkets,"UPF-leaning, no fresh",6882,13.24
+2025-02,Convenience,Both fresh and UPF-leaning,507,3.68
+2025-02,Convenience,"Fresh, no UPF-leaning",74,0.54
+2025-02,Convenience,No secondary codes,2284,16.58
+2025-02,Convenience,Other secondary codes only,2430,17.64
+2025-02,Convenience,"UPF-leaning, no fresh",8481,61.56
+2025-02,Hypermarkets,Both fresh and UPF-leaning,1005,13.7
+2025-02,Hypermarkets,"Fresh, no UPF-leaning",314,4.28
+2025-02,Hypermarkets,No secondary codes,4118,56.13
+2025-02,Hypermarkets,Other secondary codes only,980,13.36
+2025-02,Hypermarkets,"UPF-leaning, no fresh",920,12.54
+2025-02,Minimarkets,Both fresh and UPF-leaning,51451,11.46
+2025-02,Minimarkets,"Fresh, no UPF-leaning",34037,7.58
+2025-02,Minimarkets,No secondary codes,157446,35.06
+2025-02,Minimarkets,Other secondary codes only,78863,17.56
+2025-02,Minimarkets,"UPF-leaning, no fresh",127234,28.34
+2025-02,Produce retailers,Both fresh and UPF-leaning,2643,2.56
+2025-02,Produce retailers,"Fresh, no UPF-leaning",3385,3.28
+2025-02,Produce retailers,No secondary codes,50643,49.15
+2025-02,Produce retailers,Other secondary codes only,33325,32.34
+2025-02,Produce retailers,"UPF-leaning, no fresh",13051,12.67
+2025-02,Supermarkets,Both fresh and UPF-leaning,17140,32.82
+2025-02,Supermarkets,"Fresh, no UPF-leaning",8828,16.91
+2025-02,Supermarkets,No secondary codes,8437,16.16
+2025-02,Supermarkets,Other secondary codes only,10904,20.88
+2025-02,Supermarkets,"UPF-leaning, no fresh",6912,13.24
+2025-03,Convenience,Both fresh and UPF-leaning,521,3.74
+2025-03,Convenience,"Fresh, no UPF-leaning",73,0.52
+2025-03,Convenience,No secondary codes,2319,16.63
+2025-03,Convenience,Other secondary codes only,2447,17.54
+2025-03,Convenience,"UPF-leaning, no fresh",8587,61.57
+2025-03,Hypermarkets,Both fresh and UPF-leaning,1006,13.69
+2025-03,Hypermarkets,"Fresh, no UPF-leaning",324,4.41
+2025-03,Hypermarkets,No secondary codes,4112,55.94
+2025-03,Hypermarkets,Other secondary codes only,990,13.47
+2025-03,Hypermarkets,"UPF-leaning, no fresh",919,12.5
+2025-03,Minimarkets,Both fresh and UPF-leaning,52210,11.55
+2025-03,Minimarkets,"Fresh, no UPF-leaning",34260,7.58
+2025-03,Minimarkets,No secondary codes,157762,34.89
+2025-03,Minimarkets,Other secondary codes only,79468,17.57
+2025-03,Minimarkets,"UPF-leaning, no fresh",128525,28.42
+2025-03,Produce retailers,Both fresh and UPF-leaning,2699,2.59
+2025-03,Produce retailers,"Fresh, no UPF-leaning",3424,3.29
+2025-03,Produce retailers,No secondary codes,51054,49.08
+2025-03,Produce retailers,Other secondary codes only,33650,32.35
+2025-03,Produce retailers,"UPF-leaning, no fresh",13191,12.68
+2025-03,Supermarkets,Both fresh and UPF-leaning,17385,33.03
+2025-03,Supermarkets,"Fresh, no UPF-leaning",8939,16.98
+2025-03,Supermarkets,No secondary codes,8409,15.98
+2025-03,Supermarkets,Other secondary codes only,10933,20.77
+2025-03,Supermarkets,"UPF-leaning, no fresh",6965,13.23
+2025-04,Convenience,Both fresh and UPF-leaning,532,3.78
+2025-04,Convenience,"Fresh, no UPF-leaning",74,0.53
+2025-04,Convenience,No secondary codes,2324,16.51
+2025-04,Convenience,Other secondary codes only,2463,17.5
+2025-04,Convenience,"UPF-leaning, no fresh",8683,61.69
+2025-04,Hypermarkets,Both fresh and UPF-leaning,1006,13.72
+2025-04,Hypermarkets,"Fresh, no UPF-leaning",327,4.46
+2025-04,Hypermarkets,No secondary codes,4087,55.75
+2025-04,Hypermarkets,Other secondary codes only,990,13.5
+2025-04,Hypermarkets,"UPF-leaning, no fresh",921,12.56
+2025-04,Minimarkets,Both fresh and UPF-leaning,52658,11.59
+2025-04,Minimarkets,"Fresh, no UPF-leaning",34410,7.58
+2025-04,Minimarkets,No secondary codes,157865,34.76
+2025-04,Minimarkets,Other secondary codes only,79902,17.59
+2025-04,Minimarkets,"UPF-leaning, no fresh",129368,28.48
+2025-04,Produce retailers,Both fresh and UPF-leaning,2718,2.6
+2025-04,Produce retailers,"Fresh, no UPF-leaning",3454,3.3
+2025-04,Produce retailers,No secondary codes,51366,49.07
+2025-04,Produce retailers,Other secondary codes only,33861,32.35
+2025-04,Produce retailers,"UPF-leaning, no fresh",13271,12.68
+2025-04,Supermarkets,Both fresh and UPF-leaning,17535,33.21
+2025-04,Supermarkets,"Fresh, no UPF-leaning",8957,16.96
+2025-04,Supermarkets,No secondary codes,8382,15.87
+2025-04,Supermarkets,Other secondary codes only,10924,20.69
+2025-04,Supermarkets,"UPF-leaning, no fresh",7008,13.27
+2025-05,Convenience,Both fresh and UPF-leaning,539,3.81
+2025-05,Convenience,"Fresh, no UPF-leaning",75,0.53
+2025-05,Convenience,No secondary codes,2329,16.45
+2025-05,Convenience,Other secondary codes only,2477,17.49
+2025-05,Convenience,"UPF-leaning, no fresh",8742,61.73
+2025-05,Hypermarkets,Both fresh and UPF-leaning,1002,13.66
+2025-05,Hypermarkets,"Fresh, no UPF-leaning",329,4.48
+2025-05,Hypermarkets,No secondary codes,4084,55.66
+2025-05,Hypermarkets,Other secondary codes only,998,13.6
+2025-05,Hypermarkets,"UPF-leaning, no fresh",924,12.59
+2025-05,Minimarkets,Both fresh and UPF-leaning,52947,11.62
+2025-05,Minimarkets,"Fresh, no UPF-leaning",34470,7.57
+2025-05,Minimarkets,No secondary codes,158058,34.7
+2025-05,Minimarkets,Other secondary codes only,80147,17.6
+2025-05,Minimarkets,"UPF-leaning, no fresh",129878,28.51
+2025-05,Produce retailers,Both fresh and UPF-leaning,2718,2.59
+2025-05,Produce retailers,"Fresh, no UPF-leaning",3461,3.29
+2025-05,Produce retailers,No secondary codes,51557,49.06
+2025-05,Produce retailers,Other secondary codes only,34027,32.38
+2025-05,Produce retailers,"UPF-leaning, no fresh",13330,12.68
+2025-05,Supermarkets,Both fresh and UPF-leaning,17624,33.3
+2025-05,Supermarkets,"Fresh, no UPF-leaning",8985,16.98
+2025-05,Supermarkets,No secondary codes,8365,15.8
+2025-05,Supermarkets,Other secondary codes only,10927,20.64
+2025-05,Supermarkets,"UPF-leaning, no fresh",7029,13.28
+2025-06,Convenience,Both fresh and UPF-leaning,550,3.85
+2025-06,Convenience,"Fresh, no UPF-leaning",78,0.55
+2025-06,Convenience,No secondary codes,2350,16.45
+2025-06,Convenience,Other secondary codes only,2494,17.46
+2025-06,Convenience,"UPF-leaning, no fresh",8816,61.7
+2025-06,Hypermarkets,Both fresh and UPF-leaning,1028,13.96
+2025-06,Hypermarkets,"Fresh, no UPF-leaning",334,4.53
+2025-06,Hypermarkets,No secondary codes,4073,55.3
+2025-06,Hypermarkets,Other secondary codes only,995,13.51
+2025-06,Hypermarkets,"UPF-leaning, no fresh",935,12.7
+2025-06,Minimarkets,Both fresh and UPF-leaning,53480,11.68
+2025-06,Minimarkets,"Fresh, no UPF-leaning",34623,7.56
+2025-06,Minimarkets,No secondary codes,158232,34.56
+2025-06,Minimarkets,Other secondary codes only,80725,17.63
+2025-06,Minimarkets,"UPF-leaning, no fresh",130747,28.56
+2025-06,Produce retailers,Both fresh and UPF-leaning,2741,2.58
+2025-06,Produce retailers,"Fresh, no UPF-leaning",3484,3.29
+2025-06,Produce retailers,No secondary codes,52076,49.11
+2025-06,Produce retailers,Other secondary codes only,34342,32.39
+2025-06,Produce retailers,"UPF-leaning, no fresh",13395,12.63
+2025-06,Supermarkets,Both fresh and UPF-leaning,17849,33.55
+2025-06,Supermarkets,"Fresh, no UPF-leaning",9033,16.98
+2025-06,Supermarkets,No secondary codes,8340,15.68
+2025-06,Supermarkets,Other secondary codes only,10926,20.54
+2025-06,Supermarkets,"UPF-leaning, no fresh",7048,13.25
+2025-07,Convenience,Both fresh and UPF-leaning,555,3.86
+2025-07,Convenience,"Fresh, no UPF-leaning",78,0.54
+2025-07,Convenience,No secondary codes,2351,16.36
+2025-07,Convenience,Other secondary codes only,2500,17.39
+2025-07,Convenience,"UPF-leaning, no fresh",8888,61.84
+2025-07,Hypermarkets,Both fresh and UPF-leaning,1032,14.01
+2025-07,Hypermarkets,"Fresh, no UPF-leaning",337,4.58
+2025-07,Hypermarkets,No secondary codes,4064,55.17
+2025-07,Hypermarkets,Other secondary codes only,994,13.49
+2025-07,Hypermarkets,"UPF-leaning, no fresh",939,12.75
+2025-07,Minimarkets,Both fresh and UPF-leaning,53833,11.72
+2025-07,Minimarkets,"Fresh, no UPF-leaning",34696,7.55
+2025-07,Minimarkets,No secondary codes,158436,34.49
+2025-07,Minimarkets,Other secondary codes only,81067,17.65
+2025-07,Minimarkets,"UPF-leaning, no fresh",131398,28.6
+2025-07,Produce retailers,Both fresh and UPF-leaning,2765,2.59
+2025-07,Produce retailers,"Fresh, no UPF-leaning",3501,3.28
+2025-07,Produce retailers,No secondary codes,52403,49.13
+2025-07,Produce retailers,Other secondary codes only,34541,32.39
+2025-07,Produce retailers,"UPF-leaning, no fresh",13442,12.6
+2025-07,Supermarkets,Both fresh and UPF-leaning,18034,33.72
+2025-07,Supermarkets,"Fresh, no UPF-leaning",9066,16.95
+2025-07,Supermarkets,No secondary codes,8327,15.57
+2025-07,Supermarkets,Other secondary codes only,10956,20.49
+2025-07,Supermarkets,"UPF-leaning, no fresh",7093,13.26
+2025-08,Convenience,Both fresh and UPF-leaning,564,3.9
+2025-08,Convenience,"Fresh, no UPF-leaning",80,0.55
+2025-08,Convenience,No secondary codes,2361,16.34
+2025-08,Convenience,Other secondary codes only,2531,17.52
+2025-08,Convenience,"UPF-leaning, no fresh",8909,61.68
+2025-08,Hypermarkets,Both fresh and UPF-leaning,1018,13.92
+2025-08,Hypermarkets,"Fresh, no UPF-leaning",362,4.95
+2025-08,Hypermarkets,No secondary codes,4046,55.31
+2025-08,Hypermarkets,Other secondary codes only,953,13.03
+2025-08,Hypermarkets,"UPF-leaning, no fresh",936,12.8
+2025-08,Minimarkets,Both fresh and UPF-leaning,54223,11.75
+2025-08,Minimarkets,"Fresh, no UPF-leaning",34777,7.54
+2025-08,Minimarkets,No secondary codes,158748,34.41
+2025-08,Minimarkets,Other secondary codes only,81428,17.65
+2025-08,Minimarkets,"UPF-leaning, no fresh",132208,28.65
+2025-08,Produce retailers,Both fresh and UPF-leaning,2777,2.58
+2025-08,Produce retailers,"Fresh, no UPF-leaning",3519,3.27
+2025-08,Produce retailers,No secondary codes,52910,49.2
+2025-08,Produce retailers,Other secondary codes only,34814,32.37
+2025-08,Produce retailers,"UPF-leaning, no fresh",13525,12.58
+2025-08,Supermarkets,Both fresh and UPF-leaning,18166,33.88
+2025-08,Supermarkets,"Fresh, no UPF-leaning",9087,16.95
+2025-08,Supermarkets,No secondary codes,8291,15.47
+2025-08,Supermarkets,Other secondary codes only,10944,20.41
+2025-08,Supermarkets,"UPF-leaning, no fresh",7123,13.29
+2025-09,Convenience,Both fresh and UPF-leaning,573,3.92
+2025-09,Convenience,"Fresh, no UPF-leaning",79,0.54
+2025-09,Convenience,No secondary codes,2363,16.15
+2025-09,Convenience,Other secondary codes only,2570,17.57
+2025-09,Convenience,"UPF-leaning, no fresh",9043,61.82
+2025-09,Hypermarkets,Both fresh and UPF-leaning,1024,13.95
+2025-09,Hypermarkets,"Fresh, no UPF-leaning",368,5.01
+2025-09,Hypermarkets,No secondary codes,4041,55.06
+2025-09,Hypermarkets,Other secondary codes only,971,13.23
+2025-09,Hypermarkets,"UPF-leaning, no fresh",935,12.74
+2025-09,Minimarkets,Both fresh and UPF-leaning,54771,11.8
+2025-09,Minimarkets,"Fresh, no UPF-leaning",34928,7.53
+2025-09,Minimarkets,No secondary codes,159164,34.29
+2025-09,Minimarkets,Other secondary codes only,81924,17.65
+2025-09,Minimarkets,"UPF-leaning, no fresh",133363,28.73
+2025-09,Produce retailers,Both fresh and UPF-leaning,2797,2.58
+2025-09,Produce retailers,"Fresh, no UPF-leaning",3541,3.26
+2025-09,Produce retailers,No secondary codes,53454,49.26
+2025-09,Produce retailers,Other secondary codes only,35139,32.38
+2025-09,Produce retailers,"UPF-leaning, no fresh",13592,12.52
+2025-09,Supermarkets,Both fresh and UPF-leaning,18378,34.13
+2025-09,Supermarkets,"Fresh, no UPF-leaning",9143,16.98
+2025-09,Supermarkets,No secondary codes,8247,15.32
+2025-09,Supermarkets,Other secondary codes only,10915,20.27
+2025-09,Supermarkets,"UPF-leaning, no fresh",7161,13.3
+2025-10,Convenience,Both fresh and UPF-leaning,586,3.97
+2025-10,Convenience,"Fresh, no UPF-leaning",81,0.55
+2025-10,Convenience,No secondary codes,2362,16.01
+2025-10,Convenience,Other secondary codes only,2593,17.58
+2025-10,Convenience,"UPF-leaning, no fresh",9128,61.88
+2025-10,Hypermarkets,Both fresh and UPF-leaning,1035,14.12
+2025-10,Hypermarkets,"Fresh, no UPF-leaning",367,5.01
+2025-10,Hypermarkets,No secondary codes,4034,55.02
+2025-10,Hypermarkets,Other secondary codes only,966,13.18
+2025-10,Hypermarkets,"UPF-leaning, no fresh",930,12.68
+2025-10,Minimarkets,Both fresh and UPF-leaning,55185,11.84
+2025-10,Minimarkets,"Fresh, no UPF-leaning",34991,7.51
+2025-10,Minimarkets,No secondary codes,159508,34.21
+2025-10,Minimarkets,Other secondary codes only,82284,17.65
+2025-10,Minimarkets,"UPF-leaning, no fresh",134254,28.8
+2025-10,Produce retailers,Both fresh and UPF-leaning,2876,2.63
+2025-10,Produce retailers,"Fresh, no UPF-leaning",3572,3.26
+2025-10,Produce retailers,No secondary codes,53948,49.28
+2025-10,Produce retailers,Other secondary codes only,35387,32.32
+2025-10,Produce retailers,"UPF-leaning, no fresh",13692,12.51
+2025-10,Supermarkets,Both fresh and UPF-leaning,18491,34.22
+2025-10,Supermarkets,"Fresh, no UPF-leaning",9192,17.01
+2025-10,Supermarkets,No secondary codes,8224,15.22
+2025-10,Supermarkets,Other secondary codes only,10898,20.17
+2025-10,Supermarkets,"UPF-leaning, no fresh",7223,13.37
+2025-11,Convenience,Both fresh and UPF-leaning,594,4.02
+2025-11,Convenience,"Fresh, no UPF-leaning",81,0.55
+2025-11,Convenience,No secondary codes,2361,15.96
+2025-11,Convenience,Other secondary codes only,2602,17.59
+2025-11,Convenience,"UPF-leaning, no fresh",9155,61.89
+2025-11,Hypermarkets,Both fresh and UPF-leaning,1034,14.09
+2025-11,Hypermarkets,"Fresh, no UPF-leaning",372,5.07
+2025-11,Hypermarkets,No secondary codes,4034,54.95
+2025-11,Hypermarkets,Other secondary codes only,973,13.25
+2025-11,Hypermarkets,"UPF-leaning, no fresh",928,12.64
+2025-11,Minimarkets,Both fresh and UPF-leaning,55612,11.88
+2025-11,Minimarkets,"Fresh, no UPF-leaning",35057,7.49
+2025-11,Minimarkets,No secondary codes,159771,34.12
+2025-11,Minimarkets,Other secondary codes only,82718,17.66
+2025-11,Minimarkets,"UPF-leaning, no fresh",135144,28.86
+2025-11,Produce retailers,Both fresh and UPF-leaning,2896,2.63
+2025-11,Produce retailers,"Fresh, no UPF-leaning",3611,3.27
+2025-11,Produce retailers,No secondary codes,54364,49.29
+2025-11,Produce retailers,Other secondary codes only,35677,32.35
+2025-11,Produce retailers,"UPF-leaning, no fresh",13753,12.47
+2025-11,Supermarkets,Both fresh and UPF-leaning,18647,34.36
+2025-11,Supermarkets,"Fresh, no UPF-leaning",9229,17.01
+2025-11,Supermarkets,No secondary codes,8201,15.11
+2025-11,Supermarkets,Other secondary codes only,10934,20.15
+2025-11,Supermarkets,"UPF-leaning, no fresh",7251,13.36
+2025-12,Convenience,Both fresh and UPF-leaning,606,4.07
+2025-12,Convenience,"Fresh, no UPF-leaning",82,0.55
+2025-12,Convenience,No secondary codes,2358,15.82
+2025-12,Convenience,Other secondary codes only,2612,17.52
+2025-12,Convenience,"UPF-leaning, no fresh",9248,62.04
+2025-12,Hypermarkets,Both fresh and UPF-leaning,1036,14.14
+2025-12,Hypermarkets,"Fresh, no UPF-leaning",375,5.12
+2025-12,Hypermarkets,No secondary codes,4016,54.8
+2025-12,Hypermarkets,Other secondary codes only,974,13.29
+2025-12,Hypermarkets,"UPF-leaning, no fresh",927,12.65
+2025-12,Minimarkets,Both fresh and UPF-leaning,55987,11.91
+2025-12,Minimarkets,"Fresh, no UPF-leaning",35187,7.49
+2025-12,Minimarkets,No secondary codes,159806,34.0
+2025-12,Minimarkets,Other secondary codes only,83024,17.67
+2025-12,Minimarkets,"UPF-leaning, no fresh",135958,28.93
+2025-12,Produce retailers,Both fresh and UPF-leaning,2904,2.61
+2025-12,Produce retailers,"Fresh, no UPF-leaning",3652,3.29
+2025-12,Produce retailers,No secondary codes,54734,49.25
+2025-12,Produce retailers,Other secondary codes only,35998,32.39
+2025-12,Produce retailers,"UPF-leaning, no fresh",13854,12.47
+2025-12,Supermarkets,Both fresh and UPF-leaning,18844,34.59
+2025-12,Supermarkets,"Fresh, no UPF-leaning",9246,16.97
+2025-12,Supermarkets,No secondary codes,8142,14.94
+2025-12,Supermarkets,Other secondary codes only,10988,20.17
+2025-12,Supermarkets,"UPF-leaning, no fresh",7261,13.33
+2026-01,Convenience,Both fresh and UPF-leaning,603,4.03
+2026-01,Convenience,"Fresh, no UPF-leaning",83,0.55
+2026-01,Convenience,No secondary codes,2366,15.82
+2026-01,Convenience,Other secondary codes only,2609,17.44
+2026-01,Convenience,"UPF-leaning, no fresh",9298,62.16
+2026-01,Hypermarkets,Both fresh and UPF-leaning,1038,14.14
+2026-01,Hypermarkets,"Fresh, no UPF-leaning",378,5.15
+2026-01,Hypermarkets,No secondary codes,4020,54.76
+2026-01,Hypermarkets,Other secondary codes only,979,13.34
+2026-01,Hypermarkets,"UPF-leaning, no fresh",926,12.61
+2026-01,Minimarkets,Both fresh and UPF-leaning,56206,11.94
+2026-01,Minimarkets,"Fresh, no UPF-leaning",35203,7.48
+2026-01,Minimarkets,No secondary codes,159891,33.96
+2026-01,Minimarkets,Other secondary codes only,83218,17.67
+2026-01,Minimarkets,"UPF-leaning, no fresh",136368,28.96
+2026-01,Produce retailers,Both fresh and UPF-leaning,2920,2.61
+2026-01,Produce retailers,"Fresh, no UPF-leaning",3692,3.3
+2026-01,Produce retailers,No secondary codes,55128,49.3
+2026-01,Produce retailers,Other secondary codes only,36194,32.37
+2026-01,Produce retailers,"UPF-leaning, no fresh",13877,12.41
+2026-01,Supermarkets,Both fresh and UPF-leaning,18882,34.63
+2026-01,Supermarkets,"Fresh, no UPF-leaning",9239,16.95
+2026-01,Supermarkets,No secondary codes,8137,14.93
+2026-01,Supermarkets,Other secondary codes only,10989,20.16
+2026-01,Supermarkets,"UPF-leaning, no fresh",7272,13.34
+2026-02,Convenience,Both fresh and UPF-leaning,629,4.16
+2026-02,Convenience,"Fresh, no UPF-leaning",82,0.54
+2026-02,Convenience,No secondary codes,2379,15.73
+2026-02,Convenience,Other secondary codes only,2621,17.33
+2026-02,Convenience,"UPF-leaning, no fresh",9414,62.24
+2026-02,Hypermarkets,Both fresh and UPF-leaning,1045,14.2
+2026-02,Hypermarkets,"Fresh, no UPF-leaning",378,5.14
+2026-02,Hypermarkets,No secondary codes,4005,54.44
+2026-02,Hypermarkets,Other secondary codes only,995,13.52
+2026-02,Hypermarkets,"UPF-leaning, no fresh",934,12.7
+2026-02,Minimarkets,Both fresh and UPF-leaning,56699,11.97
+2026-02,Minimarkets,"Fresh, no UPF-leaning",35400,7.48
+2026-02,Minimarkets,No secondary codes,160212,33.83
+2026-02,Minimarkets,Other secondary codes only,83821,17.7
+2026-02,Minimarkets,"UPF-leaning, no fresh",137380,29.01
+2026-02,Produce retailers,Both fresh and UPF-leaning,2937,2.6
+2026-02,Produce retailers,"Fresh, no UPF-leaning",3746,3.32
+2026-02,Produce retailers,No secondary codes,55626,49.29
+2026-02,Produce retailers,Other secondary codes only,36593,32.43
+2026-02,Produce retailers,"UPF-leaning, no fresh",13950,12.36
+2026-02,Supermarkets,Both fresh and UPF-leaning,19115,34.85
+2026-02,Supermarkets,"Fresh, no UPF-leaning",9268,16.9
+2026-02,Supermarkets,No secondary codes,8100,14.77
+2026-02,Supermarkets,Other secondary codes only,11011,20.08
+2026-02,Supermarkets,"UPF-leaning, no fresh",7354,13.41
+2026-03,Convenience,Both fresh and UPF-leaning,636,4.17
+2026-03,Convenience,"Fresh, no UPF-leaning",83,0.54
+2026-03,Convenience,No secondary codes,2399,15.72
+2026-03,Convenience,Other secondary codes only,2630,17.24
+2026-03,Convenience,"UPF-leaning, no fresh",9510,62.33
+2026-03,Hypermarkets,Both fresh and UPF-leaning,1046,14.26
+2026-03,Hypermarkets,"Fresh, no UPF-leaning",374,5.1
+2026-03,Hypermarkets,No secondary codes,3995,54.45
+2026-03,Hypermarkets,Other secondary codes only,988,13.47
+2026-03,Hypermarkets,"UPF-leaning, no fresh",934,12.73
+2026-03,Minimarkets,Both fresh and UPF-leaning,57128,12.01
+2026-03,Minimarkets,"Fresh, no UPF-leaning",35488,7.46
+2026-03,Minimarkets,No secondary codes,160122,33.67
+2026-03,Minimarkets,Other secondary codes only,84395,17.75
+2026-03,Minimarkets,"UPF-leaning, no fresh",138368,29.1
+2026-03,Produce retailers,Both fresh and UPF-leaning,2954,2.6
+2026-03,Produce retailers,"Fresh, no UPF-leaning",3788,3.33
+2026-03,Produce retailers,No secondary codes,55855,49.16
+2026-03,Produce retailers,Other secondary codes only,36997,32.57
+2026-03,Produce retailers,"UPF-leaning, no fresh",14015,12.34
+2026-03,Supermarkets,Both fresh and UPF-leaning,19257,35.01
+2026-03,Supermarkets,"Fresh, no UPF-leaning",9281,16.87
+2026-03,Supermarkets,No secondary codes,8085,14.7
+2026-03,Supermarkets,Other secondary codes only,11003,20.0
+2026-03,Supermarkets,"UPF-leaning, no fresh",7377,13.41
+2026-04,Convenience,Both fresh and UPF-leaning,635,4.15
+2026-04,Convenience,"Fresh, no UPF-leaning",82,0.54
+2026-04,Convenience,No secondary codes,2430,15.9
+2026-04,Convenience,Other secondary codes only,2653,17.36
+2026-04,Convenience,"UPF-leaning, no fresh",9485,62.05
+2026-04,Hypermarkets,Both fresh and UPF-leaning,1049,14.28
+2026-04,Hypermarkets,"Fresh, no UPF-leaning",374,5.09
+2026-04,Hypermarkets,No secondary codes,3984,54.23
+2026-04,Hypermarkets,Other secondary codes only,996,13.56
+2026-04,Hypermarkets,"UPF-leaning, no fresh",944,12.85
+2026-04,Minimarkets,Both fresh and UPF-leaning,57534,12.05
+2026-04,Minimarkets,"Fresh, no UPF-leaning",35588,7.45
+2026-04,Minimarkets,No secondary codes,160288,33.56
+2026-04,Minimarkets,Other secondary codes only,84908,17.78
+2026-04,Minimarkets,"UPF-leaning, no fresh",139270,29.16
+2026-04,Produce retailers,Both fresh and UPF-leaning,2967,2.59
+2026-04,Produce retailers,"Fresh, no UPF-leaning",3812,3.33
+2026-04,Produce retailers,No secondary codes,56127,49.09
+2026-04,Produce retailers,Other secondary codes only,37358,32.67
+2026-04,Produce retailers,"UPF-leaning, no fresh",14072,12.31
+2026-04,Supermarkets,Both fresh and UPF-leaning,19415,35.16
+2026-04,Supermarkets,"Fresh, no UPF-leaning",9298,16.84
+2026-04,Supermarkets,No secondary codes,8053,14.59
+2026-04,Supermarkets,Other secondary codes only,10974,19.88
+2026-04,Supermarkets,"UPF-leaning, no fresh",7472,13.53
+2026-05,Convenience,Both fresh and UPF-leaning,638,4.14
+2026-05,Convenience,"Fresh, no UPF-leaning",82,0.53
+2026-05,Convenience,No secondary codes,2458,15.95
+2026-05,Convenience,Other secondary codes only,2673,17.35
+2026-05,Convenience,"UPF-leaning, no fresh",9559,62.03
+2026-05,Hypermarkets,Both fresh and UPF-leaning,1054,14.35
+2026-05,Hypermarkets,"Fresh, no UPF-leaning",374,5.09
+2026-05,Hypermarkets,No secondary codes,3979,54.17
+2026-05,Hypermarkets,Other secondary codes only,994,13.53
+2026-05,Hypermarkets,"UPF-leaning, no fresh",944,12.85
+2026-05,Minimarkets,Both fresh and UPF-leaning,57854,12.07
+2026-05,Minimarkets,"Fresh, no UPF-leaning",35663,7.44
+2026-05,Minimarkets,No secondary codes,160434,33.47
+2026-05,Minimarkets,Other secondary codes only,85358,17.81
+2026-05,Minimarkets,"UPF-leaning, no fresh",140080,29.22
+2026-05,Produce retailers,Both fresh and UPF-leaning,2991,2.6
+2026-05,Produce retailers,"Fresh, no UPF-leaning",3848,3.34
+2026-05,Produce retailers,No secondary codes,56510,49.06
+2026-05,Produce retailers,Other secondary codes only,37663,32.7
+2026-05,Produce retailers,"UPF-leaning, no fresh",14176,12.31
+2026-05,Supermarkets,Both fresh and UPF-leaning,19540,35.25
+2026-05,Supermarkets,"Fresh, no UPF-leaning",9332,16.84
+2026-05,Supermarkets,No secondary codes,8038,14.5
+2026-05,Supermarkets,Other secondary codes only,10990,19.83
+2026-05,Supermarkets,"UPF-leaning, no fresh",7526,13.58
+2026-06,Convenience,Both fresh and UPF-leaning,600,4.09
+2026-06,Convenience,"Fresh, no UPF-leaning",77,0.53
+2026-06,Convenience,No secondary codes,2334,15.92
+2026-06,Convenience,Other secondary codes only,2543,17.35
+2026-06,Convenience,"UPF-leaning, no fresh",9103,62.11
+2026-06,Hypermarkets,Both fresh and UPF-leaning,1012,15.14
+2026-06,Hypermarkets,"Fresh, no UPF-leaning",362,5.42
+2026-06,Hypermarkets,No secondary codes,3435,51.39
+2026-06,Hypermarkets,Other secondary codes only,955,14.29
+2026-06,Hypermarkets,"UPF-leaning, no fresh",920,13.76
+2026-06,Minimarkets,Both fresh and UPF-leaning,54119,12.02
+2026-06,Minimarkets,"Fresh, no UPF-leaning",32940,7.32
+2026-06,Minimarkets,No secondary codes,149366,33.18
+2026-06,Minimarkets,Other secondary codes only,80287,17.83
+2026-06,Minimarkets,"UPF-leaning, no fresh",133465,29.65
+2026-06,Produce retailers,Both fresh and UPF-leaning,2849,2.59
+2026-06,Produce retailers,"Fresh, no UPF-leaning",3630,3.3
+2026-06,Produce retailers,No secondary codes,54183,49.27
+2026-06,Produce retailers,Other secondary codes only,35842,32.59
+2026-06,Produce retailers,"UPF-leaning, no fresh",13474,12.25
+2026-06,Supermarkets,Both fresh and UPF-leaning,18694,35.76
+2026-06,Supermarkets,"Fresh, no UPF-leaning",8757,16.75
+2026-06,Supermarkets,No secondary codes,7153,13.68
+2026-06,Supermarkets,Other secondary codes only,10492,20.07
+2026-06,Supermarkets,"UPF-leaning, no fresh",7182,13.74
+2026-07,Convenience,Both fresh and UPF-leaning,590,4.12
+2026-07,Convenience,"Fresh, no UPF-leaning",76,0.53
+2026-07,Convenience,No secondary codes,2267,15.82
+2026-07,Convenience,Other secondary codes only,2482,17.32
+2026-07,Convenience,"UPF-leaning, no fresh",8916,62.21
+2026-07,Hypermarkets,Both fresh and UPF-leaning,998,16.0
+2026-07,Hypermarkets,"Fresh, no UPF-leaning",362,5.8
+2026-07,Hypermarkets,No secondary codes,3018,48.37
+2026-07,Hypermarkets,Other secondary codes only,950,15.23
+2026-07,Hypermarkets,"UPF-leaning, no fresh",911,14.6
+2026-07,Minimarkets,Both fresh and UPF-leaning,53465,12.06
+2026-07,Minimarkets,"Fresh, no UPF-leaning",32417,7.31
+2026-07,Minimarkets,No secondary codes,146036,32.95
+2026-07,Minimarkets,Other secondary codes only,79432,17.92
+2026-07,Minimarkets,"UPF-leaning, no fresh",131871,29.75
+2026-07,Produce retailers,Both fresh and UPF-leaning,2805,2.6
+2026-07,Produce retailers,"Fresh, no UPF-leaning",3590,3.33
+2026-07,Produce retailers,No secondary codes,52972,49.11
+2026-07,Produce retailers,Other secondary codes only,35322,32.74
+2026-07,Produce retailers,"UPF-leaning, no fresh",13184,12.22
+2026-07,Supermarkets,Both fresh and UPF-leaning,18650,35.95
+2026-07,Supermarkets,"Fresh, no UPF-leaning",8679,16.73
+2026-07,Supermarkets,No secondary codes,7003,13.5
+2026-07,Supermarkets,Other secondary codes only,10415,20.08
+2026-07,Supermarkets,"UPF-leaning, no fresh",7125,13.74
+2026-08,Convenience,Both fresh and UPF-leaning,598,4.11
+2026-08,Convenience,"Fresh, no UPF-leaning",78,0.54
+2026-08,Convenience,No secondary codes,2269,15.6
+2026-08,Convenience,Other secondary codes only,2522,17.33
+2026-08,Convenience,"UPF-leaning, no fresh",9082,62.42
+2026-08,Hypermarkets,Both fresh and UPF-leaning,1001,16.0
+2026-08,Hypermarkets,"Fresh, no UPF-leaning",374,5.98
+2026-08,Hypermarkets,No secondary codes,3012,48.15
+2026-08,Hypermarkets,Other secondary codes only,946,15.12
+2026-08,Hypermarkets,"UPF-leaning, no fresh",922,14.74
+2026-08,Minimarkets,Both fresh and UPF-leaning,54005,12.1
+2026-08,Minimarkets,"Fresh, no UPF-leaning",32623,7.31
+2026-08,Minimarkets,No secondary codes,146501,32.83
+2026-08,Minimarkets,Other secondary codes only,80045,17.94
+2026-08,Minimarkets,"UPF-leaning, no fresh",133094,29.82
+2026-08,Produce retailers,Both fresh and UPF-leaning,2844,2.61
+2026-08,Produce retailers,"Fresh, no UPF-leaning",3640,3.34
+2026-08,Produce retailers,No secondary codes,53466,49.04
+2026-08,Produce retailers,Other secondary codes only,35784,32.82
+2026-08,Produce retailers,"UPF-leaning, no fresh",13289,12.19
+2026-08,Supermarkets,Both fresh and UPF-leaning,18793,36.08
+2026-08,Supermarkets,"Fresh, no UPF-leaning",8730,16.76
+2026-08,Supermarkets,No secondary codes,6980,13.4
+2026-08,Supermarkets,Other secondary codes only,10416,20.0
+2026-08,Supermarkets,"UPF-leaning, no fresh",7172,13.77
+2026-09,Convenience,Both fresh and UPF-leaning,601,4.15
+2026-09,Convenience,"Fresh, no UPF-leaning",78,0.54
+2026-09,Convenience,No secondary codes,2249,15.52
+2026-09,Convenience,Other secondary codes only,2507,17.3
+2026-09,Convenience,"UPF-leaning, no fresh",9058,62.5
+2026-09,Hypermarkets,Both fresh and UPF-leaning,1007,16.17
+2026-09,Hypermarkets,"Fresh, no UPF-leaning",369,5.93
+2026-09,Hypermarkets,No secondary codes,2981,47.87
+2026-09,Hypermarkets,Other secondary codes only,947,15.21
+2026-09,Hypermarkets,"UPF-leaning, no fresh",923,14.82
+2026-09,Minimarkets,Both fresh and UPF-leaning,53753,12.12
+2026-09,Minimarkets,"Fresh, no UPF-leaning",32353,7.3
+2026-09,Minimarkets,No secondary codes,144895,32.68
+2026-09,Minimarkets,Other secondary codes only,79706,17.98
+2026-09,Minimarkets,"UPF-leaning, no fresh",132658,29.92
+2026-09,Produce retailers,Both fresh and UPF-leaning,2806,2.58
+2026-09,Produce retailers,"Fresh, no UPF-leaning",3634,3.34
+2026-09,Produce retailers,No secondary codes,53173,48.93
+2026-09,Produce retailers,Other secondary codes only,35851,32.99
+2026-09,Produce retailers,"UPF-leaning, no fresh",13210,12.16
+2026-09,Supermarkets,Both fresh and UPF-leaning,18835,36.21
+2026-09,Supermarkets,"Fresh, no UPF-leaning",8720,16.77
+2026-09,Supermarkets,No secondary codes,6884,13.24
+2026-09,Supermarkets,Other secondary codes only,10441,20.08
+2026-09,Supermarkets,"UPF-leaning, no fresh",7129,13.71
+2026-10,Convenience,Both fresh and UPF-leaning,602,4.14
+2026-10,Convenience,"Fresh, no UPF-leaning",77,0.53
+2026-10,Convenience,No secondary codes,2259,15.52
+2026-10,Convenience,Other secondary codes only,2520,17.31
+2026-10,Convenience,"UPF-leaning, no fresh",9097,62.5
+2026-10,Hypermarkets,Both fresh and UPF-leaning,1008,16.36
+2026-10,Hypermarkets,"Fresh, no UPF-leaning",369,5.99
+2026-10,Hypermarkets,No secondary codes,2901,47.08
+2026-10,Hypermarkets,Other secondary codes only,946,15.35
+2026-10,Hypermarkets,"UPF-leaning, no fresh",938,15.22
+2026-10,Minimarkets,Both fresh and UPF-leaning,54058,12.18
+2026-10,Minimarkets,"Fresh, no UPF-leaning",32421,7.3
+2026-10,Minimarkets,No secondary codes,144305,32.5
+2026-10,Minimarkets,Other secondary codes only,80131,18.05
+2026-10,Minimarkets,"UPF-leaning, no fresh",133089,29.97
+2026-10,Produce retailers,Both fresh and UPF-leaning,2820,2.59
+2026-10,Produce retailers,"Fresh, no UPF-leaning",3677,3.38
+2026-10,Produce retailers,No secondary codes,53177,48.82
+2026-10,Produce retailers,Other secondary codes only,36009,33.06
+2026-10,Produce retailers,"UPF-leaning, no fresh",13231,12.15
+2026-10,Supermarkets,Both fresh and UPF-leaning,18964,36.33
+2026-10,Supermarkets,"Fresh, no UPF-leaning",8761,16.78
+2026-10,Supermarkets,No secondary codes,6852,13.13
+2026-10,Supermarkets,Other secondary codes only,10459,20.04
+2026-10,Supermarkets,"UPF-leaning, no fresh",7160,13.72
+2026-11,Convenience,Both fresh and UPF-leaning,614,4.18
+2026-11,Convenience,"Fresh, no UPF-leaning",76,0.52
+2026-11,Convenience,No secondary codes,2261,15.39
+2026-11,Convenience,Other secondary codes only,2557,17.4
+2026-11,Convenience,"UPF-leaning, no fresh",9184,62.51
+2026-11,Hypermarkets,Both fresh and UPF-leaning,1010,16.41
+2026-11,Hypermarkets,"Fresh, no UPF-leaning",371,6.03
+2026-11,Hypermarkets,No secondary codes,2876,46.73
+2026-11,Hypermarkets,Other secondary codes only,947,15.39
+2026-11,Hypermarkets,"UPF-leaning, no fresh",950,15.44
+2026-11,Minimarkets,Both fresh and UPF-leaning,54591,12.21
+2026-11,Minimarkets,"Fresh, no UPF-leaning",32576,7.29
+2026-11,Minimarkets,No secondary codes,144543,32.33
+2026-11,Minimarkets,Other secondary codes only,80930,18.1
+2026-11,Minimarkets,"UPF-leaning, no fresh",134380,30.06
+2026-11,Produce retailers,Both fresh and UPF-leaning,2827,2.57
+2026-11,Produce retailers,"Fresh, no UPF-leaning",3731,3.39
+2026-11,Produce retailers,No secondary codes,53595,48.74
+2026-11,Produce retailers,Other secondary codes only,36504,33.2
+2026-11,Produce retailers,"UPF-leaning, no fresh",13306,12.1
+2026-11,Supermarkets,Both fresh and UPF-leaning,19111,36.47
+2026-11,Supermarkets,"Fresh, no UPF-leaning",8787,16.77
+2026-11,Supermarkets,No secondary codes,6846,13.07
+2026-11,Supermarkets,Other secondary codes only,10485,20.01
+2026-11,Supermarkets,"UPF-leaning, no fresh",7170,13.68
+2026-12,Convenience,Both fresh and UPF-leaning,625,4.21
+2026-12,Convenience,"Fresh, no UPF-leaning",77,0.52
+2026-12,Convenience,No secondary codes,2267,15.28
+2026-12,Convenience,Other secondary codes only,2563,17.28
+2026-12,Convenience,"UPF-leaning, no fresh",9304,62.71
+2026-12,Hypermarkets,Both fresh and UPF-leaning,1013,16.43
+2026-12,Hypermarkets,"Fresh, no UPF-leaning",370,6.0
+2026-12,Hypermarkets,No secondary codes,2874,46.62
+2026-12,Hypermarkets,Other secondary codes only,952,15.44
+2026-12,Hypermarkets,"UPF-leaning, no fresh",956,15.51
+2026-12,Minimarkets,Both fresh and UPF-leaning,55150,12.24
+2026-12,Minimarkets,"Fresh, no UPF-leaning",32698,7.26
+2026-12,Minimarkets,No secondary codes,145250,32.25
+2026-12,Minimarkets,Other secondary codes only,81642,18.13
+2026-12,Minimarkets,"UPF-leaning, no fresh",135677,30.12
+2026-12,Produce retailers,Both fresh and UPF-leaning,2837,2.55
+2026-12,Produce retailers,"Fresh, no UPF-leaning",3798,3.41
+2026-12,Produce retailers,No secondary codes,54270,48.76
+2026-12,Produce retailers,Other secondary codes only,36947,33.19
+2026-12,Produce retailers,"UPF-leaning, no fresh",13455,12.09
+2026-12,Supermarkets,Both fresh and UPF-leaning,19252,36.67
+2026-12,Supermarkets,"Fresh, no UPF-leaning",8825,16.81
+2026-12,Supermarkets,No secondary codes,6842,13.03
+2026-12,Supermarkets,Other secondary codes only,10385,19.78
+2026-12,Supermarkets,"UPF-leaning, no fresh",7199,13.71

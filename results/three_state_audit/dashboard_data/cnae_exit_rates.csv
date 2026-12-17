@@ -1,0 +1,26 @@
+key,format,profile,n,exit_rate_pct,baixada_rate_pct
+Convenience | Both fresh and UPF-leaning,Convenience,Both fresh and UPF-leaning,298,16.4,5.7
+"Convenience | Fresh, no UPF-leaning",Convenience,"Fresh, no UPF-leaning",56,12.5,5.4
+Convenience | No secondary codes,Convenience,No secondary codes,2914,15.9,6.5
+Convenience | Other secondary codes only,Convenience,Other secondary codes only,2740,15.6,8.8
+"Convenience | UPF-leaning, no fresh",Convenience,"UPF-leaning, no fresh",8057,16.7,9.5
+Hypermarkets | Both fresh and UPF-leaning,Hypermarkets,Both fresh and UPF-leaning,1132,4.4,2.3
+"Hypermarkets | Fresh, no UPF-leaning",Hypermarkets,"Fresh, no UPF-leaning",230,8.3,1.7
+Hypermarkets | No secondary codes,Hypermarkets,No secondary codes,4770,17.8,2.8
+Hypermarkets | Other secondary codes only,Hypermarkets,Other secondary codes only,1145,8.5,4.9
+"Hypermarkets | UPF-leaning, no fresh",Hypermarkets,"UPF-leaning, no fresh",912,5.4,1.6
+Minimarkets | Both fresh and UPF-leaning,Minimarkets,Both fresh and UPF-leaning,40657,15.8,6.5
+"Minimarkets | Fresh, no UPF-leaning",Minimarkets,"Fresh, no UPF-leaning",32549,14.7,5.9
+Minimarkets | No secondary codes,Minimarkets,No secondary codes,167059,18.1,7.3
+Minimarkets | Other secondary codes only,Minimarkets,Other secondary codes only,73627,17.1,7.0
+"Minimarkets | UPF-leaning, no fresh",Minimarkets,"UPF-leaning, no fresh",129514,16.8,7.5
+Produce retailers | Both fresh and UPF-leaning,Produce retailers,Both fresh and UPF-leaning,3274,14.3,5.5
+"Produce retailers | Fresh, no UPF-leaning",Produce retailers,"Fresh, no UPF-leaning",2984,17.6,6.6
+Produce retailers | No secondary codes,Produce retailers,No secondary codes,81112,22.2,7.6
+Produce retailers | Other secondary codes only,Produce retailers,Other secondary codes only,43608,20.0,7.9
+"Produce retailers | UPF-leaning, no fresh",Produce retailers,"UPF-leaning, no fresh",17451,19.7,8.1
+Supermarkets | Both fresh and UPF-leaning,Supermarkets,Both fresh and UPF-leaning,15797,7.7,3.7
+"Supermarkets | Fresh, no UPF-leaning",Supermarkets,"Fresh, no UPF-leaning",9213,9.5,3.8
+Supermarkets | No secondary codes,Supermarkets,No secondary codes,9948,10.1,3.9
+Supermarkets | Other secondary codes only,Supermarkets,Other secondary codes only,12247,6.5,2.6
+"Supermarkets | UPF-leaning, no fresh",Supermarkets,"UPF-leaning, no fresh",7925,7.6,3.2

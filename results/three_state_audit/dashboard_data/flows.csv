@@ -1,0 +1,106 @@
+period,format,kind,component,n,stock_start
+2023-2024,Minimarkets,exit,Exit: declared inapta (unfit),20581,152650
+2023-2024,Produce retailers,exit,Exit: declared inapta (unfit),11171,53701
+2023-2024,Supermarkets,exit,Exit: declared inapta (unfit),768,18249
+2023-2024,Hypermarkets,exit,Exit: declared inapta (unfit),378,2920
+2023-2024,Convenience,exit,Exit: declared inapta (unfit),318,4479
+2024-2025,Minimarkets,exit,Exit: declared inapta (unfit),0,140084
+2024-2025,Produce retailers,exit,Exit: declared inapta (unfit),0,45069
+2024-2025,Supermarkets,exit,Exit: declared inapta (unfit),1,18071
+2024-2025,Hypermarkets,exit,Exit: declared inapta (unfit),1,2634
+2024-2025,Convenience,exit,Exit: declared inapta (unfit),0,4573
+2025-2026,Minimarkets,exit,Exit: declared inapta (unfit),12077,150672
+2025-2026,Produce retailers,exit,Exit: declared inapta (unfit),4118,49659
+2025-2026,Supermarkets,exit,Exit: declared inapta (unfit),1001,18810
+2025-2026,Hypermarkets,exit,Exit: declared inapta (unfit),383,2635
+2025-2026,Convenience,exit,Exit: declared inapta (unfit),401,5013
+2023-2024,Minimarkets,exit,Exit: deregistered (baixada),11064,152650
+2023-2024,Produce retailers,exit,Exit: deregistered (baixada),4212,53701
+2023-2024,Supermarkets,exit,Exit: deregistered (baixada),759,18249
+2023-2024,Hypermarkets,exit,Exit: deregistered (baixada),96,2920
+2023-2024,Convenience,exit,Exit: deregistered (baixada),349,4479
+2024-2025,Minimarkets,exit,Exit: deregistered (baixada),9936,140084
+2024-2025,Produce retailers,exit,Exit: deregistered (baixada),3458,45069
+2024-2025,Supermarkets,exit,Exit: deregistered (baixada),592,18071
+2024-2025,Hypermarkets,exit,Exit: deregistered (baixada),83,2634
+2024-2025,Convenience,exit,Exit: deregistered (baixada),367,4573
+2025-2026,Minimarkets,exit,Exit: deregistered (baixada),10704,150672
+2025-2026,Produce retailers,exit,Exit: deregistered (baixada),3771,49659
+2025-2026,Supermarkets,exit,Exit: deregistered (baixada),542,18810
+2025-2026,Hypermarkets,exit,Exit: deregistered (baixada),55,2635
+2025-2026,Convenience,exit,Exit: deregistered (baixada),500,5013
+2023-2024,Minimarkets,exit,Exit: switched to non-food activity,3532,152650
+2023-2024,Produce retailers,exit,Exit: switched to non-food activity,1481,53701
+2023-2024,Supermarkets,exit,Exit: switched to non-food activity,278,18249
+2023-2024,Hypermarkets,exit,Exit: switched to non-food activity,31,2920
+2023-2024,Convenience,exit,Exit: switched to non-food activity,96,4479
+2024-2025,Minimarkets,exit,Exit: switched to non-food activity,3484,140084
+2024-2025,Produce retailers,exit,Exit: switched to non-food activity,1365,45069
+2024-2025,Supermarkets,exit,Exit: switched to non-food activity,254,18071
+2024-2025,Hypermarkets,exit,Exit: switched to non-food activity,18,2634
+2024-2025,Convenience,exit,Exit: switched to non-food activity,117,4573
+2025-2026,Minimarkets,exit,Exit: switched to non-food activity,3778,150672
+2025-2026,Produce retailers,exit,Exit: switched to non-food activity,1436,49659
+2025-2026,Supermarkets,exit,Exit: switched to non-food activity,202,18810
+2025-2026,Hypermarkets,exit,Exit: switched to non-food activity,13,2635
+2025-2026,Convenience,exit,Exit: switched to non-food activity,121,5013
+2023-2024,Minimarkets,exit,Exit: suspended or void,98,152650
+2023-2024,Produce retailers,exit,Exit: suspended or void,30,53701
+2023-2024,Supermarkets,exit,Exit: suspended or void,18,18249
+2023-2024,Hypermarkets,exit,Exit: suspended or void,4,2920
+2023-2024,Convenience,exit,Exit: suspended or void,6,4479
+2024-2025,Minimarkets,exit,Exit: suspended or void,111,140084
+2024-2025,Produce retailers,exit,Exit: suspended or void,27,45069
+2024-2025,Supermarkets,exit,Exit: suspended or void,45,18071
+2024-2025,Hypermarkets,exit,Exit: suspended or void,1,2634
+2024-2025,Convenience,exit,Exit: suspended or void,4,4573
+2025-2026,Minimarkets,exit,Exit: suspended or void,162,150672
+2025-2026,Produce retailers,exit,Exit: suspended or void,49,49659
+2025-2026,Supermarkets,exit,Exit: suspended or void,26,18810
+2025-2026,Hypermarkets,exit,Exit: suspended or void,1,2635
+2025-2026,Convenience,exit,Exit: suspended or void,9,5013
+2023-2024,Minimarkets,exit,Exit: other,40,152650
+2023-2024,Produce retailers,exit,Exit: other,14,53701
+2023-2024,Supermarkets,exit,Exit: other,1,18249
+2023-2024,Hypermarkets,exit,Exit: other,0,2920
+2023-2024,Convenience,exit,Exit: other,0,4479
+2024-2025,Minimarkets,exit,Exit: other,50,140084
+2024-2025,Produce retailers,exit,Exit: other,12,45069
+2024-2025,Supermarkets,exit,Exit: other,4,18071
+2024-2025,Hypermarkets,exit,Exit: other,1,2634
+2024-2025,Convenience,exit,Exit: other,0,4573
+2025-2026,Minimarkets,exit,Exit: other,50,150672
+2025-2026,Produce retailers,exit,Exit: other,17,49659
+2025-2026,Supermarkets,exit,Exit: other,2,18810
+2025-2026,Hypermarkets,exit,Exit: other,0,2635
+2025-2026,Convenience,exit,Exit: other,2,5013
+2023-2024,Minimarkets,entry,Entry: opened within the year,17130,152650
+2023-2024,Produce retailers,entry,Entry: opened within the year,6907,53701
+2023-2024,Supermarkets,entry,Entry: opened within the year,1177,18249
+2023-2024,Hypermarkets,entry,Entry: opened within the year,158,2920
+2023-2024,Convenience,entry,Entry: opened within the year,714,4479
+2024-2025,Minimarkets,entry,Entry: opened within the year,17297,140084
+2024-2025,Produce retailers,entry,Entry: opened within the year,7087,45069
+2024-2025,Supermarkets,entry,Entry: opened within the year,1151,18071
+2024-2025,Hypermarkets,entry,Entry: opened within the year,62,2634
+2024-2025,Convenience,entry,Entry: opened within the year,726,4573
+2025-2026,Minimarkets,entry,Entry: opened within the year,18279,150672
+2025-2026,Produce retailers,entry,Entry: opened within the year,8693,49659
+2025-2026,Supermarkets,entry,Entry: opened within the year,1109,18810
+2025-2026,Hypermarkets,entry,Entry: opened within the year,58,2635
+2025-2026,Convenience,entry,Entry: opened within the year,751,5013
+2023-2024,Minimarkets,entry,Entry: older CNPJ reappearing,5633,152650
+2023-2024,Produce retailers,entry,Entry: older CNPJ reappearing,1448,53701
+2023-2024,Supermarkets,entry,Entry: older CNPJ reappearing,385,18249
+2023-2024,Hypermarkets,entry,Entry: older CNPJ reappearing,60,2920
+2023-2024,Convenience,entry,Entry: older CNPJ reappearing,145,4479
+2024-2025,Minimarkets,entry,Entry: older CNPJ reappearing,6899,140084
+2024-2025,Produce retailers,entry,Entry: older CNPJ reappearing,2423,45069
+2024-2025,Supermarkets,entry,Entry: older CNPJ reappearing,404,18071
+2024-2025,Hypermarkets,entry,Entry: older CNPJ reappearing,49,2634
+2024-2025,Convenience,entry,Entry: older CNPJ reappearing,191,4573
+2025-2026,Minimarkets,entry,Entry: older CNPJ reappearing,5728,150672
+2025-2026,Produce retailers,entry,Entry: older CNPJ reappearing,1733,49659
+2025-2026,Supermarkets,entry,Entry: older CNPJ reappearing,340,18810
+2025-2026,Hypermarkets,entry,Entry: older CNPJ reappearing,40,2635
+2025-2026,Convenience,entry,Entry: older CNPJ reappearing,172,5013

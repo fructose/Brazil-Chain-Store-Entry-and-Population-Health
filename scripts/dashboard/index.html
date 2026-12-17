@@ -1,0 +1,337 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.nb{font-family:var(--font-anthropic-sans);color:var(--color-fg);display:flex;flex-direction:column;gap:var(--cds-gap-xl)}
+.nb h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0}
+.nb h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0 0 var(--cds-gap-xs)}
+.nb h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);margin:var(--cds-gap-md) 0 var(--cds-gap-xs)}
+.nb .lead{font-size:var(--cds-font-size-body);max-width:62rem;margin:var(--cds-gap-sm) 0 0;line-height:1.55}
+.nb .sub{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin:0 0 var(--cds-gap-md);line-height:1.45;max-width:62rem}
+.nb .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:var(--cds-gap-md)}
+.nb .card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.nb .tile .lab{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.nb .tile .val{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);font-variant-numeric:tabular-nums;margin-top:var(--cds-gap-xs)}
+.nb .tile .note{color:var(--color-fg-muted);font-size:var(--cds-font-size-caption);margin-top:var(--cds-gap-xs)}
+.nb .chart{position:relative;min-height:260px}
+.nb .mapbox{position:relative;min-height:360px}
+.nb .row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:var(--cds-gap-lg)}
+.nb .legend{display:flex;flex-wrap:wrap;gap:var(--cds-gap-sm) var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin-top:var(--cds-gap-sm)}
+.nb .legend span.k{display:inline-flex;align-items:center;gap:6px}
+.nb .sw{display:inline-block;width:10px;height:10px;border-radius:2px}
+.nb .ctrl{display:flex;gap:var(--cds-gap-sm);align-items:center;flex-wrap:wrap;margin-bottom:var(--cds-gap-sm);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.nb .tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:6px 8px;font-size:var(--cds-font-size-caption);line-height:1.4;white-space:nowrap;z-index:2}
+.nb .tip .t2{color:var(--cds-text-secondary)}
+.nb .axis text{fill:var(--cds-text-secondary);font-size:11px}
+.nb .axis path,.nb .axis line{stroke:var(--cds-chart-axis)}
+.nb .grid line{stroke:var(--cds-chart-grid)}
+.nb .tw{overflow-x:auto}
+.nb table.t{border-collapse:collapse;width:100%;font-size:var(--cds-font-size-caption)}
+.nb table.t th{text-align:left;color:var(--color-fg-muted);font-weight:var(--cds-font-weight-medium);border-bottom:1px solid var(--color-border-line);padding:6px 8px;vertical-align:bottom}
+.nb table.t td{border-bottom:1px solid var(--color-border-line);padding:6px 8px;vertical-align:top;line-height:1.4}
+.nb table.t td.n,.nb table.t th.n{text-align:right;font-variant-numeric:tabular-nums}
+.nb .err{color:var(--color-bad);font-size:var(--cds-font-size-caption)}
+.nb details{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);line-height:1.5}
+.nb details li{margin-bottom:4px}
+</style>
+
+<div class="nb">
+  <header id="top">
+    <h1>Brazil's food-retail network, month by month</h1>
+    <p class="lead" id="lead">From <b data-draw="l_first" data-source="span" data-field="first" data-row="0" class="dash-skeleton">—</b> to <b data-draw="l_last" data-source="span" data-field="last" data-row="0" class="dash-skeleton">—</b>, active establishments in the five food-retail formats changed by <b data-draw="l_all" data-source="nat_change" data-field="chg_pct" data-where="format=All five formats" class="dash-skeleton">—</b>% nationally. Minimarkets changed by <b data-draw="l_mini" data-source="nat_change" data-field="chg_pct" data-where="format=Minimarkets" class="dash-skeleton">—</b>% and produce retailers by <b data-draw="l_prod" data-source="nat_change" data-field="chg_pct" data-where="format=Produce retailers" class="dash-skeleton">—</b>%. Chain super- and hypermarkets entered <b data-draw="l_entries" data-source="entries_total" class="dash-skeleton">—</b> municipalities that had none at the start.</p>
+  </header>
+
+  <section class="tiles" id="kpis">
+    <div class="card tile" id="kpi-first" data-embeddable><div class="lab">Stores, first release</div><div class="val" data-draw="k_first" data-source="nat_change" data-field="first" data-where="format=All five formats">—</div><div class="note">Active, five formats, all of Brazil</div></div>
+    <div class="card tile" id="kpi-last" data-embeddable><div class="lab">Stores, latest release</div><div class="val" data-draw="k_last" data-source="nat_change" data-field="last" data-where="format=All five formats">—</div><div class="note">Active, five formats, all of Brazil</div></div>
+    <div class="card tile" id="kpi-chg" data-embeddable><div class="lab">Change over the period</div><div class="val" data-draw="k_chg" data-source="nat_change" data-field="chg_pct" data-where="format=All five formats">—</div><div class="note">First to latest release</div></div>
+    <div class="card tile" id="kpi-chain" data-embeddable><div class="lab">Chain share of super + hypermarkets, latest</div><div class="val" data-draw="k_chain" data-source="chain_last" data-field="chain_share_pct" data-row="0">—</div><div class="note">Chain = firm with 10+ super/hypermarkets</div></div>
+  </section>
+
+  <section class="card" id="stocks" data-embeddable>
+    <h2>Store counts by format (first release = 100)</h2>
+    <p class="sub">Monthly releases of Receita Federal's CNPJ register. A dip followed by a recovery is usually an administrative wave: Receita declares batches of CNPJs unfit (<i>inapta</i>) and some return later.</p>
+    <div class="chart" data-draw="stockchart" data-source="nat_stocks"></div>
+    <div class="legend" id="stock-legend">
+      <span class="k"><i class="sw" data-sw="0"></i>Minimarkets</span><span class="k"><i class="sw" data-sw="1"></i>Produce retailers</span><span class="k"><i class="sw" data-sw="2"></i>Supermarkets</span><span class="k"><i class="sw" data-sw="3"></i>Hypermarkets</span><span class="k"><i class="sw" data-sw="4"></i>Convenience</span>
+    </div>
+  </section>
+
+  <section class="card" id="flows" data-embeddable>
+    <h2>Entries and exits each month, as % of the starting stock</h2>
+    <p class="sub">Exits are split by what happened to the CNPJ in the next release. Entries are split into stores opened since the previous release and older CNPJs that reappear (reactivated, switched into these formats).</p>
+    <div class="ctrl"><label for="flowsel">Format</label>
+      <select class="dash-select" id="flowsel" aria-label="Format for entries and exits"><option value="">All five formats</option><option>Minimarkets</option><option>Produce retailers</option><option>Supermarkets</option><option>Hypermarkets</option><option>Convenience</option></select></div>
+    <div class="chart" style="min-height:300px" data-draw="flowchart" data-source="nat_flows"></div>
+    <div class="legend" id="flow-legend">
+      <span class="k"><i class="sw" data-fl="Entry: opened since last release"></i>Opened since last release</span><span class="k"><i class="sw" data-fl="Entry: older CNPJ reappearing"></i>Older CNPJ reappearing</span><span class="k"><i class="sw" data-fl="Exit: declared inapta (unfit)"></i>Declared inapta</span><span class="k"><i class="sw" data-fl="Exit: deregistered (baixada)"></i>Deregistered (baixada)</span><span class="k"><i class="sw" data-fl="Exit: switched to non-food activity"></i>Switched to another activity</span><span class="k"><i class="sw" data-fl="Exit: suspended or void"></i>Suspended, void or other</span>
+    </div>
+  </section>
+
+  <section class="card" id="states" data-embeddable>
+    <h2>Change by state, first to latest release</h2>
+    <p class="sub">Proximity formats are minimarkets and produce retailers, the outlets households reach on foot.</p>
+    <div class="ctrl"><label for="ufsel">Measure</label>
+      <select class="dash-select" id="ufsel" aria-label="State measure"><option value="chg_pct">All five formats</option><option value="proximity_chg_pct">Proximity formats only</option></select></div>
+    <div class="chart" style="min-height:560px" data-draw="ufchart" data-source="uf_change"></div>
+  </section>
+
+  <section class="card" id="map" data-embeddable>
+    <h2>Where the network changed, by municipality</h2>
+    <p class="sub">Change from the first to the latest release. Many municipalities have few stores, so a large percentage can come from a handful of stores. Hover a municipality for its counts.</p>
+    <div class="ctrl"><label for="mapsel">Show</label>
+      <select class="dash-select" id="mapsel" aria-label="Map measure"><option value="chg_pct">Change in all five formats (%)</option><option value="proximity_chg_pct">Change in proximity formats (%)</option><option value="group">Chain store presence and first entry</option></select></div>
+    <div class="mapbox" data-draw="mapdraw" data-source="map_munis map_states"></div>
+    <div class="legend" id="map-legend-pct">
+      <span class="k"><i class="sw" style="background:#b2182b"></i>below −10%</span><span class="k"><i class="sw" style="background:#ef8a62"></i>−10% to −3%</span><span class="k"><i class="sw" style="background:#cfcfcf"></i>−3% to +3%</span><span class="k"><i class="sw" style="background:#67a9cf"></i>+3% to +10%</span><span class="k"><i class="sw" style="background:#2166ac"></i>above +10%</span><span class="k"><i class="sw" style="background:var(--cds-chart-grid)"></i>no stores at the start</span>
+    </div>
+    <div class="legend" id="map-legend-tg" hidden>
+      <span class="k"><i class="sw" data-tg="No chain store"></i>No chain store</span><span class="k"><i class="sw" data-tg="already"></i>Chain store from the start</span><span class="k"><i class="sw" data-tg="First chain entry"></i>First chain entry during the period</span>
+    </div>
+  </section>
+
+  <section class="card" id="profiles" data-embeddable>
+    <h2>What stores are registered to sell</h2>
+    <p class="sub">Stores grouped by the secondary activity codes (CNAEs) they declare. <b>Fresh</b> = produce, butcher or fishmonger. <b>UPF-leaning</b> = beverages, sweets, snack bar, bar or tobacco. Codes are licensed activities, declared at registration and seldom updated. They describe the registered profile, not the shelf.</p>
+    <div class="ctrl"><label for="pfsel">Format</label>
+      <select class="dash-select" id="pfsel" aria-label="Format for activity profiles"><option>Minimarkets</option><option>Produce retailers</option><option>Supermarkets</option><option>Hypermarkets</option><option>Convenience</option></select></div>
+    <h3>Share of stores by declared profile, each release</h3>
+    <div class="chart" data-draw="pfchart" data-source="nat_profiles"></div>
+    <div class="legend" id="pf-legend">
+      <span class="k"><i class="sw" data-pf="Fresh, no UPF-leaning"></i>Fresh, no UPF-leaning</span><span class="k"><i class="sw" data-pf="Both fresh and UPF-leaning"></i>Both fresh and UPF-leaning</span><span class="k"><i class="sw" data-pf="UPF-leaning, no fresh"></i>UPF-leaning, no fresh</span><span class="k"><i class="sw" data-pf="Other secondary codes only"></i>Other secondary codes only</span><span class="k"><i class="sw" data-pf="No secondary codes"></i>No secondary codes</span>
+    </div>
+    <div class="row2" style="margin-top:var(--cds-gap-lg)">
+      <div id="pf-exit"><h3>Monthly exit rate by profile (all months pooled)</h3>
+        <div class="tw"><table class="t" data-source="exit_rates" data-row-key="key"><thead><tr><th data-field="profile">Profile</th><th class="n" data-field="store_periods">Store-months</th><th class="n" data-field="exit_rate_pct">Any exit (%)</th><th class="n" data-field="deregistration_rate_pct">Deregistered (%)</th></tr></thead><tbody data-draw="exit_rows"></tbody></table></div></div>
+      <div id="pf-top"><h3>Most common secondary codes, latest release</h3>
+        <div class="tw"><table class="t" data-source="top_secondary" data-row-key="key"><thead><tr><th data-field="code">CNAE</th><th data-field="activity">Activity</th><th data-field="group">Group</th><th class="n" data-field="share_pct">% of stores</th></tr></thead><tbody data-draw="top_rows"></tbody></table></div></div>
+    </div>
+  </section>
+
+  <section class="card" id="chains" data-embeddable>
+    <h2>Chains: concentration and first entries</h2>
+    <p class="sub">A chain is a CNPJ root (the firm) with 10 or more super- or hypermarkets nationally in at least one release. A first entry is the first release in which a municipality with no chain store at the start has one.</p>
+    <div class="row2">
+      <div><h3>Chain share and single-store share of super + hypermarkets (%)</h3><div class="chart" data-draw="chainchart" data-source="chains"></div>
+        <div class="legend"><span class="k"><i class="sw" id="sw-chain"></i>Chain share</span><span class="k"><i class="sw" id="sw-single"></i>Single-store share</span></div></div>
+      <div><h3>Municipalities with a first chain entry, by release</h3><div class="chart" data-draw="entrychart" data-source="first_entries"></div></div>
+    </div>
+    <h3>Treatment groups for the power analysis</h3>
+    <div class="tw"><table class="t" data-source="treat_groups" data-row-key="group"><thead><tr><th data-field="group">Group</th><th class="n" data-field="municipalities">Municipalities</th><th class="n" data-field="median_stores_first">Median stores at the start</th><th class="n" data-field="stores_first">Stores at the start</th></tr></thead><tbody data-draw="tg_rows"></tbody></table></div>
+  </section>
+
+  <section class="card" id="entry" data-embeddable>
+    <h2>Proximity stores around a first chain entry (descriptive)</h2>
+    <p class="sub">The 122 municipalities where a chain super- or hypermarket first appeared. Minimarkets plus produce retailers are indexed to the month before entry (= 100), against the average of the 3,990 municipalities that never had a chain store over the same months. These are raw means with no controls: chains enter larger towns (median 69 stores at the start, against 30), so this is a first look, not an estimate.</p>
+    <div class="ctrl"><label for="evsel">Entries</label>
+      <select class="dash-select" id="evsel" aria-label="Which first entries"><option>All first entries</option><option>New openings only</option></select></div>
+    <div class="chart" data-draw="evchart" data-source="entry_study"></div>
+    <div class="legend"><span class="k"><i class="sw" id="sw-tr"></i>Municipalities with a first chain entry</span><span class="k"><i class="sw" id="sw-nv"></i>Municipalities never entered</span></div>
+  </section>
+
+  <details id="defs"><summary>Definitions and source</summary>
+    <ul>
+      <li>Source: Receita Federal, Dados Abertos do CNPJ, every monthly release on the public share (arquivos.receitafederal.gov.br), processed with the cnpj-food-retail-panel scraper.</li>
+      <li>Stores: establishments with registration status Ativa (02) and primary CNAE 4712100 (minimarkets), 4724500 (produce), 4711302 (supermarkets), 4711301 (hypermarkets) or 4729602 (convenience).</li>
+      <li>Exit: a store present in one release and absent from the next as a store in these formats, classified by its status in the next release (08 baixada, 04 inapta, 03/01 suspended or void) or by a new primary activity.</li>
+      <li>Entry: a store absent from one release and present in the next. "Opened since last release" means its activity start is on or after the first day of the previous release's month.</li>
+      <li>October 2024 is left out: Receita's release has a damaged file (one chunk repeats another), so about 37,000 food stores are missing from it. Changes across that month are measured from September to November 2024.</li>
+      <li>New openings: first entries whose chain store started activity within about two months of the entry; the others are existing stores that moved into a chain's CNPJ (ownership or registration changes).</li>
+      <li>Municipality boundaries: IBGE meshes via tbrugz/geodata-br, simplified for display; 6 recently created municipalities have no boundary.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+const FMT=['Minimarkets','Produce retailers','Supermarkets','Hypermarkets','Convenience'];
+window.nbFmtColor=(f)=>dash.colors[FMT.indexOf(f)%dash.colors.length];
+window.nbFlowColor={'Entry: opened since last release':'var(--color-ok)','Entry: older CNPJ reappearing':'var(--cds-chart-muted)','Exit: declared inapta (unfit)':'var(--color-warn)','Exit: deregistered (baixada)':'var(--color-bad)','Exit: switched to non-food activity':'var(--cds-chart-reference)','Exit: suspended or void':'var(--cds-chart-axis)','Exit: not in next release':'var(--cds-chart-axis)','Exit: other':'var(--cds-chart-axis)'};
+window.nbPfColor={'Fresh, no UPF-leaning':'var(--color-ok)','Both fresh and UPF-leaning':dash.colors[0],'UPF-leaning, no fresh':'var(--color-warn)','Other secondary codes only':'var(--cds-chart-reference)','No secondary codes':'var(--cds-chart-muted)'};
+window.nbFmt=d3.format(','); window.nbPct=(v)=>(v>0?'+':'')+d3.format('.1f')(v);
+
+dash.calc('nat_change',{inputs:['nat_stocks','span'],title:'National change by format, first to latest release',
+  description:'Sum of stores per format in the first and latest releases, and the percentage change.',
+  fn:(nat_stocks,span)=>{const s=span[0]; if(!s)return []; const by={};
+    for(const r of nat_stocks){if(r.snapshot!==s.first&&r.snapshot!==s.last)continue; by[r.format]??={first:0,last:0}; if(r.snapshot===s.first)by[r.format].first+= +r.stores; else by[r.format].last+= +r.stores;}
+    const rows=Object.entries(by).map(([format,v])=>({format,first:v.first,last:v.last}));
+    rows.push({format:'All five formats',first:rows.reduce((a,r)=>a+r.first,0),last:rows.reduce((a,r)=>a+r.last,0)});
+    rows.forEach(r=>{r.chg_pct=Math.round((r.last/r.first-1)*1000)/10;}); return rows;}});
+dash.calc('entries_total',{inputs:['first_entries'],title:'Municipalities with a first chain entry',description:'Sum of first chain entries over all releases.',
+  fn:(first_entries)=>first_entries.reduce((a,r)=>a+(+r.first_entries),0)});
+dash.calc('chain_last',{inputs:['chains'],title:'Chain shares in the latest release',description:'The last row of the chain table.',
+  fn:(chains)=>chains.length?[chains[chains.length-1]]:[]});
+</script>
+
+<script>
+window.nbFlowFmt=''; window.nbUfMetric='chg_pct'; window.nbMapMetric='chg_pct'; window.nbPfFmt='Minimarkets';
+document.querySelectorAll('#flowsel').forEach(s=>s.addEventListener('change',()=>{window.nbFlowFmt=s.value; dash.draw('flowchart');}));
+document.querySelectorAll('#ufsel').forEach(s=>s.addEventListener('change',()=>{window.nbUfMetric=s.value; dash.draw('ufchart');}));
+document.querySelectorAll('#mapsel').forEach(s=>s.addEventListener('change',()=>{window.nbMapMetric=s.value;
+  document.querySelectorAll('#map-legend-pct').forEach(e=>{e.hidden=s.value==='group';}); document.querySelectorAll('#map-legend-tg').forEach(e=>{e.hidden=s.value!=='group';}); dash.draw('mapdraw');}));
+window.nbEv='All first entries';
+document.querySelectorAll('#evsel').forEach(s=>s.addEventListener('change',()=>{window.nbEv=s.value; dash.draw('evchart');}));
+document.querySelectorAll('#pfsel').forEach(s=>s.addEventListener('change',()=>{window.nbPfFmt=s.value; ['pfchart','exit_rows','top_rows'].forEach(n=>dash.draw(n));}));
+window.nbTg=(g)=>g==='No chain store'?'var(--cds-chart-muted)':g==='First chain entry'?dash.colors[0]:'var(--cds-chart-grid)';
+dash.onData(()=>{
+  document.querySelectorAll('#stock-legend [data-sw]').forEach(s=>{s.style.background=dash.colors[+s.dataset.sw%dash.colors.length];});
+  document.querySelectorAll('#flow-legend [data-fl]').forEach(s=>{s.style.background=nbFlowColor[s.dataset.fl];});
+  document.querySelectorAll('#pf-legend [data-pf]').forEach(s=>{s.style.background=nbPfColor[s.dataset.pf];});
+  document.querySelectorAll('#map-legend-tg [data-tg]').forEach(s=>{s.style.background=nbTg(s.dataset.tg==='already'?'x':s.dataset.tg);});
+  document.querySelectorAll('#sw-chain').forEach(s=>{s.style.background=dash.colors[0];});
+  document.querySelectorAll('#sw-single').forEach(s=>{s.style.background=dash.colors[1];});
+  document.querySelectorAll('#sw-tr').forEach(s=>{s.style.background=dash.colors[0];});
+  document.querySelectorAll('#sw-nv').forEach(s=>{s.style.background='var(--cds-chart-muted)';});
+});
+
+function nbVal(id,pick,fmt){return (el)=>{const d=dash.data(id); if(d.status==='loading')return; el.classList.remove('dash-skeleton'); if(d.status!=='ok'){el.textContent='—';return;} const v=pick(d.data); el.textContent=(v==null||Number.isNaN(v))?'—':fmt(v);};}
+const fr=(rows,f)=>rows.find(r=>r.format===f);
+const ym=(s)=>{if(!s)return '—'; const [y,m]=String(s).split('-'); return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m-1]+' '+y;};
+dash.draw('l_first',nbVal('span',r=>r[0]?.first,ym));
+dash.draw('l_last',nbVal('span',r=>r[0]?.last,ym));
+dash.draw('l_all',nbVal('nat_change',r=>fr(r,'All five formats')?.chg_pct,nbPct));
+dash.draw('l_mini',nbVal('nat_change',r=>fr(r,'Minimarkets')?.chg_pct,nbPct));
+dash.draw('l_prod',nbVal('nat_change',r=>fr(r,'Produce retailers')?.chg_pct,nbPct));
+dash.draw('l_entries',nbVal('entries_total',v=>v,nbFmt));
+dash.draw('k_first',nbVal('nat_change',r=>fr(r,'All five formats')?.first,nbFmt));
+dash.draw('k_last',nbVal('nat_change',r=>fr(r,'All five formats')?.last,nbFmt));
+dash.draw('k_chg',nbVal('nat_change',r=>fr(r,'All five formats')?.chg_pct,v=>nbPct(v)+'%'));
+dash.draw('k_chain',nbVal('chain_last',r=>r[0]?+r[0].chain_share_pct:null,v=>d3.format('.1f')(v)+'%'));
+
+function nbTip(box){let t=box.querySelector('.tip'); if(!t){t=document.createElement('div'); t.className='tip'; t.hidden=true; box.appendChild(t);} return t;}
+function nbShow(box,t,ev,lines){t.replaceChildren(...lines.map((l,i)=>{const d=document.createElement('div'); if(i>0)d.className='t2'; d.textContent=l; return d;})); t.hidden=false;
+  const r=box.getBoundingClientRect(); let x=ev.clientX-r.left+12,y=ev.clientY-r.top+12; const w=t.offsetWidth; if(x+w>r.width)x=Math.max(0,ev.clientX-r.left-w-12); t.style.left=x+'px'; t.style.top=y+'px';}
+function nbFail(el,d,msg){el.replaceChildren(); if(d.status==='error'){const p=document.createElement('p'); p.className='err'; p.textContent=msg; el.appendChild(p);} else el.textContent='—';}
+const monthAxis=(x,W)=>{const dom=x.domain(); const step=Math.ceil(dom.length/Math.max(3,Math.floor(W/70))); return d3.axisBottom(x).tickValues(dom.filter((d,i)=>i%step===0)).tickFormat(ym).tickSizeOuter(0);};
+
+dash.draw('stockchart',(el)=>{
+  const d=dash.data('nat_stocks'); if(d.status==='loading')return; if(d.status!=='ok'){nbFail(el,d,'Store counts could not be loaded.');return;}
+  el.replaceChildren(); const rows=d.data.map(r=>({...r,index:+r.index,stores:+r.stores}));
+  const snaps=[...new Set(rows.map(r=>r.snapshot))].sort();
+  const W=el.clientWidth||600,H=270,m={t:10,r:16,b:28,l:40};
+  const x=d3.scalePoint().domain(snaps).range([m.l,W-m.r]);
+  const ext=d3.extent(rows,r=>r.index); const y=d3.scaleLinear().domain([Math.min(90,ext[0]-1),Math.max(105,ext[1]+1)]).nice().range([H-m.b,m.t]);
+  const svg=d3.select(el).append('svg').attr('width',W).attr('height',H).attr('role','img').attr('aria-label','Monthly store counts by format, indexed to the first release');
+  svg.append('g').attr('class','grid').selectAll('line').data(y.ticks(5)).join('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',v=>y(v)).attr('y2',v=>y(v));
+  svg.append('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',y(100)).attr('y2',y(100)).style('stroke','var(--cds-chart-reference)').style('stroke-dasharray','3 3');
+  svg.append('g').attr('class','axis').attr('transform',`translate(0,${H-m.b})`).call(monthAxis(x,W));
+  svg.append('g').attr('class','axis').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSizeOuter(0));
+  const g=d3.group(rows,r=>r.format);
+  for(const f of FMT){const s=(g.get(f)||[]).sort((a,b)=>a.snapshot<b.snapshot?-1:1); svg.append('path').datum(s).attr('fill','none').style('stroke',nbFmtColor(f)).attr('stroke-width',2).attr('d',d3.line().x(r=>x(r.snapshot)).y(r=>y(r.index)));}
+  const tip=nbTip(el), step=x.step()||W;
+  svg.append('g').selectAll('rect').data(snaps).join('rect').attr('x',s=>x(s)-step/2).attr('width',step).attr('y',m.t).attr('height',H-m.t-m.b).attr('fill','transparent')
+    .on('mousemove',(ev,s)=>nbShow(el,tip,ev,[ym(s),...FMT.map(f=>rows.find(r=>r.format===f&&r.snapshot===s)).filter(Boolean).map(r=>`${r.format}: ${nbFmt(r.stores)} (${d3.format('.1f')(r.index)})`)])).on('mouseleave',()=>{tip.hidden=true;});
+});
+
+dash.draw('flowchart',(el)=>{
+  const d=dash.data('nat_flows'); if(d.status==='loading')return; if(d.status!=='ok'){nbFail(el,d,'Entries and exits could not be loaded.');return;}
+  el.replaceChildren(); const f=window.nbFlowFmt; const rows=d.data.filter(r=>!f||r.format===f);
+  const months=[...new Set(rows.map(r=>r.month))].sort();
+  const start={}; for(const mth of months){start[mth]=d3.sum(new Map(rows.filter(r=>r.month===mth).map(r=>[r.format,+r.stock_start])).values());}
+  const comps=Object.keys(nbFlowColor); const val={}; for(const r of rows){const k=r.month+'|'+r.component; val[k]=(val[k]||0)+(+r.stores);}
+  const segs=[]; for(const mth of months){let up=0,dn=0; for(const c of comps){const n=val[mth+'|'+c]||0; if(!n)continue; const p=n/start[mth]*100; if(c.startsWith('Entry')){segs.push({mth,c,n,p,y0:up,y1:up+p}); up+=p;} else {segs.push({mth,c,n,p,y0:dn-p,y1:dn}); dn-=p;}}}
+  const W=el.clientWidth||600,H=300,m={t:10,r:10,b:28,l:44};
+  const x=d3.scaleBand().domain(months).range([m.l,W-m.r]).padding(0.2);
+  const y=d3.scaleLinear().domain([Math.min(-2,d3.min(segs,s=>s.y0)),Math.max(2,d3.max(segs,s=>s.y1))]).nice().range([H-m.b,m.t]);
+  const svg=d3.select(el).append('svg').attr('width',W).attr('height',H).attr('role','img').attr('aria-label','Monthly entries above zero and exits below zero as a share of the starting stock');
+  svg.append('g').attr('class','grid').selectAll('line').data(y.ticks(6)).join('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',v=>y(v)).attr('y2',v=>y(v));
+  svg.append('g').attr('class','axis').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(6).tickFormat(v=>v+'%').tickSizeOuter(0));
+  const xa=d3.axisBottom(x).tickValues(months.filter((d,i)=>i%Math.ceil(months.length/Math.max(3,Math.floor(W/70)))===0)).tickFormat(ym).tickSizeOuter(0);
+  svg.append('g').attr('class','axis').attr('transform',`translate(0,${H-m.b})`).call(xa);
+  svg.append('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',y(0)).attr('y2',y(0)).style('stroke','var(--cds-chart-axis)');
+  const tip=nbTip(el);
+  svg.append('g').selectAll('rect').data(segs).join('rect').attr('x',s=>x(s.mth)).attr('width',x.bandwidth()).attr('y',s=>y(s.y1)).attr('height',s=>Math.max(0,y(s.y0)-y(s.y1))).style('fill',s=>nbFlowColor[s.c])
+    .on('mousemove',(ev,s)=>nbShow(el,tip,ev,[`Into ${ym(s.mth)}`,s.c,`${nbFmt(s.n)} stores, ${d3.format('.2f')(s.p)}% of ${nbFmt(start[s.mth])}`])).on('mouseleave',()=>{tip.hidden=true;});
+});
+
+dash.draw('ufchart',(el)=>{
+  const d=dash.data('uf_change'); if(d.status==='loading')return; if(d.status!=='ok'){nbFail(el,d,'State changes could not be loaded.');return;}
+  el.replaceChildren(); const mtr=window.nbUfMetric; const rows=d.data.map(r=>({...r,v:+r[mtr]})).sort((a,b)=>a.v-b.v);
+  const W=el.clientWidth||600,bh=17,m={t:6,r:56,b:24,l:34},H=m.t+m.b+rows.length*(bh+3);
+  const ext=d3.extent(rows,r=>r.v); const x=d3.scaleLinear().domain([Math.min(0,ext[0]),Math.max(0,ext[1])]).nice().range([m.l,W-m.r]);
+  const y=d3.scaleBand().domain(rows.map(r=>r.uf)).range([m.t,H-m.b]).padding(0.15);
+  const svg=d3.select(el).append('svg').attr('width',W).attr('height',H).attr('role','img').attr('aria-label','Percentage change in stores by state');
+  svg.append('g').attr('class','axis').attr('transform',`translate(0,${H-m.b})`).call(d3.axisBottom(x).ticks(W<500?4:8).tickFormat(v=>v+'%').tickSizeOuter(0));
+  svg.append('g').attr('class','axis').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).tickSize(0)).select('.domain').remove();
+  svg.append('line').attr('x1',x(0)).attr('x2',x(0)).attr('y1',m.t).attr('y2',H-m.b).style('stroke','var(--cds-chart-axis)');
+  const tip=nbTip(el);
+  svg.append('g').selectAll('rect').data(rows).join('rect').attr('x',r=>Math.min(x(0),x(r.v))).attr('width',r=>Math.abs(x(r.v)-x(0))).attr('y',r=>y(r.uf)).attr('height',y.bandwidth()).style('fill',r=>r.v<0?'var(--color-bad)':dash.colors[0])
+    .on('mousemove',(ev,r)=>nbShow(el,tip,ev,[r.uf,mtr==='chg_pct'?`All five formats: ${nbFmt(+r.stores_first)} → ${nbFmt(+r.stores_last)}`:`Proximity formats: ${nbFmt(+r.proximity_first)} → ${nbFmt(+r.proximity_last)}`,`${nbPct(r.v)}%`])).on('mouseleave',()=>{tip.hidden=true;});
+  svg.append('g').selectAll('text').data(rows).join('text').attr('x',r=>r.v<0?x(r.v)-4:x(r.v)+4).attr('text-anchor',r=>r.v<0?'end':'start').attr('y',r=>y(r.uf)+y.bandwidth()/2+4).style('font-size','11px').style('fill','var(--cds-text-secondary)').text(r=>nbPct(r.v)+'%');
+});
+
+function nbBin(v){if(v==null||v===''||Number.isNaN(+v))return 'var(--cds-chart-grid)'; v=+v; return v<-10?'#b2182b':v<-3?'#ef8a62':v<=3?'#cfcfcf':v<=10?'#67a9cf':'#2166ac';}
+dash.draw('mapdraw',(el)=>{
+  const dm=dash.data('map_munis'),ds=dash.data('map_states'); if(dm.status==='loading'||ds.status==='loading')return; if(dm.status!=='ok'){nbFail(el,dm,'The map could not be loaded.');return;}
+  el.replaceChildren(); const mtr=window.nbMapMetric; const vb=(dm.meta||[]).find(x=>x.label==='viewBox')?.value||'0 0 1000 967';
+  const svg=d3.select(el).append('svg').attr('viewBox',vb).attr('width','100%').style('display','block').style('max-height','720px').attr('role','img').attr('aria-label','Map of Brazilian municipalities coloured by '+(mtr==='group'?'chain store presence':'percentage change in food-retail stores'));
+  const tip=nbTip(el);
+  svg.append('g').selectAll('path').data(dm.data).join('path').attr('d',r=>r.d).style('fill',r=>mtr==='group'?nbTg(r.group):nbBin(r[mtr])).style('stroke','var(--color-bg)').style('stroke-width','0.25')
+    .on('mousemove',(ev,r)=>{d3.select(ev.currentTarget).style('stroke','var(--color-fg)').style('stroke-width','1').raise(); nbShow(el,tip,ev,[`${r.municipality} (${r.uf})`,`All five formats: ${nbFmt(+r.total_first)} → ${nbFmt(+r.total_last)}${r.chg_pct==null?'':' ('+nbPct(+r.chg_pct)+'%)'}`,`Proximity formats: ${nbFmt(+r.proximity_first)} → ${nbFmt(+r.proximity_last)}`,`Chain: ${r.group}${r.first_chain?' ('+ym(r.first_chain)+')':''}; chain stores now: ${r.chain_stores_last}`]);})
+    .on('mouseleave',(ev)=>{d3.select(ev.currentTarget).style('stroke','var(--color-bg)').style('stroke-width','0.25'); tip.hidden=true;});
+  if(ds.status==='ok')svg.append('g').selectAll('path').data(ds.data).join('path').attr('d',r=>r.d).style('fill','none').style('stroke','var(--color-fg)').style('stroke-width','0.8').style('pointer-events','none');
+});
+
+dash.draw('pfchart',(el)=>{
+  const d=dash.data('nat_profiles'); if(d.status==='loading')return; if(d.status!=='ok'){nbFail(el,d,'Profiles could not be loaded.');return;}
+  el.replaceChildren(); const f=window.nbPfFmt; const rows=d.data.filter(r=>r.format===f).map(r=>({...r,share:+r.share_pct,stores:+r.stores}));
+  const snaps=[...new Set(rows.map(r=>r.snapshot))].sort(); const W=el.clientWidth||600,H=260,m={t:10,r:16,b:28,l:40};
+  const x=d3.scalePoint().domain(snaps).range([m.l,W-m.r]); const y=d3.scaleLinear().domain([0,Math.max(10,d3.max(rows,r=>r.share)+2)]).nice().range([H-m.b,m.t]);
+  const svg=d3.select(el).append('svg').attr('width',W).attr('height',H).attr('role','img').attr('aria-label','Share of '+f.toLowerCase()+' by declared activity profile over time');
+  svg.append('g').attr('class','grid').selectAll('line').data(y.ticks(5)).join('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',v=>y(v)).attr('y2',v=>y(v));
+  svg.append('g').attr('class','axis').attr('transform',`translate(0,${H-m.b})`).call(monthAxis(x,W));
+  svg.append('g').attr('class','axis').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(v=>v+'%').tickSizeOuter(0));
+  const g=d3.group(rows,r=>r.profile);
+  for(const [p,s] of g){s.sort((a,b)=>a.snapshot<b.snapshot?-1:1); svg.append('path').datum(s).attr('fill','none').style('stroke',nbPfColor[p]).attr('stroke-width',2).attr('d',d3.line().x(r=>x(r.snapshot)).y(r=>y(r.share)));}
+  const tip=nbTip(el), step=x.step()||W;
+  svg.append('g').selectAll('rect').data(snaps).join('rect').attr('x',s=>x(s)-step/2).attr('width',step).attr('y',m.t).attr('height',H-m.t-m.b).attr('fill','transparent')
+    .on('mousemove',(ev,s)=>nbShow(el,tip,ev,[`${f}, ${ym(s)}`,...rows.filter(r=>r.snapshot===s).map(r=>`${r.profile}: ${d3.format('.1f')(r.share)}% (${nbFmt(r.stores)})`)])).on('mouseleave',()=>{tip.hidden=true;});
+});
+
+function nbLine(el,id,series,yfmt,label){const d=dash.data(id); if(d.status==='loading')return; if(d.status!=='ok'){nbFail(el,d,'This chart could not be loaded.');return;}
+  el.replaceChildren(); const rows=d.data; const snaps=rows.map(r=>r.snapshot); const W=el.clientWidth||600,H=240,m={t:10,r:16,b:28,l:44};
+  const x=d3.scalePoint().domain(snaps).range([m.l,W-m.r]); const vals=rows.flatMap(r=>series.map(s=>+r[s.f]));
+  const y=d3.scaleLinear().domain([Math.min(0,d3.min(vals)),d3.max(vals)*1.08]).nice().range([H-m.b,m.t]);
+  const svg=d3.select(el).append('svg').attr('width',W).attr('height',H).attr('role','img').attr('aria-label',label);
+  svg.append('g').attr('class','grid').selectAll('line').data(y.ticks(5)).join('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',v=>y(v)).attr('y2',v=>y(v));
+  svg.append('g').attr('class','axis').attr('transform',`translate(0,${H-m.b})`).call(monthAxis(x,W));
+  svg.append('g').attr('class','axis').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat(yfmt).tickSizeOuter(0));
+  for(const s of series)svg.append('path').datum(rows).attr('fill','none').style('stroke',s.c).attr('stroke-width',2).attr('d',d3.line().x(r=>x(r.snapshot)).y(r=>y(+r[s.f])));
+  const tip=nbTip(el), step=x.step()||W;
+  svg.append('g').selectAll('rect').data(rows).join('rect').attr('x',r=>x(r.snapshot)-step/2).attr('width',step).attr('y',m.t).attr('height',H-m.t-m.b).attr('fill','transparent')
+    .on('mousemove',(ev,r)=>nbShow(el,tip,ev,[ym(r.snapshot),...series.map(s=>`${s.n}: ${yfmt(+r[s.f])}`)])).on('mouseleave',()=>{tip.hidden=true;});}
+dash.draw('chainchart',(el)=>nbLine(el,'chains',[{f:'chain_share_pct',n:'Chain share',c:dash.colors[0]},{f:'single_store_share_pct',n:'Single-store share',c:dash.colors[1]}],v=>d3.format('.1f')(v)+'%','Chain share and single-store share of super and hypermarkets over time'));
+dash.draw('entrychart',(el)=>{const d=dash.data('first_entries'); if(d.status==='loading')return; if(d.status!=='ok'){nbFail(el,d,'First entries could not be loaded.');return;}
+  el.replaceChildren(); const rows=d.data.map(r=>({...r,n:+r.first_entries})); const W=el.clientWidth||600,H=240,m={t:10,r:10,b:28,l:36};
+  const x=d3.scaleBand().domain(rows.map(r=>r.snapshot)).range([m.l,W-m.r]).padding(0.2); const y=d3.scaleLinear().domain([0,Math.max(1,d3.max(rows,r=>r.n))]).nice().range([H-m.b,m.t]);
+  const svg=d3.select(el).append('svg').attr('width',W).attr('height',H).attr('role','img').attr('aria-label','Number of municipalities with a first chain entry in each release');
+  svg.append('g').attr('class','grid').selectAll('line').data(y.ticks(5)).join('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',v=>y(v)).attr('y2',v=>y(v));
+  const dom=x.domain(); svg.append('g').attr('class','axis').attr('transform',`translate(0,${H-m.b})`).call(d3.axisBottom(x).tickValues(dom.filter((d,i)=>i%Math.ceil(dom.length/Math.max(3,Math.floor(W/70)))===0)).tickFormat(ym).tickSizeOuter(0));
+  svg.append('g').attr('class','axis').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSizeOuter(0));
+  const tip=nbTip(el);
+  svg.append('g').selectAll('rect').data(rows).join('rect').attr('x',r=>x(r.snapshot)).attr('width',x.bandwidth()).attr('y',r=>y(r.n)).attr('height',r=>y(0)-y(r.n)).style('fill',dash.colors[0])
+    .on('mousemove',(ev,r)=>nbShow(el,tip,ev,[ym(r.snapshot),`${nbFmt(r.n)} first entries`,`${nbFmt(+r.cumulative)} so far`])).on('mouseleave',()=>{tip.hidden=true;});});
+
+
+dash.draw('evchart',(el)=>{const d=dash.data('entry_study'); if(d.status==='loading')return; if(d.status!=='ok'){nbFail(el,d,'The entry study could not be loaded.');return;}
+  el.replaceChildren(); const rows=d.data.filter(r=>r.sample===window.nbEv).map(r=>({...r,k:+r.k,tr:+r.treated_index,nv:+r.never_index,n:+r.municipalities})).sort((a,b)=>a.k-b.k);
+  const W=el.clientWidth||600,H=260,m={t:10,r:16,b:30,l:44};
+  const x=d3.scaleLinear().domain(d3.extent(rows,r=>r.k)).range([m.l,W-m.r]); const vals=rows.flatMap(r=>[r.tr,r.nv]);
+  const y=d3.scaleLinear().domain([d3.min(vals)-0.5,d3.max(vals)+0.5]).nice().range([H-m.b,m.t]);
+  const svg=d3.select(el).append('svg').attr('width',W).attr('height',H).attr('role','img').attr('aria-label','Proximity stores indexed to the month before a first chain entry, against never-entered municipalities');
+  svg.append('g').attr('class','grid').selectAll('line').data(y.ticks(5)).join('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',v=>y(v)).attr('y2',v=>y(v));
+  svg.append('line').attr('x1',x(0)).attr('x2',x(0)).attr('y1',m.t).attr('y2',H-m.b).style('stroke','var(--cds-chart-reference)').style('stroke-dasharray','3 3');
+  svg.append('g').attr('class','axis').attr('transform',`translate(0,${H-m.b})`).call(d3.axisBottom(x).ticks(8).tickFormat(v=>v===0?'entry':(v>0?'+':'')+v+' mo').tickSizeOuter(0));
+  svg.append('g').attr('class','axis').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSizeOuter(0));
+  svg.append('path').datum(rows).attr('fill','none').style('stroke','var(--cds-chart-muted)').attr('stroke-width',2).attr('d',d3.line().x(r=>x(r.k)).y(r=>y(r.nv)));
+  svg.append('path').datum(rows).attr('fill','none').style('stroke',dash.colors[0]).attr('stroke-width',2.5).attr('d',d3.line().x(r=>x(r.k)).y(r=>y(r.tr)));
+  const tip=nbTip(el); const step=(W-m.l-m.r)/Math.max(1,rows.length-1);
+  svg.append('g').selectAll('rect').data(rows).join('rect').attr('x',r=>x(r.k)-step/2).attr('width',step).attr('y',m.t).attr('height',H-m.t-m.b).attr('fill','transparent')
+    .on('mousemove',(ev,r)=>nbShow(el,tip,ev,[r.k===0?'Entry month':`${r.k>0?'+':''}${r.k} months`,`Entered: ${d3.format('.1f')(r.tr)}`,`Never entered: ${d3.format('.1f')(r.nv)}`,`${r.n} municipalities observed`])).on('mouseleave',()=>{tip.hidden=true;});});
+
+function nbRows(id,cols,keyCol,filt){return (el)=>{const d=dash.data(id); if(d.status==='loading')return; el.replaceChildren();
+  if(d.status!=='ok'){if(d.status==='error'){const tr=document.createElement('tr'),td=document.createElement('td'); td.colSpan=cols.length; td.className='err'; td.textContent='This table could not be loaded.'; tr.appendChild(td); el.appendChild(tr);} return;}
+  for(const r of d.data.filter(filt||(()=>true))){const tr=document.createElement('tr'); tr.dataset.key=String(r[keyCol]);
+    for(const c of cols){const td=document.createElement('td'); const v=r[c.f]; if(c.n){td.className='n'; td.textContent=c.fmt?c.fmt(+v):v;} else td.textContent=v; tr.appendChild(td);} el.appendChild(tr);} };}
+dash.draw('exit_rows',nbRows('exit_rates',[{f:'profile'},{f:'store_periods',n:1,fmt:nbFmt},{f:'exit_rate_pct',n:1,fmt:d3.format('.2f')},{f:'deregistration_rate_pct',n:1,fmt:d3.format('.2f')}],'key',r=>r.format===window.nbPfFmt));
+dash.draw('top_rows',nbRows('top_secondary',[{f:'code'},{f:'activity'},{f:'group'},{f:'share_pct',n:1,fmt:d3.format('.1f')}],'key',r=>r.format===window.nbPfFmt));
+dash.draw('tg_rows',nbRows('treat_groups',[{f:'group'},{f:'municipalities',n:1,fmt:nbFmt},{f:'median_stores_first',n:1,fmt:d3.format(',.0f')},{f:'stores_first',n:1,fmt:d3.format(',.0f')}],'group'));
+</script>
